@@ -6,7 +6,16 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Sat, 28 Nov 2026 04:47:22 +0000</lastBuildDate>
+<lastBuildDate>Sat, 28 Nov 2026 12:56:08 +0000</lastBuildDate>
+<item>
+<title>[Updated] Arcade-Midway-T-Unit (Arcade core, 5 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#judge-dredd-gm0rk</link>
+<guid isPermaLink="false">gm0rk:_Arcade/cores/Arcade-Midway-T-Unit_20261128.rbf:2026-11-28T12:56:08+00:00</guid>
+<pubDate>Sat, 28 Nov 2026 12:56:08 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Judge Dredd (Gm0rk), Mortal Kombat (rev 5.0 T-Unit 03-19-93), Mortal Kombat II (Gm0rk), NBA Jam (Gm0rk), NBA Jam Tournament Edition (Gm0rk).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-28 (source: gm0rk).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/Gm0rk/Arcade-Midway-T-Unit_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Arcade-Midway-Wolf-Unit (Arcade core, 7 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#mortal-kombat-3-gm0rk</link>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_wcup.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1990 / Technos Japan (Nintendo license)&lt;/p&gt;&lt;p&gt;Core: ppriest_PlayChoice10&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Off the Wall (Sente) (10-16-84) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#otwalls</link>
-<guid isPermaLink="false">ongo:_Arcade/Off the Wall (Sente) (10-16-84).mra:2026-11-25T21:45:07+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 21:45:07 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/otwalls.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1984 / Bally/Sente&lt;/p&gt;&lt;p&gt;Core: ppriest_BallySente&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

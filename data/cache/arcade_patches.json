@@ -2,7 +2,7 @@
  "articles": [
   {
    "intro": [
-    "CPS-2+ is an extended version of Capcom's CPS-2 arcade system. It gives a game more program memory, more graphics, more sound samples and a larger sound program.",
+    "CPS-2+ is an extended version of Capcom's CPS-2 arcade system. It gives a game more program memory, more graphics, more sound samples and a larger sound program. On MiSTer, its core also plays CPS+ arranged soundtracks of up to 2,048 tracks.",
     "We made CPS-2+ for the Arrange editions of Vampire Savior, Vampire Savior 2 and Vampire Hunter 2. These editions come from Capcom's 2005 PlayStation 2 collection. Their added fighters, art and voices do not fit in the original CPS-2 memory.",
     "Stock CPS-2 games run on CPS-2+ without change. A game uses the extensions only when it asks for them."
    ],
@@ -58,7 +58,7 @@
        [
         "Main program",
         "4 MB, encrypted",
-        "4 MB, encrypted, plus a 4 MB extension that is not encrypted"
+        "4 MB, encrypted, plus a 4 MB extension that is not encrypted, and on MiSTer two more windows of about 2 MB and 1 MB"
        ],
        [
         "Graphics",
@@ -73,7 +73,12 @@
        [
         "Sound program (Z80)",
         "256 KB",
-        "512 KB"
+        "512 KB, or 1 MB on MiSTer"
+       ],
+       [
+        "Arranged soundtrack (MiSTer)",
+        "none",
+        "a CPS+ pack of up to 2,048 tracks"
        ]
       ]
      }
@@ -83,6 +88,7 @@
      "paragraphs": [
       "The original 4 MB program area stays encrypted with the game's own key. The key decrypts only part of this area, often the first 1 MB.",
       "The extension adds 4 MB at CPU addresses A00000 to DFFFFF. This area is not encrypted. The CPU can read data and run instructions there.",
+      "On MiSTer, a game can also have two more windows that are not encrypted: E00000 to FEFFFF (about 2 MB) and 500000 to 5FFFFF (1 MB). The game gets them when its header asks for a 12 MB program area. A game that does not ask sees the usual memory map.",
       "The extension is not encrypted on purpose. CPS-2+ does not add a new security key, and no game gets a new key."
      ]
     },
@@ -99,8 +105,9 @@
      "heading": "Sound",
      "paragraphs": [
       "The QSound sample memory uses a 25-bit address. A game can have 8, 16 or 32 MB of samples. The two Arrange editions use 16 MB.",
-      "The Z80 sound program can be 512 KB. The program keeps its fixed 32 KB area. One more bit in the bank register selects 30 banks of 16 KB.",
-      "The sound DSP and its program do not change."
+      "The Z80 sound program can be 512 KB, or 1 MB on MiSTer. The program keeps its fixed 32 KB area. One more bit in the bank register selects 30 banks of 16 KB; at 1 MB, a second bit selects 62 banks.",
+      "The sound DSP and its program do not change.",
+      "On MiSTer, the core also plays CPS+ arranged soundtracks from a pack. A pack can hold up to 2,048 tracks. One track plays at a time, and the game's sound effects keep playing on QSound."
      ]
     },
     {
@@ -117,7 +124,7 @@
      ],
      "heading": "Where it runs",
      "list": [
-      "MiSTer: the CPS+ core, jtcps2-cpsplus_20261006.rbf. It needs a 128 MB SDRAM module. The core also plays the CPS+ arranged soundtracks.",
+      "MiSTer: the CPS+ core, jtcps2-cpsplus. It needs a 128 MB SDRAM module. The core also plays the CPS+ arranged soundtracks. The extra program windows, the 1 MB sound program and packs of more than 128 tracks need the November 2026 core or later.",
       "HBMAME: the CPS+ driver, cps2plus. It runs the sets vsavs01, vsavs02, vsav2s05, vsav2s06, vhunt2s02 and vhunt2s03.",
       "CPS-2+ games do not run on the standard jtCPS2 core or in stock MAME."
      ]
@@ -165,17 +172,41 @@
      "list": [
       "Put new encrypted code only in the range that the game's key decrypts. Put data anywhere.",
       "Put new code that is not encrypted in the 4 MB extension.",
+      "Put more data that is not encrypted in the two extra windows, and ask for them with the 12 MB program header (MiSTer). Keep code that is not encrypted in the 4 MB extension.",
       "Write every object entry through the alias when the sprite must use the upper graphics. Do this also for byte writes and reused slots.",
       "Clear bit 9 of a scroll tile's attribute word for lower-half tiles. Make sure that the game does not use bit 9 for a different purpose.",
-      "Sample offsets are still 16 bits and wrap in a 64 KB bank."
+      "Sample offsets are still 16 bits and wrap in a 64 KB bank.",
+      "A 1 MB sound program uses banks 0 to 61. Banks 62 and 63 read bank 0."
      ]
     },
     {
      "heading": "Source and licenses",
      "paragraphs": [
-      "The CPS+ core is a GPL-3.0 fork of Jotego's jtcores. The source for this build is at github.com/strygo/jtcores, revision 9886018d.",
+      "The CPS+ core is a GPL-3.0 fork of Jotego's jtcores. The source for the November 2026 core is at github.com/strygo/jtcores, revision 1eace3bd.",
       "The HBMAME driver is one class, cps2plus_state. It adds to the standard CPS-2 driver and keeps the stock behavior."
      ]
+    },
+    {
+     "heading": "Version history",
+     "table": {
+      "columns": [
+       "Date",
+       "MiSTer core",
+       "What changed"
+      ],
+      "rows": [
+       [
+        "November 28, 2026",
+        "November 2026 (source 1eace3bd)",
+        "Two more program windows that are not encrypted (E00000 to FEFFFF and 500000 to 5FFFFF), for games that ask for a 12 MB program area. A 1 MB sound program. Arranged soundtrack packs of up to 2,048 tracks instead of 128. These additions are on MiSTer only. Street Fighter Alpha 3 MAX is the first game that uses the program windows."
+       ],
+       [
+        "October 7, 2026",
+        "October 2026 (source 9886018d)",
+        "First version: the 4 MB program extension, 64 MB of graphics, 16 or 32 MB of QSound samples and a 512 KB sound program. First used by the Vampire Savior 2 and Night Warriors 2 Arrange editions."
+       ]
+      ]
+     }
     }
    ],
    "slug": "cps2-plus",
@@ -2967,7 +2998,7 @@
     "An optional Japanese edition with original Japanese text and names, Zero branding and Z-ISM, and the same ending corrections"
    ],
    "collection_api": 1,
-   "date": "2026-11-14",
+   "date": "2026-11-28",
    "description": [
     "Street Fighter Alpha 3's US arcade version cut each character's win quotes down to eight generic lines. The Japanese game also has a quote for each opponent. This restoration brings back all 625 opponent-specific quotes, with all 825 of the Japanese game's win quotes in English.",
     "Detailed stage locations return in English, in the original stage panels. Biographies, rival dialogue and endings follow the Japanese script in natural English that fits each character. Capcom's English stays where it was accurate, and Alpha 3 MAX's official wording is used where it fits.",
@@ -3005,6 +3036,13 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-11-28",
+     "items": [
+      "Long English story lines no longer touch the right edge of the screen."
+     ],
+     "version": "rc7"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -3066,7 +3104,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese arcade game in English, with all 625 opponent-specific win quotes restored, detailed stage locations and the original Regulation setting.",
    "title": "Street Fighter Alpha 3",
-   "version": "rc6"
+   "version": "rc7"
   },
   {
    "artifact": {
@@ -3845,11 +3883,11 @@
     "Added stages, arcade endings, voices and QSound music",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-11-18",
+   "date": "2026-11-28",
    "description": [
     "Street Fighter Alpha 3 Upper comes to CPS-2 with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma. The boxer, Juli and Juni have their own cells on the select screen.",
     "Guile, Fei Long, Dee Jay and T. Hawk bring their stages, music and arcade endings. The USA build includes the Street Fighter Alpha 3 English restoration; the Japan build keeps Japanese text and names.",
-    "This version includes Arcade mode and its two-player challenge. World Tour, Dramatic Battle and the other console modes are not included.",
+    "This version includes Arcade mode, its two-player challenge and the arcade’s hidden Dramatic Battle and Survival modes. World Tour and the other console modes are not included.",
     "On MiSTer, it requires the included CPS+ core and 128 MB SDRAM. Computer play requires an HBMAME or FBNeo build that includes the Upper sets. This is a release candidate."
    ],
    "game": "Street Fighter Alpha / Zero 3 Upper",
@@ -3880,6 +3918,25 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-11-28",
+     "items": [
+      "The hidden Dramatic Battle and Survival modes work with the added fighters: each gets the right partner, face and name, the partner’s name no longer flickers, and finishing no longer freezes or resets the game.",
+      "Guile’s, Fei Long’s, Dee Jay’s and T. Hawk’s stage themes are newly arranged from the NAOMI music and sound closer to the original.",
+      "Fixed a winner screen appearing after some story fights instead of going straight on, including Dee Jay’s fights with Adon and Sagat and the last fight before the boss for Juli, Juni, Evil Ryu and Balrog.",
+      "Fixed garbled text and credits in Dee Jay’s, Fei Long’s, Guile’s, Juli’s and Juni’s endings.",
+      "Long lines of English story dialogue no longer run into the right edge of the screen: all story text now sits slightly further left.",
+      "Fixed Dee Jay being pushed far across the stage when his Machinegun Upper is blocked in the corner.",
+      "Shin M. Bison (hold Start and press punch or kick on M. Bison) now fights with his boss ISM and skips the ISM screen, as in the NAOMI original.",
+      "Fixed stage scenery splitting apart when the game slows down, such as the truck on Sakura’s shopping street and the seated man on the hangar stage.",
+      "Fixed the fighter shown on the random select cell sometimes appearing in another fighter’s colors.",
+      "The four “?” select cells now have the same grey box as the other fighters’ cells.",
+      "Fixed stray graphics beside Guile’s, Dee Jay’s and T. Hawk’s faces on the life bars in the Japan version.",
+      "Endings now open cleanly from black, without a flash of wrong colors or a garbled frame. T. Hawk’s mushroom cloud has its trees and ground, Blanka walks onto Dan’s stage, the background behind M. Bison moves in R. Mika’s ending, Juni’s ending has its white flash, and the musical notes in Dee Jay’s ending are green like the text.",
+      "Dee Jay’s slide dust stays on the floor, E. Honda’s stage no longer shows a black line at the top right, and Sodom’s eye is blue in the score ranking."
+     ],
+     "version": "rc4"
+    },
     {
      "date": "2026-11-18",
      "items": [
@@ -3947,7 +4004,55 @@
    "subtitle": "Arcade backport",
    "summary": "Upper on CPS-2, with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 Upper (CPS-2)",
-   "version": "rc3"
+   "version": "rc4"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "Eagle, Maki, Yun and Ingrid join the playable roster, with their own moves, win quotes, story scenes and arcade endings",
+    "Includes everything in Street Fighter Alpha 3 Upper (CPS-2)",
+    "USA (English) and Japan versions"
+   ],
+   "date": "2026-11-28",
+   "description": [
+    "Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper’s roster with their own select cells, story scenes, endings and attract appearances.",
+    "The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.",
+    "This version includes Arcade mode and its two-player challenge. World Tour and the other console modes are not included.",
+    "On MiSTer, it requires the included CPS+ core and 128 MB SDRAM. Computer play requires an HBMAME or FBNeo build that includes the MAX and Double Upper sets. This is a release candidate."
+   ],
+   "game": "Street Fighter Alpha 3 MAX / Zero 3 Double Upper",
+   "hardware": "Capcom CPS-2 with the CPS+ core",
+   "mister_hbmame": true,
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Street Fighter Alpha 3 MAX (USA) [Backport].mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Street Fighter Alpha 3 MAX (USA) [Backport]",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "sfa3max",
+    "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+   },
+   "related": [
+    {
+     "label": "Street Fighter Alpha 3 Upper (CPS-2)",
+     "note": "The game this edition builds on",
+     "url": "../sfa3-upper-cps2/"
+    }
+   ],
+   "requirements": {
+    "text": "Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the USA Alpha Anthology and Japanese Zero Fighter’s Generation PS2 disc images, the Zero 3 Upper NAOMI GD-ROM and PIC, and the Alpha 3 MAX (USA) or Zero 3 Double Upper (Japan) PSP disc image for each version you build. MiSTer play requires the CPS+ core and 128 MB SDRAM."
+   },
+   "section": "restorations",
+   "set": "sfa3max / sfz3dup",
+   "slug": "sfa3-double-upper-cps2",
+   "sort_title": "Street Fighter Alpha 3 MAX CPS-2",
+   "status": "release-candidate",
+   "subtitle": "Arcade backport",
+   "summary": "Alpha 3 MAX on CPS-2: Eagle, Maki, Yun and Ingrid join the Upper roster, in USA (English) and Japan builds.",
+   "title": "Street Fighter Alpha 3 MAX (CPS-2)",
+   "version": "rc1"
   },
   {
    "artifact": {

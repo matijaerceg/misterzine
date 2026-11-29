@@ -6,7 +6,16 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 02:20:44 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 13:42:36 +0000</lastBuildDate>
+<item>
+<title>[Updated] KonamiGXT1 (Arcade core, 5 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#ggreats2</link>
+<guid isPermaLink="false">ppriest:_Arcade/cores/KonamiGXT1_20261128.rbf:2026-11-29T13:42:36+00:00</guid>
+<pubDate>Sun, 29 Nov 2026 13:42:36 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Golfing Greats 2, Konami's Open Golf Championship (ver EAD), Konami's Open Golf Championship (ver EAE), Racin' Force (ver EAC), Racin' Force (ver UAB).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-29 (source: ppriest).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ppriest/Arcade-KonamiGX_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] S32 (Arcade core, 18 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#arescue</link>
@@ -872,7 +881,7 @@
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/jmpbreak.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1999 / F2 System&lt;/p&gt;&lt;p&gt;Core: ppriest_Vamphalf&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Konami's Open Golf Championship (Ongo) (Arcade)</title>
+<title>[Updated] Konami's Open Golf Championship (ver EAE) (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#opengolf</link>
 <guid isPermaLink="false">ongo:_Arcade/Konami's Open Golf Championship (ver EAE).mra:2026-11-25T21:45:07+00:00</guid>
 <pubDate>Wed, 25 Nov 2026 21:45:07 +0000</pubDate>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/madshark.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1993 / Allumer&lt;/p&gt;&lt;p&gt;Core: ppriest_Seta&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Magical Speed (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#magspeed</link>
-<guid isPermaLink="false">ongo:_Arcade/Magical Speed.mra:2026-11-25T21:45:07+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 21:45:07 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/magspeed.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1994 / Allumer&lt;/p&gt;&lt;p&gt;Core: ppriest_Seta&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

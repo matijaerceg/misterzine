@@ -2,188 +2,255 @@
  "articles": [
   {
    "intro": [
-    "CPS-2+ is an extended version of Capcom's CPS-2 arcade system. It gives a game more program memory, more graphics, more sound samples and a larger sound program. On MiSTer, its core also plays CPS+ arranged soundtracks of up to 2,048 tracks.",
-    "We made CPS-2+ for the Arrange editions of Vampire Savior, Vampire Savior 2 and Vampire Hunter 2. These editions come from Capcom's 2005 PlayStation 2 collection. Their added fighters, art and voices do not fit in the original CPS-2 memory.",
-    "Stock CPS-2 games run on CPS-2+ without change. A game uses the extensions only when it asks for them."
+    "CPS-2+ extends the CPS-2 ROM address space for the 68000, graphics, QSound samples and the sound CPU. This specification defines the changes visible to software. CPU clocks, video timing, work RAM, the object format, palette and priority rules, and the QSound DSP and firmware follow CPS-2.",
+    "The ROM profile is selected at load time and remains fixed until another image is loaded. A stock CPS-2 profile retains stock behavior. Values prefixed with 0x are hexadecimal. Address ranges are inclusive. KiB and MiB denote powers of 1024."
    ],
    "related": [
     {
-     "label": "Vampire Savior Arrange",
-     "note": "a CPS-2+ game",
-     "url": "../vsav-arrange/"
+     "label": "CPS+ MiSTer core",
+     "note": "GPL-3.0 fork of Jotego's jtcores, source revision 1eace3bd",
+     "url": "https://github.com/strygo/jtcores/tree/1eace3bd6f61d40735c435d170c4e181afefc470"
     },
     {
-     "label": "Vampire Savior 2 Arrange",
-     "note": "a CPS-2+ game",
-     "url": "../vsav2-arrange/"
+     "label": "MiSTer native image header",
+     "note": "fixed field definitions in the November 2026 core",
+     "url": "https://github.com/strygo/jtcores/blob/1eace3bd6f61d40735c435d170c4e181afefc470/modules/jtframe/hdl/inc/jtframe_cps2_native.vh"
     },
     {
-     "label": "Night Warriors 2 Arrange",
-     "note": "a CPS-2+ game",
-     "url": "../vhunt2-arrange/"
+     "label": "HBMAME CPS-2+ driver",
+     "note": "BSD-3-Clause reference implementation",
+     "url": "https://github.com/Robbbert/hbmame/blob/8c5ec659d19081f75799985e1dc7da850e93bf8e/src/hbmame/drivers/cps2plus.cpp"
     },
     {
-     "label": "CPS+",
-     "note": "arranged soundtracks on the same core",
+     "label": "FinalBurn Neo CPS-2+ driver",
+     "note": "native emulation of the ROM profiles",
+     "url": "https://github.com/finalburnneo/FBNeo/blob/8e35427654642e3fb870d39e4359b23ce4f2fa56/src/burn/drv/capcom/d_cps2_custom.cpp"
+    },
+    {
+     "label": "CPS+ arranged soundtracks",
+     "note": "the separate music playback feature on MiSTer",
      "url": "../cps-plus/"
-    },
-    {
-     "label": "Ultra Street Fighter II",
-     "note": "also uses the CPS+ core on MiSTer",
-     "url": "../usf2-backport/"
-    },
-    {
-     "label": "Final Fight EX (CPS-2)",
-     "note": "also uses the CPS+ core on MiSTer",
-     "url": "../final-fight-ex-cps2/"
     }
    ],
    "section": "hardware",
    "sections": [
     {
-     "after": [
-      "The clocks, the palettes, the sprite format, the QSound program and the sound volume do not change."
-     ],
-     "heading": "Capacity",
-     "paragraphs": [
-      "The table compares the memory that a game can use."
-     ],
+     "heading": "ROM capacities",
      "table": {
       "columns": [
-       "",
-       "CPS-2",
+       "ROM",
+       "Stock CPS-2",
        "CPS-2+"
       ],
       "rows": [
        [
-        "Main program",
-        "4 MB, encrypted",
-        "4 MB, encrypted, plus a 4 MB extension that is not encrypted, and on MiSTer two more windows of about 2 MB and 1 MB"
+        "68000 program",
+        "4 MiB",
+        "8 or 12 MiB"
        ],
        [
         "Graphics",
-        "32 MB",
-        "64 MB"
+        "32 MiB",
+        "64 MiB"
        ],
        [
         "QSound samples",
-        "8 MB",
-        "16 MB or 32 MB"
+        "8 MiB",
+        "8, 16 or 32 MiB"
        ],
        [
-        "Sound program (Z80)",
-        "256 KB",
-        "512 KB, or 1 MB on MiSTer"
-       ],
-       [
-        "Arranged soundtrack (MiSTer)",
-        "none",
-        "a CPS+ pack of up to 2,048 tracks"
+        "Z80 program",
+        "256 KiB",
+        "256 KiB, 512 KiB or 1 MiB"
        ]
       ]
      }
     },
     {
-     "heading": "Main program",
-     "paragraphs": [
-      "The original 4 MB program area stays encrypted with the game's own key. The key decrypts only part of this area, often the first 1 MB.",
-      "The extension adds 4 MB at CPU addresses A00000 to DFFFFF. This area is not encrypted. The CPU can read data and run instructions there.",
-      "On MiSTer, a game can also have two more windows that are not encrypted: E00000 to FEFFFF (about 2 MB) and 500000 to 5FFFFF (1 MB). The game gets them when its header asks for a 12 MB program area. A game that does not ask sees the usual memory map.",
-      "The extension is not encrypted on purpose. CPS-2+ does not add a new security key, and no game gets a new key."
-     ]
-    },
-    {
-     "heading": "Graphics",
-     "paragraphs": [
-      "The graphics memory is 64 MB. The lower 32 MB is the original graphics. The upper 32 MB is new.",
-      "A sprite selects the upper half through its object entry. The game writes the entry through a second address, an alias of the object memory. A write through the usual address selects the lower half again.",
-      "A scroll-layer tile selects the upper half with bit 9 of its attribute word. Tiles from the two halves can mix in one layer.",
-      "Rendering does not change. Flips, priorities and palettes work as they do on CPS-2."
-     ]
-    },
-    {
-     "heading": "Sound",
-     "paragraphs": [
-      "The QSound sample memory uses a 25-bit address. A game can have 8, 16 or 32 MB of samples. The two Arrange editions use 16 MB.",
-      "The Z80 sound program can be 512 KB, or 1 MB on MiSTer. The program keeps its fixed 32 KB area. One more bit in the bank register selects 30 banks of 16 KB; at 1 MB, a second bit selects 62 banks.",
-      "The sound DSP and its program do not change.",
-      "On MiSTer, the core also plays CPS+ arranged soundtracks from a pack. A pack can hold up to 2,048 tracks. One track plays at a time, and the game's sound effects keep playing on QSound."
-     ]
-    },
-    {
-     "heading": "How a game asks for the extensions",
-     "paragraphs": [
-      "On MiSTer, the game's MRA file sends a header to the core. The header tells the core the size of each memory area. A stock game sends the stock header, and the core works as a stock CPS-2.",
-      "In HBMAME, the set definition gives the same sizes. Stock sets do not change.",
-      "A reset clears the sprite selections and the sound bank. The loaded game stays in memory."
-     ]
-    },
-    {
      "after": [
-      "Our Arrange kits include the CPS+ core, and so do the Ultra Street Fighter II and Final Fight EX (CPS-2) kits. You do not have to get it separately."
+      "In the 12 MiB image, ROM offsets 0x9f0000–0x9fffff and 0xb00000–0xbfffff are unmapped padding. The CPU retains work RAM at 0xff0000–0xffffff. When a profile omits a window, the address range keeps its stock decode.",
+      "Arcade Patches game builds use E and F for data and place new plaintext code in the 4 MiB extension window."
      ],
-     "heading": "Where it runs",
-     "list": [
-      "MiSTer: the CPS+ core, jtcps2-cpsplus. It needs a 128 MB SDRAM module. The core also plays the CPS+ arranged soundtracks. The extra program windows, the 1 MB sound program and packs of more than 128 tracks need the November 2026 core or later.",
-      "HBMAME: the CPS+ driver, cps2plus. It runs the sets vsavs01, vsavs02, vsav2s05, vsav2s06, vhunt2s02 and vhunt2s03.",
-      "CPS-2+ games do not run on the standard jtCPS2 core or in stock MAME."
-     ]
-    },
-    {
-     "after": [
-      "Each game image is about 92 MB, so it takes longer to load than a stock game."
+     "heading": "68000 program ROM",
+     "paragraphs": [
+      "The original window retains stock CPS-2 data reads and key-controlled opcode decryption. The installed key determines the opcode range within that window. Each extension window is read-only and returns the same plaintext bytes for data reads and instruction fetches."
      ],
-     "heading": "Games that use CPS-2+",
      "table": {
       "columns": [
-       "",
-       "Program extension",
-       "Graphics",
-       "Samples",
-       "Sound program"
+       "Window and profile",
+       "68000 addresses",
+       "ROM offset"
       ],
       "rows": [
        [
-        "Vampire Savior Arrange",
-        "4 MB",
-        "64 MB",
-        "16 MB",
-        "512 KB"
+        "Stock (all profiles)",
+        "0x000000 – 0x3fffff",
+        "0x000000"
        ],
        [
-        "Vampire Savior 2 Arrange",
-        "4 MB",
-        "64 MB (8 MB of new art in the upper half)",
-        "16 MB",
-        "256 KB"
+        "Extension (8 or 12 MiB)",
+        "0xa00000 – 0xdfffff",
+        "0x400000"
        ],
        [
-        "Night Warriors 2 Arrange / Vampire Hunter 2 Arrange",
-        "4 MB",
-        "64 MB (8 MB of new art in the upper half)",
-        "16 MB",
-        "512 KB"
+        "E (12 MiB)",
+        "0xe00000 – 0xfeffff",
+        "0x800000"
+       ],
+       [
+        "F (12 MiB)",
+        "0x500000 – 0x5fffff",
+        "0xa00000"
        ]
       ]
      }
     },
     {
-     "heading": "For game authors",
-     "list": [
-      "Put new encrypted code only in the range that the game's key decrypts. Put data anywhere.",
-      "Put new code that is not encrypted in the 4 MB extension.",
-      "Put more data that is not encrypted in the two extra windows, and ask for them with the 12 MB program header (MiSTer). Keep code that is not encrypted in the 4 MB extension.",
-      "Write every object entry through the alias when the sprite must use the upper graphics. Do this also for byte writes and reused slots.",
-      "Clear bit 9 of a scroll tile's attribute word for lower-half tiles. Make sure that the game does not use bit 9 for a different purpose.",
-      "Sample offsets are still 16 bits and wrap in a 64 KB bank.",
-      "A 1 MB sound program uses banks 0 to 61. Banks 62 and 63 read bank 0."
+     "after": [
+      "The object-list latch captures the selector with its entry. For a displayed sprite it supplies tile-code bit 18, above the stock two bank bits in bits 17–16. A multi-tile object shares those three bits across the whole block. Row increments wrap within the 16-bit tile code, and column increments wrap within its low nibble.",
+      "For Scroll 1, Scroll 2 and Scroll 3, attribute bit 9 (0x0200) supplies the selector separately for each tile. The 32 MiB offset applies after the stock layer-specific mapping, including when row scroll is active. A tile rejected by the stock mapper stays transparent."
+     ],
+     "heading": "Graphics and object RAM",
+     "paragraphs": [
+      "A graphics fetch uses the stock address in the lower 32 MiB when the extension selector is 0. A selector of 1 adds 0x02000000 bytes to that address.",
+      "The two 8 KiB object RAM banks each have 1,024 four-word entries. CPS-2+ adds one graphics selector bit per entry. In the standard object RAM page shown below, CPU address bit A15 XOR the bank-swap bit at 0x8040e0–0x8040e1 selects the physical bank. A13 mirrors each 8 KiB window, and A12–A3 select the entry within it. Reads through either A14 alias return the same object words. Each byte or word write stores A14 as the selector for the entire entry, so the last write to any part of an entry determines its selector."
+     ],
+     "table": {
+      "columns": [
+       "CPU window",
+       "Writes selecting lower 32 MiB",
+       "Writes selecting upper 32 MiB"
+      ],
+      "rows": [
+       [
+        "A15 = 0",
+        "0x700000 – 0x703fff",
+        "0x704000 – 0x707fff"
+       ],
+       [
+        "A15 = 1",
+        "0x708000 – 0x70bfff",
+        "0x70c000 – 0x70ffff"
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "The configured decoder controls mirroring independently of ROM padding. Banks outside its range mirror banks within it."
+     ],
+     "heading": "QSound sample ROM",
+     "paragraphs": [
+      "The sample byte address is ((bank × 0x10000) + offset) AND the configured address mask. CPS-2+ extends the DSP bank index from seven bits to as many as nine. The offset remains 16 bits and wraps within its 64 KiB bank. The decoder applies to both PCM and ADPCM sample fetches."
+     ],
+     "table": {
+      "columns": [
+       "Sample capacity",
+       "Bank bits",
+       "Byte address mask"
+      ],
+      "rows": [
+       [
+        "8 MiB (stock decoding)",
+        "7",
+        "0x07fffff"
+       ],
+       [
+        "16 MiB",
+        "8",
+        "0x0ffffff"
+       ],
+       [
+        "32 MiB",
+        "9",
+        "0x1ffffff"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Z80 program ROM",
+     "paragraphs": [
+      "The fixed ROM occupies Z80 addresses 0x0000–0x7fff. The 16 KiB window at 0x8000–0xbfff maps to linear ROM offset 0x8000 + (effective bank × 0x4000) + (address − 0x8000). Bank selection uses a write to 0xd003. On MiSTer, bit 7 still releases the QSound DSP from reset when set.",
+      "With an expanded Z80 ROM, a read from 0xd007 returns the standard QSound status bit in bit 7 and the value below in bits 6–0. The bank value is the effective bank after decoding."
+     ],
+     "table": {
+      "columns": [
+       "Z80 ROM",
+       "Bank select bits",
+       "Bank decoding",
+       "0xd007 bits 6–0"
+      ],
+      "rows": [
+       [
+        "256 KiB",
+        "3–0",
+        "Stock",
+        "Stock"
+       ],
+       [
+        "512 KiB",
+        "4–0",
+        "0–29 select themselves. 30 and 31 select bank 0.",
+        "0x60 OR bank"
+       ],
+       [
+        "1 MiB",
+        "5–0",
+        "0–61 select themselves. 62 and 63 select bank 0.",
+        "0x40 OR bank"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Reset and state",
+     "paragraphs": [
+      "A machine reset retains the ROMs and profile, clears both banks of object selectors and their latched copies, and selects Z80 bank 0. Where save states are supported, a restored state must reproduce the live and latched object selectors and the effective Z80 bank."
      ]
     },
     {
-     "heading": "Source and licenses",
+     "heading": "Profile selection and platform support",
      "paragraphs": [
-      "The CPS+ core is a GPL-3.0 fork of Jotego's jtcores. The source for the November 2026 core is at github.com/strygo/jtcores, revision 1eace3bd.",
-      "The HBMAME driver is one class, cps2plus_state. It adds to the standard CPS-2 driver and keeps the stock behavior."
+      "Emulator set definitions select the CPS-2+ board and sample decoder. Program and Z80 ROM sizes select the corresponding memory maps. The sizes in this specification describe logical ROMs. HBMAME's Z80 region also includes a 0x8000-byte loading gap after the fixed code."
+     ],
+     "table": {
+      "columns": [
+       "ROM",
+       "MiSTer",
+       "HBMAME and FinalBurn Neo"
+      ],
+      "rows": [
+       [
+        "68000",
+        "8 or 12 MiB",
+        "8 or 12 MiB"
+       ],
+       [
+        "QSound samples",
+        "16 or 32 MiB",
+        "8, 16 or 32 MiB"
+       ],
+       [
+        "Z80",
+        "256 KiB, 512 KiB or 1 MiB",
+        "256 or 512 KiB"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "MiSTer native image",
+     "paragraphs": [
+      "On MiSTer, the jtcps2-cpsplus core requires 128 MiB of SDRAM for the extended profiles. The MRA assembles the native image, which begins with a 128-byte header. The fixed header fields, region lengths and total image length must agree before the core enables the profile.",
+      "In the MiSTer header, bytes 0–7 mirror the Z80, sample, graphics and DSP starts in that order, as four little-endian 16-bit offsets in KiB from the payload start. Bytes 8–11 are zero. Bytes 12–15 are 43 32 02 07 for 16 MiB of samples or 43 32 03 07 for 32 MiB. Bytes 16–63 carry the stock configuration and key.",
+      "The descriptor at bytes 64–127 begins with the four ASCII bytes C2EX, a 16-bit version (2 or 3, matching the sample profile), and a 16-bit descriptor length of 64. Five pairs of 32-bit absolute file offsets and byte lengths follow. From byte 128, the contiguous regions hold the 68000 program, Z80 program, QSound samples, 8 KiB of DSP firmware and 64 MiB of graphics, in that order. The final four 32-bit fields hold the exact file length and three reserved zeros. All descriptor integers are little-endian."
+     ]
+    },
+    {
+     "heading": "CPS+ music playback on MiSTer",
+     "paragraphs": [
+      "CPS+ arranged soundtracks are an optional MiSTer feature. The November 2026 CPS+ core can load a separate CPK pack with up to 2,048 tracks. The pack maps selected sound commands to external playback and can suppress delivery to the Z80 by gating the shared-RAM handshake write. Unmapped commands continue to reach the native sound hardware."
      ]
     },
     {
@@ -191,28 +258,28 @@
      "table": {
       "columns": [
        "Date",
-       "MiSTer core",
-       "What changed"
+       "MiSTer core source",
+       "Changes"
       ],
       "rows": [
        [
         "November 28, 2026",
-        "November 2026 (source 1eace3bd)",
-        "Two more program windows that are not encrypted (E00000 to FEFFFF and 500000 to 5FFFFF), for games that ask for a 12 MB program area. A 1 MB sound program. Arranged soundtrack packs of up to 2,048 tracks instead of 128. These additions are on MiSTer only. Street Fighter Alpha 3 MAX is the first game that uses the program windows."
+        "1eace3bd",
+        "Added the 12 MiB program profile and 1 MiB Z80 profile. Raised the separate CPS+ pack limit from 128 to 2,048 tracks."
        ],
        [
         "October 7, 2026",
-        "October 2026 (source 9886018d)",
-        "First version: the 4 MB program extension, 64 MB of graphics, 16 or 32 MB of QSound samples and a 512 KB sound program. First used by the Vampire Savior 2 and Night Warriors 2 Arrange editions."
+        "9886018d",
+        "Introduced the 8 MiB program profile, 64 MiB graphics, 16 and 32 MiB QSound sample profiles, and 512 KiB Z80 ROM support."
        ]
       ]
      }
     }
    ],
    "slug": "cps2-plus",
-   "subtitle": "An extended CPS-2 system for MiSTer and HBMAME",
-   "summary": "Capcom's CPS-2 with more program memory, graphics, QSound samples and sound program. The Vampire Savior, Vampire Savior 2 and Night Warriors 2 Arrange editions need it.",
-   "title": "CPS-2+ hardware"
+   "subtitle": "Hardware interface and ROM profiles",
+   "summary": "The CPS-2+ specification defines the program ROM, graphics and sound extensions to stock Capcom CPS-2.",
+   "title": "CPS-2+ specification"
   }
  ],
  "patches": [
@@ -259,20 +326,36 @@
     "Choose from four colors for every fighter, including two extra colors.",
     "Play the full English Restoration in the USA edition, including retranslated victory quotes, continue prompts, Automode tips and endings. The Japan edition retains the original Japanese text.",
     "Practice without a time limit and adjust the dummy's behavior, guard, gauges, speed and Gems.",
-    "Choose Thanos's ending after clearing Arcade as Thanos."
+    "Choose Thanos's ending after clearing Arcade as Thanos.",
+    "Watch Anita's own ending after clearing Arcade as Anita."
    ],
    "collection_api": 1,
-   "date": "2026-11-25",
+   "date": "2026-11-29",
    "description": [
     "Marvel Super Heroes EX adds a free-play Console mode alongside the original Arcade mode. Choose from 13 fighters in both editions. The USA edition includes the full English Restoration."
    ],
    "game": "Marvel Super Heroes",
    "hardware": "CPS-2",
    "notes": [
-    "The RC1 kit supports MAME, HBMAME, FBNeo and MiSTer for both Japan and USA.",
+    "The kit supports MAME, HBMAME, FBNeo and MiSTer for both Japan and USA.",
     "On MiSTer, find the USA edition under Arcade Patches / Enhanced Versions and the Japan edition in its Japan subfolder."
    ],
    "release_history": [
+    {
+     "date": "2026-11-29",
+     "items": [
+      "Start now works in the demo after you quit Versus or Training. Before, it did nothing there until a restart, even after a later Arcade game ended.",
+      "Thanos no longer stands frozen and unhittable when you play him on his own arena in Versus or Training.",
+      "Anita has her own ending after clearing Arcade: three scenes from Night Warriors, ending with Donovan taking her home. It is in English in the USA edition and Japanese in the Japan edition.",
+      "Console mode's Normal speed now matches the arcade. It ran slightly slow before.",
+      "Doctor Doom and Thanos keep their chosen colors through their attacks, victory poses and effects, and Thanos's effects no longer tint the windows on Spider-Man's stage.",
+      "Player Select and victory portraits now show the color each fighter actually uses, including the two extra colors and Kick colors. In a Versus mirror match, the player who picks first keeps their color.",
+      "Against the computer in Versus, only you choose Normal or Turbo.",
+      "Training's Gem Setup now gives the Power and Time Gems you choose. The two were swapped.",
+      "The EX logo no longer stays on screen during a fight after choosing a random stage, and Anita's sword no longer lingers after the final ending. In the Japan edition, ending speaker names sit in a tab as in the USA edition."
+     ],
+     "version": "rc2"
+    },
     {
      "date": "2026-11-25",
      "items": [
@@ -293,7 +376,7 @@
    "subtitle": "Enhanced version",
    "summary": "Choose from 13 fighters and play Arcade, Versus or Training in Japan and USA editions.",
    "title": "Marvel Super Heroes EX",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": {
@@ -385,7 +468,7 @@
     "Japan build with the original Japanese text, a Japanese Apocalypse conversation and ending, and Japanese service menus",
     "Hold Start on Chun-Li for about two seconds to preview her alternate outfit; eight Turbo levels plus Normal"
    ],
-   "date": "2026-11-18",
+   "date": "2026-11-29",
    "description": [
     "X-Men vs. Street Fighter EX keeps the arcade tag-team game and adds a home-style Console mode. Start opens a title menu with Arcade, Versus, Training and Options. Versus supports a friend or the computer, with handicap and stage choices and win totals that carry through rematches. Training offers dummy, guard, gauge, speed and stage controls.",
     "Apocalypse is fully playable: he fights alone in his own arena with his six native commands, has a seven-fight Arcade route with Magneto and M. Bison as the final opponents, and gets his own ending. Akuma and Apocalypse have visible places on character select. The other fighters get the Saturn version's two extra colors, carried through portraits and effects, and mirror matches keep both sides' colors distinct. Holding Start on Chun-Li previews her alternate outfit.",
@@ -409,6 +492,19 @@
    "patch_noun": "patch",
    "release_history": [
     {
+     "date": "2026-11-29",
+     "items": [
+      "In Training, a fighter knocked down with life left now falls and gets up normally. Before, some hits left them frozen until hit again.",
+      "MODE SELECT and GAME SPEED show their original colors again.",
+      "Apocalypse's select space is now on the left and Akuma's on the right, each on his own series' side.",
+      "The EX logo appears on the title after you insert coins, and the PRESS START and credit text stay in front of it.",
+      "Rogue's and Wolverine's Heavy Kick colors now match their portraits.",
+      "The RANDOM stage preview in Versus and Training changes much faster.",
+      "Light Kick on the Console title returns to the demo, and the GAME MODE service setting shows its saved and changed colors like the other settings."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-11-18",
      "items": [
       "Adds fully playable Apocalypse with a solo Arcade route and ending, plus visible Akuma and Apocalypse select spaces.",
@@ -426,7 +522,7 @@
    "subtitle": "Enhanced version",
    "summary": "The tag-team arcade game with fully playable Apocalypse, extra colors, home-style modes and the Japanese stories in English. USA and Japan builds.",
    "title": "X-Men vs. Street Fighter EX",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": {},
@@ -2395,10 +2491,10 @@
    ],
    "requirements": {
     "link": {
-     "label": "About CPS-2+ hardware",
+     "label": "CPS-2+ specification",
      "url": "../cps2-plus/"
     },
-    "text": "These games need CPS-2+, an extended CPS-2 system with more memory. On MiSTer they need a 128 MB SDRAM module (a smaller one is not enough) and the CPS+ core, which the kit includes. On a computer they need HBMAME with the CPS+ driver, or a current FBNeo, which has these sets built in. They don't run on the standard jtCPS2 core or in stock MAME."
+    "text": "These editions require the CPS-2+ extensions. On MiSTer they use the included CPS+ core and require 128 MiB of SDRAM. On a computer, use the set built for HBMAME or FinalBurn Neo with a version of the emulator that supports this release."
    },
    "section": "restorations",
    "slug": "vsav-arrange",
@@ -2464,8 +2560,8 @@
      "url": "../vhunt2-arrange/"
     },
     {
-     "label": "CPS-2+ hardware",
-     "note": "how the extended system these sets need works",
+     "label": "CPS-2+ specification",
+     "note": "hardware reference for these CPS-2+ editions",
      "url": "../cps2-plus/"
     }
    ],
@@ -2516,10 +2612,10 @@
    ],
    "requirements": {
     "link": {
-     "label": "About CPS-2+ hardware",
+     "label": "CPS-2+ specification",
      "url": "../cps2-plus/"
     },
-    "text": "These games need CPS-2+, an extended CPS-2 system with more memory. On MiSTer they need a 128 MB SDRAM module (a smaller one is not enough) and the CPS+ core, which the kit includes. On a computer they need HBMAME with the CPS+ driver, or a current FBNeo, which has these sets built in. They don't run on the standard jtCPS2 core or in stock MAME."
+    "text": "These editions require the CPS-2+ extensions. On MiSTer they use the included CPS+ core and require 128 MiB of SDRAM. On a computer, use the set built for HBMAME or FinalBurn Neo with a version of the emulator that supports this release."
    },
    "section": "restorations",
    "slug": "vsav2-arrange",
@@ -2587,8 +2683,8 @@
      "url": "../vsav2-arrange/"
     },
     {
-     "label": "CPS-2+ hardware",
-     "note": "how the extended system these sets need works",
+     "label": "CPS-2+ specification",
+     "note": "hardware reference for these CPS-2+ editions",
      "url": "../cps2-plus/"
     }
    ],
@@ -2642,10 +2738,10 @@
    ],
    "requirements": {
     "link": {
-     "label": "About CPS-2+ hardware",
+     "label": "CPS-2+ specification",
      "url": "../cps2-plus/"
     },
-    "text": "These games need CPS-2+, an extended CPS-2 system with more memory. On MiSTer they need a 128 MB SDRAM module (a smaller one is not enough) and the CPS+ core, which the kit includes. On a computer they need HBMAME with the CPS+ driver, or a current FBNeo, which has these sets built in. They don't run on the standard jtCPS2 core or in stock MAME."
+    "text": "These editions require the CPS-2+ extensions. On MiSTer they use the included CPS+ core and require 128 MiB of SDRAM. On a computer, use the set built for HBMAME or FinalBurn Neo with a version of the emulator that supports this release."
    },
    "section": "restorations",
    "slug": "vhunt2-arrange",
@@ -2714,8 +2810,8 @@
      "url": "../ssf2-ex/"
     },
     {
-     "label": "CPS-2+ hardware",
-     "note": "how the extended system these sets need works",
+     "label": "CPS-2+ specification",
+     "note": "hardware reference for the CPS+ core used on MiSTer",
      "url": "../cps2-plus/"
     },
     {
@@ -2874,10 +2970,10 @@
    ],
    "requirements": {
     "link": {
-     "label": "About CPS-2+ hardware",
+     "label": "CPS-2+ specification",
      "url": "../cps2-plus/"
     },
-    "text": "On MiSTer these need a 128 MB SDRAM module and the CPS+ core, which the kit includes. The MAME sets run in unmodified MAME using its Hyper Street Fighter II loader. HBMAME needs a build that includes the Ultra Street Fighter II sets."
+    "text": "On MiSTer, the included CPS+ core provides arranged music and requires 128 MiB of SDRAM. The kit also builds sets for stock MAME, which runs them as Hyper Street Fighter II (hsf2 for USA and hsf2j for Japan). For HBMAME or FinalBurn Neo, use a version that includes the Ultra Street Fighter II sets."
    },
    "section": "restorations",
    "slug": "usf2-backport",
@@ -3758,8 +3854,8 @@
      "url": "../final-fight-ex/"
     },
     {
-     "label": "CPS-2+ hardware",
-     "note": "how the extended system the MiSTer builds use works",
+     "label": "CPS-2+ specification",
+     "note": "hardware reference for the CPS+ core used on MiSTer",
      "url": "../cps2-plus/"
     },
     {
@@ -3811,10 +3907,10 @@
    ],
    "requirements": {
     "link": {
-     "label": "About CPS-2+ hardware",
+     "label": "CPS-2+ specification",
      "url": "../cps2-plus/"
     },
-    "text": "On MiSTer these need a 128 MB SDRAM module and the CPS+ core, which the kit includes. Stock MAME uses the separate sfa3ud.zip written for each edition. HBMAME needs a build that includes the Final Fight EX sets."
+    "text": "On MiSTer, the included CPS+ core provides arranged music and voiced cutscenes and requires 128 MiB of SDRAM. Stock MAME uses the separate sfa3ud.zip built for each edition. For HBMAME or FinalBurn Neo, use a version that includes the Final Fight EX sets."
    },
    "section": "enhanced",
    "slug": "final-fight-ex-cps2",

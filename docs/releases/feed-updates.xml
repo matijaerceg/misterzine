@@ -6,7 +6,16 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Sun, 29 Nov 2026 13:42:36 +0000</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 15:59:28 +0000</lastBuildDate>
+<item>
+<title>[Updated] Firebeat_bm3 (Arcade core, 5 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bm3</link>
+<guid isPermaLink="false">ppriest:_Arcade/cores/Firebeat_bm3_20261129.rbf:2026-11-30T15:59:28+00:00</guid>
+<pubDate>Mon, 30 Nov 2026 15:59:28 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Beatmania III, Beatmania III Append 6th Mix, Beatmania III Append 7th Mix, Beatmania III Append Core Remix, Beatmania III The Final.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-30 (source: ppriest).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ppriest/Arcade-Firebeat_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] KonamiGXT1 (Arcade core, 5 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#ggreats2</link>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/qzkklogy.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1992 / Tecmo&lt;/p&gt;&lt;p&gt;Core: ppriest_Seta&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] R.C. Pro-Am (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#pc_rcpam</link>
-<guid isPermaLink="false">ongo:_Arcade/R.C. Pro-Am (PlayChoice-10).mra:2026-11-25T21:45:07+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 21:45:07 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_rcpam.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1987 / Rare&lt;/p&gt;&lt;p&gt;Core: ppriest_PlayChoice10&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

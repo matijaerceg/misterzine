@@ -2,6 +2,10 @@
 
 User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
+## 2026-11-30
+
+- Release tracker: Racin' Force (both versions) has new screenshots captured from the MiSTer core itself. The old ones were emulator frames that drew no road. Each version now shows its title, a race in progress and a third frame.
+
 ## 2026-11-27
 
 - The Sega SC-3000 listing now shows its maker, original release year (1983), a hardware photo, and how to start BASIC or a game.

@@ -78,6 +78,12 @@ OWNER_SHOTS = {
     # board's boot colour bars in both slots. Title, gameplay and team select
     # are native 512x384 MAME captures from MyAbandonware (2026-11-09).
     "heatof11": ("title_img", "snap_img", "third_img"),
+    # Racin' Force: every MAME capture on the web predates MAME's terrain
+    # renderer, so the road is a black half-screen. Title, a race in motion
+    # and a third frame were captured from ppriest's KonamiGXT1 core on a
+    # MiSTer (2026-11-30, 384x251), each version from its own MRA.
+    "racinfrc": ("title_img", "snap_img", "third_img"),
+    "racinfrcu": ("title_img", "snap_img", "third_img"),
 }
 MACHINE = re.compile(r'<machine\s+name="([^"]+)"[^>]*?(?:\scloneof="([^"]+)")?[^>]*>')
 

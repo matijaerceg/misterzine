@@ -43,7 +43,7 @@ from concurrent.futures import ThreadPoolExecutor
 from io import BytesIO
 from pathlib import Path
 from arcade_specs import merge_specs, parse_mra_specs, parse_current_specs
-from core_projects import refresh_official
+from core_projects import MSX_PROJECTS, refresh_official
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
@@ -953,10 +953,14 @@ SHARED_CORE_PROJECTS = {
 }
 
 
-def identify_shared_cores(files):
+def identify_shared_cores(files, old_files):
     cache = CACHEDIR / "official_core_projects.json"
-    official = json.loads(cache.read_text(encoding="utf-8"))["files"] if cache.exists() else {}
-    for path, meta in files.items():
+    evidence = json.loads(cache.read_text(encoding="utf-8")) if cache.exists() else {}
+    official = evidence.get("files", {})
+    names = evidence.get("msx_projects")
+    msx_titles = {name: MSX_PROJECTS[node][0] for node, name in (names or {}).items() if node in MSX_PROJECTS}
+    held = set()
+    for path, meta in list(files.items()):
         directory, _, filename = path.rpartition("/")
         if not filename.lower().endswith(".rbf"):
             continue
@@ -965,10 +969,22 @@ def identify_shared_cores(files):
         projects = SHARED_CORE_PROJECTS.get((directory, stem))
         if projects is None:
             continue
+        if names is not None:
+            projects = msx_titles
         digest, owners = official.get(path, (None, []))
         if digest != meta.get("hash") or len(owners) != 1 or owners[0] not in projects:
-            raise ValueError(f"Cannot identify shared core file {path} from its upstream project")
+            log(f"::warning::Holding unverified shared core {path} for review")
+            held.update(projects.values())
+            del files[path]
+            continue
         meta["catalog_title"] = projects[owners[0]] + title[len(stem):]
+    if held:
+        # Keep the last confirmed edition until its replacement can be identified.
+        confirmed = {core_name(meta["catalog_title"]) for meta in files.values() if meta.get("catalog_title")}
+        for path, meta in old_files.items():
+            title = meta.get("catalog_title") or title_from_path(path)
+            if path.startswith("_Computer/") and core_name(title) in held - confirmed:
+                files.setdefault(path, meta)
 
 
 def latest_snapshot(source_id):
@@ -988,9 +1004,9 @@ def catalog_files(con, source_id):
     last-seen hash per path) IS committed. Without this the diff engine would see
     no prior state, re-seed every run, and never log a going-forward event."""
     rows = con.execute(
-        "SELECT path, hash, title FROM catalog WHERE source_id=?", (source_id,)
+        "SELECT path, hash, title, size FROM catalog WHERE source_id=?", (source_id,)
     ).fetchall()
-    return {r["path"]: {"hash": r["hash"], "catalog_title": r["title"]} for r in rows}
+    return {r["path"]: {"hash": r["hash"], "catalog_title": r["title"], "size": r["size"]} for r in rows}
 
 
 def write_snapshot(source_id, timestamp, files):
@@ -1021,8 +1037,6 @@ def cmd_snapshot(args):
             else:
                 del files[path]
         files = tracked_files(source["id"], files)
-        if source["id"] == "distribution_mister":
-            identify_shared_cores(files)
         swept = purge_untracked(con, source["id"])
         if swept:
             log(f"  {source['name']}: purged {swept} untracked row(s)")
@@ -1099,6 +1113,8 @@ def cmd_snapshot(args):
         # An on-disk snapshot predating a SOURCE_SYSTEMS narrowing still lists
         # the untracked paths; drop them so they can't read as 'removed'.
         old_files = tracked_files(source["id"], old_files)
+        if source["id"] == "distribution_mister":
+            identify_shared_cores(files, old_files)
         events = []
 
         for path, meta in files.items():

@@ -24,6 +24,39 @@ SOURCE = "https://raw.githubusercontent.com/MiSTer-devel/Distribution_MiSTer/" +
 
 
 class OfficialProjectsTests(unittest.TestCase):
+    def test_msx_rename_archive_and_later_directory_cleanup(self):
+        archive, active = cp.MSX_PROJECTS
+        names = {archive: "MiSTer-devel/MSX-old_MiSTer", active: "MiSTer-devel/MSX_MiSTer"}
+        wiki = WIKI.replace(b"<!-- cores_list_end -->", b"| [Old](https://github.com/MiSTer-devel/MSX_MiSTer) |\n"
+                            b"| [New](https://github.com/MiSTer-devel/MSX1_MiSTer) |\n<!-- cores_list_end -->")
+        june = dict(ROM, name="MSX_20260603.rbf", oid="june")
+        nov = dict(ROM, name="MSX_20261118.rbf", oid="nov")
+        shipped = [june, nov]
+        releases = {archive: [june], active: [nov]}
+        def trees(requests):
+            for repo, ref, folder in requests:
+                if repo == cp.DIST:
+                    yield repo, repo, "main", shipped
+                elif repo in cp.MSX_PROJECTS or repo.split("/")[-1] in {"MSX_MiSTer", "MSX1_MiSTer"}:
+                    node = repo if repo in cp.MSX_PROJECTS else active
+                    yield node, names[node], "main", releases[node]
+                else:
+                    yield repo, repo, "main", []
+        with tempfile.TemporaryDirectory() as temp:
+            cache = Path(temp) / "official.json"
+            def refresh():
+                files = {"_Computer/" + e["name"]: {"hash": e["oid"]} for e in shipped}
+                cp.refresh_official({"base_files_url": SOURCE, "files": files}, cache, lambda _: wiki, read_trees=trees)
+                return json.loads(cache.read_text())["files"]
+            before = refresh()
+            self.assertEqual(before["_Computer/" + june["name"]][1], [names[archive]])
+            self.assertEqual(before["_Computer/" + nov["name"]][1], [names[active]])
+            releases[active].clear()
+            shipped.append(dict(nov, name="MSX_20261201.rbf", oid="unknown"))
+            after = refresh()
+            self.assertEqual(after["_Computer/" + nov["name"]], before["_Computer/" + nov["name"]])
+            self.assertEqual(after["_Computer/MSX_20261201.rbf"][1], [])
+
     def test_exact_build_branch_cache_retry_and_conflict(self):
         with tempfile.TemporaryDirectory() as temp:
             cache = Path(temp) / "official.json"
@@ -35,7 +68,7 @@ class OfficialProjectsTests(unittest.TestCase):
                     if repo == cp.DIST:
                         self.assertEqual((ref, path), ("a" * 40, "_Arcade/cores"))
                     file = second if repo.endswith("Second_MiSTer") else ROM
-                    result.append(("main", [file]))
+                    result.append((repo, repo if repo not in cp.MSX_PROJECTS else "MiSTer-devel/MSX", "main", [file]))
                 return result
             # The same blob in a console project cannot claim an arcade release.
             cp.refresh_official(db, cache, lambda _: WIKI, lambda _: None, trees)
@@ -168,8 +201,8 @@ class CatalogueProjectTests(unittest.TestCase):
                 self.assertTrue(links)
                 self.assertTrue(all(link.endswith("#MSX1") for link in links))
             files[following]["hash"] = "unverified replacement"
-            with self.assertRaisesRegex(ValueError, "Cannot identify shared core"):
-                snapshot(1797000000)
+            snapshot(1797000000)
+            self.assertEqual(publish(), rows)
 
     def test_source_filename_hash_and_url_only_changes(self):
         def row(sid, tag):

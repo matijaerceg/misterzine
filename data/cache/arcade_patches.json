@@ -2041,7 +2041,7 @@
     "Western character names, and Free Play in the operator menu"
    ],
    "collection_api": 1,
-   "date": "2026-10-06",
+   "date": "2026-12-01",
    "description": [
     "The original Japanese Vampire gives each fighter a pool of win quotes, and offers move advice after a loss. The USA version uses one English win quote per fighter and removes the advice.",
     "The English Restoration brings back the Japanese quote pools and bordered result panel, the complete ending dialogue, and all 85 continue tips, translated from the Japanese.",
@@ -2108,6 +2108,15 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-01",
+     "items": [
+      "Win quotes, continue tips and ending text use the large arcade lettering with natural letter spacing, and each ending page sits centered under its picture.",
+      "The endings and the attract-mode story have true black backgrounds instead of dark gray.",
+      "The startup screen shows RESTORATION and the build date."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-10-06",
      "items": [
       "First public release."
@@ -2122,7 +2131,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese Vampire in English, presented as Darkstalkers: every fighter’s win quotes, the complete endings, the continue advice and the voices the USA version left out.",
    "title": "Darkstalkers: The Night Warriors",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": {},
@@ -2134,7 +2143,7 @@
     "The Night Warriors title, Western character names and the USA operator menu"
    ],
    "collection_api": 1,
-   "date": "2026-10-06",
+   "date": "2026-12-01",
    "description": [
     "Night Warriors left a lot of Vampire Hunter behind. Every export version skips the epilogue that follows each ending. The endings were rewritten, with different page counts on most routes, and each fighter gets a handful of fixed win quotes where the Japanese game picks from a much larger pool.",
     "The English Restoration brings back all 14 epilogues, rebuilds the 112 ending pages with the Japanese scenes and pacing, and restores the full pool of 323 win quotes, all translated from the Japanese.",
@@ -2211,6 +2220,17 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-01",
+     "items": [
+      "Ending text and win quotes use the large arcade lettering with natural letter spacing. Ending pages need fewer, tidier lines and sit centered under each picture.",
+      "Lei-Lei's ending is easier to read: her text moves into the clear space above the artwork, with a shadow where it has to cross the art.",
+      "Ending backgrounds and the backdrops behind the ending pictures are true black instead of dark gray.",
+      "Fixed artwork flaws carried over from the arcade original: the gray border and brown patches around Donovan's ending picture, a black box in Bishamon's stage sky and a black line on Hsien-Ko's stage.",
+      "The startup screen shows RESTORATION and the build date."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-10-06",
      "items": [
       "First public release."
@@ -2226,7 +2246,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese Vampire Hunter in English, presented as Night Warriors: the epilogues every export version skipped, the endings as Japan told them, and every fighter’s full pool of win quotes.",
    "title": "Night Warriors: Darkstalkers' Revenge",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "builds": [
@@ -3735,6 +3755,7 @@
     ]
    },
    "changes": [
+    "Variable-width lettering for English win quotes, rival dialogue and endings",
     "The Japanese win quotes in English, with Japan's quote selection and button choices",
     "Rival dialogue, endings and continue advice translated from the Japanese game",
     "A wider win-quote box with centered English text",
@@ -3745,9 +3766,9 @@
     "USA, Asia and Japan builds"
    ],
    "collection_api": 1,
-   "date": "2026-10-13",
+   "date": "2026-12-01",
    "description": [
-    "Street Fighter Alpha's English versions have a smaller win-quote pool than Street Fighter Zero in Japan. The English Restoration brings the Japanese pool and its quote choices to the USA and Asia games, along with English rival dialogue, endings and continue advice based on the Japanese script.",
+    "Street Fighter Alpha's English versions have a smaller win-quote pool than Street Fighter Zero in Japan. The English Restoration brings the Japanese pool and its quote choices to the USA and Asia games, along with English rival dialogue, endings and continue advice based on the Japanese script. The English lettering uses proportional spacing in all three of those scenes.",
     "Win quotes are centered in a wider box. The Manual guard panel explains the difference between Manual and Auto. Red blood, the Japanese Auto guard default, Japanese move selection for computer opponents and Dramatic Battle music return, along with Capcom's later fixes for guard behavior and Rose's crouching heavy kick.",
     "The USA build keeps Street Fighter Alpha's title and character names. Asia keeps Street Fighter Zero's title with English text and export character names. Japan keeps its Japanese text and names and receives the shared fixes.",
     "This is a release candidate."
@@ -3771,6 +3792,13 @@
    "patch_noun": "restoration",
    "release_history": [
     {
+     "date": "2026-12-01",
+     "items": [
+      "English win quotes, rival dialogue and endings have variable-width lettering."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-10-13",
      "items": [
       "First release candidate with USA, Asia and Japan builds."
@@ -3786,7 +3814,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese win quotes, rival dialogue, endings and continue advice in English, with red blood, Auto guard and the original Dramatic Battle music.",
    "title": "Street Fighter Alpha: Warriors' Dreams",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "builds": [
@@ -4439,6 +4467,179 @@
    "subtitle": "English restoration",
    "summary": "The Japanese arcade game in English, with its full story, chapter titles and victory quotes.",
    "title": "Cyberbots: Fullmetal Madness",
+   "version": "rc1"
+  },
+  {
+   "artifact": {
+    "parents": [
+     "ssf2"
+    ]
+   },
+   "changes": [
+    "English win quotes, Continue tips and character endings from the Japanese arcade game.",
+    "Western fighter names and move calls, plus an English choice menu in Chun-Li’s ending.",
+    "USA warning and FBI screens, with the Japanese game’s service settings and ending timing.",
+    "The Challenger Wanted prompt lets a second player know they can join.",
+    "Stage art and presentation repairs, including corrected Cammy and Dee Jay move sounds and black backdrops where the original art calls for black."
+   ],
+   "date": "2026-12-01",
+   "description": [
+    "Play the Japanese Super Street Fighter II arcade game in English, including its win quotes, Continue tips and character endings. Fighter names and move calls use the familiar Western versions.",
+    "The Japanese game’s rules, match flow, service settings and ending timing carry through.",
+    "The kit builds ROM sets for MAME, HBMAME and FBNeo and includes a launcher for MiSTer.",
+    "This is a release candidate."
+   ],
+   "feedback": true,
+   "game": "Super Street Fighter II: The New Challengers (Japan 931005)",
+   "hardware": "Capcom CPS-2",
+   "hbmame": {
+    "complete": true,
+    "renames": {
+     "ssf.01": "ssf.01",
+     "ssf.13m": "ssf2re.13m",
+     "ssf.14m": "ssf2re.14m",
+     "ssf.15m": "ssf2re.15m",
+     "ssf.16m": "ssf2re.16m",
+     "ssf.17m": "ssf2re.17m",
+     "ssf.18m": "ssf2re.18m",
+     "ssf.19m": "ssf2re.19m",
+     "ssf.20m": "ssf2re.20m",
+     "ssf.q01": "ssf.q01",
+     "ssf.q02": "ssf.q02",
+     "ssf.q03": "ssf.q03",
+     "ssf.q04": "ssf.q04",
+     "ssf.q05": "ssf.q05",
+     "ssf.q06": "ssf.q06",
+     "ssf.q07": "ssf.q07",
+     "ssf.q08": "ssf.q08",
+     "ssf2j.key": "ssf2j.key",
+     "ssfj.03b": "ssf2re.03b",
+     "ssfj.04a": "ssf2re.04a",
+     "ssfj.05": "ssfj.05",
+     "ssfj.06b": "ssfj.06b",
+     "ssfj.07": "ssf2re.07"
+    },
+    "setname": "ssf2re"
+   },
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Super Street Fighter II (USA) [Restoration].mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Super Street Fighter II: The New Challengers (USA) [Restoration]",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "ssf2re",
+    "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+   },
+   "notes": [
+    "Supply your own Japanese 931005 arcade ROMs (ssf2j, with ssf2 if your set is split) and QSound firmware."
+   ],
+   "patch_kind": "English restoration patch",
+   "patch_noun": "restoration",
+   "release_history": [
+    {
+     "date": "2026-12-01",
+     "items": [
+      "First release candidate with English win quotes, Continue tips and character endings, plus Western fighter names and move calls.",
+      "Corrected Cammy and Dee Jay move sounds, several stage art issues, and visual glitches during character select, the intro and some endings."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "section": "restorations",
+   "set": "ssf2j",
+   "slug": "ssf2-restoration",
+   "status": "release-candidate",
+   "subtitle": "English restoration",
+   "summary": "The Japanese arcade game with English win quotes, Continue tips and endings and the familiar Western fighter names.",
+   "title": "Super Street Fighter II: The New Challengers",
+   "version": "rc1"
+  },
+  {
+   "artifact": {
+    "parents": [
+     "ssf2"
+    ]
+   },
+   "changes": [
+    "English tournament captions, win quotes, Continue tips and endings.",
+    "Western fighter names and move calls, plus an English choice menu in Chun-Li’s ending.",
+    "Japanese tournament rules, service settings and ending timing.",
+    "Corrected Cammy and Dee Jay move sounds, stage art and presentation."
+   ],
+   "date": "2026-12-01",
+   "description": [
+    "Play the Japanese Tournament Battle arcade game with English win quotes, Continue tips, endings and tournament captions. Fighter names and move calls use the familiar Western versions.",
+    "The kit builds ROM sets for MAME, HBMAME and FBNeo and includes a launcher for MiSTer. MAME supports four linked cabinets. HBMAME, FBNeo and MiSTer use single-cabinet mode.",
+    "This is a release candidate."
+   ],
+   "feedback": true,
+   "game": "Super Street Fighter II: Tournament Battle (Japan 931005)",
+   "hardware": "Capcom CPS-2",
+   "hbmame": {
+    "complete": true,
+    "renames": {
+     "ssf.01": "ssf.01",
+     "ssf.13m": "ssf2re.13m",
+     "ssf.14m": "ssf2re.14m",
+     "ssf.15m": "ssf2re.15m",
+     "ssf.16m": "ssf2re.16m",
+     "ssf.17m": "ssf2re.17m",
+     "ssf.18m": "ssf2re.18m",
+     "ssf.19m": "ssf2re.19m",
+     "ssf.20m": "ssf2re.20m",
+     "ssf.q01": "ssf.q01",
+     "ssf.q02": "ssf.q02",
+     "ssf.q03": "ssf.q03",
+     "ssf.q04": "ssf.q04",
+     "ssf.q05": "ssf.q05",
+     "ssf.q06": "ssf.q06",
+     "ssf.q07": "ssf.q07",
+     "ssf.q08": "ssf.q08",
+     "ssf2tbj.key": "ssf2tbj.key",
+     "ssfj.06tb": "ssfj.06tb",
+     "ssfj.07t": "ssf2tbre.07t",
+     "ssftj.03b": "ssf2tbre.03b",
+     "ssftj.04t": "ssf2tbre.04t",
+     "ssftj.05": "ssftj.05"
+    },
+    "setname": "ssf2tbre"
+   },
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Super Street Fighter II Tournament Battle (USA) [Single Cabinet].mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Super Street Fighter II: Tournament Battle (USA) [Single Cabinet]",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "ssf2tbre",
+    "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+   },
+   "notes": [
+    "Supply your own Japanese 931005 arcade ROMs (ssf2tbj, with ssf2 if your set is split) and QSound firmware.",
+    "Use stock MAME for four-station linked play. The MiSTer launcher is for single-cabinet play."
+   ],
+   "patch_kind": "English restoration patch",
+   "patch_noun": "restoration",
+   "release_history": [
+    {
+     "date": "2026-12-01",
+     "items": [
+      "First release candidate with English tournament captions, win quotes, Continue tips and character endings.",
+      "Corrected Cammy and Dee Jay move sounds, several stage art issues, and visual glitches during character select, the intro and some endings."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "section": "restorations",
+   "set": "ssf2tbj",
+   "slug": "ssf2tb-restoration",
+   "status": "release-candidate",
+   "subtitle": "English restoration",
+   "summary": "The Japanese Tournament Battle arcade game in English, with four-station play on stock MAME and a single-cabinet edition for MiSTer.",
+   "title": "Super Street Fighter II: Tournament Battle",
    "version": "rc1"
   }
  ],

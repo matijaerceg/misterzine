@@ -4482,7 +4482,7 @@
     "The Challenger Wanted prompt lets a second player know they can join.",
     "Stage art and presentation repairs, including corrected Cammy and Dee Jay move sounds and black backdrops where the original art calls for black."
    ],
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "description": [
     "Play the Japanese Super Street Fighter II arcade game in English, including its win quotes, Continue tips and character endings. Fighter names and move calls use the familiar Western versions.",
     "The Japanese game’s rules, match flow, service settings and ending timing carry through.",
@@ -4539,6 +4539,13 @@
    "patch_noun": "restoration",
    "release_history": [
     {
+     "date": "2026-12-02",
+     "items": [
+      "Ending text now sits centered below each picture instead of overlapping its lower edge."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-12-01",
      "items": [
       "First release candidate with English win quotes, Continue tips and character endings, plus Western fighter names and move calls.",
@@ -4554,7 +4561,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese arcade game with English win quotes, Continue tips and endings and the familiar Western fighter names.",
    "title": "Super Street Fighter II: The New Challengers",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": {
@@ -4568,7 +4575,7 @@
     "Japanese tournament rules, service settings and ending timing.",
     "Corrected Cammy and Dee Jay move sounds, stage art and presentation."
    ],
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "description": [
     "Play the Japanese Tournament Battle arcade game with English win quotes, Continue tips, endings and tournament captions. Fighter names and move calls use the familiar Western versions.",
     "The kit builds ROM sets for MAME, HBMAME and FBNeo and includes a launcher for MiSTer. MAME supports four linked cabinets. HBMAME, FBNeo and MiSTer use single-cabinet mode.",
@@ -4625,6 +4632,13 @@
    "patch_noun": "restoration",
    "release_history": [
     {
+     "date": "2026-12-02",
+     "items": [
+      "Ending text now sits centered below each picture instead of overlapping its lower edge."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-12-01",
      "items": [
       "First release candidate with English tournament captions, win quotes, Continue tips and character endings.",
@@ -4640,6 +4654,70 @@
    "subtitle": "English restoration",
    "summary": "The Japanese Tournament Battle arcade game in English, with four-station play on stock MAME and a single-cabinet edition for MiSTer.",
    "title": "Super Street Fighter II: Tournament Battle",
+   "version": "rc2"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "The definitive Cyberbots: the arcade game with everything the Saturn and PlayStation versions added, in USA (English) and Japan versions.",
+    "Console mode from the title screen: Arcade, Versus, Training and Options, with a pause menu.",
+    "Devilotte, Chiyomaru & Tessan and Shade are playable, each with a full story campaign, endings and win quotes.",
+    "Zero Gouki is playable in every mode and appears as a computer opponent, with his PlayStation theme on MiSTer.",
+    "Super-8, Gaits, Helion and Warlock sit on their own SPECIAL plate from the start. The original codes still work.",
+    "Versus against a friend or the computer, with handicap, rounds and stage choice.",
+    "Training without a time limit: choose the stage, the dummy’s action and guard, and full or normal gauges.",
+    "Options for difficulty, time limit, sound and voices.",
+    "Fully voiced on MiSTer: story scenes, endings and win quotes with a full English dub in the USA version and the Saturn’s Japanese voices in the Japan version.",
+    "The USA version is built on the Cyberbots English Restoration."
+   ],
+   "date": "2026-12-02",
+   "description": [
+    "Cyberbots EX is the definitive version of Cyberbots: Fullmetal Madness. It adds a Console mode with Arcade, Versus, Training and Options to the arcade game, and brings in every pilot and machine from the Saturn and PlayStation versions.",
+    "Devilotte, Chiyomaru & Tessan and Shade join the pilot select, each with their own story campaign, endings and win quotes. Zero Gouki (Zero Akuma in the USA version), the home versions’ secret machine, is playable in every mode and can appear as a computer opponent. The arcade game’s hidden machines, Super-8, Gaits, Helion and Warlock, can be chosen from the start on their own SPECIAL plate.",
+    "On MiSTer, story scenes, endings and win quotes are fully voiced: a full English dub in the USA version and the Saturn’s Japanese voices in the Japan version, whose endings also play the Saturn’s CD music.",
+    "The USA version is built on the Cyberbots English Restoration, so the arcade story and the added pilots’ stories are all in English. The Japan version is built on the Japanese arcade game and keeps its Japanese text. It runs in HBMAME and FBNeo builds that include the Cyberbots EX sets, and on MiSTer with the included CPS+ core and 128 MB SDRAM. This is a release candidate."
+   ],
+   "game": "Cyberbots: Fullmetal Madness",
+   "hardware": "Capcom CPS-2 with the CPS+ core",
+   "mister_hbmame": true,
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Cyberbots Fullmetal Madness (USA) [EX].mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Cyberbots Fullmetal Madness (USA) [EX]",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "cybotsex",
+    "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+   },
+   "related": [
+    {
+     "label": "Cyberbots: Fullmetal Madness (English restoration)",
+     "note": "The English version this edition builds on",
+     "url": "../cybots-restoration/"
+    }
+   ],
+   "release_history": [
+    {
+     "date": "2026-12-02",
+     "items": [
+      "First release candidate: the definitive Cyberbots, with Console mode, every pilot and machine from the Saturn and PlayStation versions, and fully voiced story scenes on MiSTer, in USA and Japan versions."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "requirements": {
+    "text": "Reconstruction requires your own Cyberbots (Japan 950420) arcade ROMs and the Japanese Saturn and PlayStation Cyberbots discs. MiSTer play requires the included CPS+ core and 128 MB SDRAM."
+   },
+   "section": "enhanced",
+   "set": "cybotsex / cybotsexj",
+   "slug": "cybots-ex",
+   "sort_title": "Cyberbots EX",
+   "status": "release-candidate",
+   "subtitle": "Enhanced version",
+   "summary": "The definitive Cyberbots: Console mode with Versus, Training and Options, every pilot and machine from the Saturn and PlayStation versions, and fully voiced story scenes on MiSTer in English and Japanese.",
+   "title": "Cyberbots EX",
    "version": "rc1"
   }
  ],

@@ -6,7 +6,16 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 11:01:07 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 16:08:34 +0000</lastBuildDate>
+<item>
+<title>[Updated] Odyssey 2 (Console core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#Odyssey2</link>
+<guid isPermaLink="false">distribution_mister:_Console/Odyssey2_20261202.rbf:2026-12-03T16:08:34+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 16:08:34 +0000</pubDate>
+<category>updated</category>
+<category>Console core</category>
+<description>&lt;p&gt;1978 / Magnavox&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-03 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Odyssey2_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Robot Bowl (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#robotbwl</link>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_bstar.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1989 / SNK (Nintendo of America license)&lt;/p&gt;&lt;p&gt;Core: ppriest_PlayChoice10&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Bases Loaded (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#pc_bload</link>
-<guid isPermaLink="false">ongo:_Arcade/Bases Loaded (Prototype, PlayChoice-10).mra:2026-11-25T21:45:07+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 21:45:07 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_bload.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1990 / Jaleco (Nintendo of America license)&lt;/p&gt;&lt;p&gt;Core: ppriest_PlayChoice10&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

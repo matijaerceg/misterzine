@@ -1,5 +1,5 @@
 {
-  "signature": "c4a1ea1f1c24957a13e971681f9c200be56bbd5d928f0bd3f2c7ad7355605421",
+  "signature": "07fb76ad98c0e239581ddd7195c7649e9d96946230c767267447921dce8511f5",
   "files": {
     "_Arcade/cores/10YardFight_20261026.rbf": [
       "bf3246352dee36c530be067fb7cbb2b3",
@@ -581,6 +581,12 @@
       "944e448b122494eb02bd9907d9955999",
       [
         "MiSTer-devel/Arcade-KickAndRun_MiSTer"
+      ]
+    ],
+    "_Arcade/cores/KillerInstinct_20261119.rbf": [
+      "fa7178721e90f12319b68c816437aa34",
+      [
+        "MiSTer-devel/Arcade-KillerInstinct_MiSTer"
       ]
     ],
     "_Arcade/cores/Klax_20261105.rbf": [
@@ -1501,6 +1507,12 @@
         "MiSTer-devel/EDSAC_MiSTer"
       ]
     ],
+    "_Computer/EXL100_20261202.rbf": [
+      "f6c4270ca7cbd8e42f05ec511d619f7b",
+      [
+        "MiSTer-devel/EXL100_MiSTer"
+      ]
+    ],
     "_Computer/Enterprise_20251125.rbf": [
       "241e64c6759bc47e0f1ba20d1a73f9b7",
       [
@@ -1662,6 +1674,10 @@
       [
         "MiSTer-devel/Oric_MiSTer"
       ]
+    ],
+    "_Computer/P2000T_20261202.rbf": [
+      "d05c7122918d6d5eab452b817c46becc",
+      []
     ],
     "_Computer/PC6001_20261113.rbf": [
       "4acf86cd7b43e58e86b84fd8c5f01fe4",
@@ -2155,10 +2171,16 @@
         "MiSTer-devel/NeoGeo_MiSTer"
       ]
     ],
-    "_Console/Odyssey2_20250717.rbf": [
-      "c386e0fed9f944c265f1810ad20ce082",
+    "_Console/Odyssey2_20261202.rbf": [
+      "157ae2918d1e462078ea432c817f53e6",
       [
         "MiSTer-devel/Odyssey2_MiSTer"
+      ]
+    ],
+    "_Console/PCFX_20261124.rbf": [
+      "091cc347a3127a2903fc89030dc3eb54",
+      [
+        "MiSTer-devel/PC-FX_MiSTer"
       ]
     ],
     "_Console/PSX_20260807.rbf": [

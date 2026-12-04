@@ -6,7 +6,34 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 17:36:33 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 21:45:55 +0000</lastBuildDate>
+<item>
+<title>[New] Indiana Jones And The Temple Of Doom (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#indytemp</link>
+<guid isPermaLink="false">rodimus:_Arcade/Indiana Jones And The Temple Of Doom.mra:2026-12-03T21:45:55+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 21:45:55 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/indytemp.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1985 / Atari Games&lt;/p&gt;&lt;p&gt;Core: Atari68K_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-03 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Atari68k_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Qix (Arcade core, 8 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#complexx</link>
+<guid isPermaLink="false">rodimus:_Arcade/cores/Qix_20261203.rbf:2026-12-03T21:45:55+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 21:45:55 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Complex X, Kram, Qix, Qix II, Slither, Space Dungeon, The Electric Yo-Yo, Zoo Keeper.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-03 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] S.S. Mission (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#ssmissin</link>
+<guid isPermaLink="false">kuzecores:_Arcade/S.S. Mission [MD].mra:2026-12-03T21:24:25+00:00</guid>
+<pubDate>Thu, 03 Dec 2026 21:24:25 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ssmissin.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1992 / Comad&lt;/p&gt;&lt;p&gt;Core: Arcade-NMK16_GunnailMD&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-03 (source: kuzecores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/kuzearcade/Arcade-NMK16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] Acrobat Mission (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#acrobatm</link>
@@ -879,33 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/hvymetal.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1985 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem1-2_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-01 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem1-2_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Noboranka (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#nob</link>
-<guid isPermaLink="false">rodimus:_Arcade/Noboranka.mra:2026-12-01T23:27:43+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 23:27:43 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/nob.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1986 / Coreland / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: SegaSystem1-2_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-01 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem1-2_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Qwak (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#qwak</link>
-<guid isPermaLink="false">rodimus:_Arcade/Qwak.mra:2026-12-01T23:27:43+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 23:27:43 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/qwak.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1982 / Atari&lt;/p&gt;&lt;p&gt;Core: Centipede_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-01 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Centipede_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Runaway (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#runaway</link>
-<guid isPermaLink="false">rodimus:_Arcade/Runaway.mra:2026-12-01T23:27:43+00:00</guid>
-<pubDate>Tue, 01 Dec 2026 23:27:43 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/runaway.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1982 / Atari&lt;/p&gt;&lt;p&gt;Core: Centipede_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-01 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Centipede_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -6,7 +6,34 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Thu, 03 Dec 2026 21:45:55 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:12:05 +0000</lastBuildDate>
+<item>
+<title>[Updated] Qix (Arcade core, 8 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#complexx</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/Qix_20261203.rbf:2026-12-04T08:12:05+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 08:12:05 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Complex X, Kram, Qix, Qix II, Slither, Space Dungeon, The Electric Yo-Yo, Zoo Keeper.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] MSX (MSX1, MSX2, MSX2+ and turboR) (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MSX1</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MSX_20261203.rbf:2026-12-04T08:12:05+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 08:12:05 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1983 / ASCII/Microsoft&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MSX_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] P2000T (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#P2000T</link>
+<guid isPermaLink="false">distribution_mister:_Computer/P2000T_20261203.rbf:2026-12-04T08:12:05+00:00</guid>
+<pubDate>Fri, 04 Dec 2026 08:12:05 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/P2000T_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Qix (Arcade core, 8 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#complexx</link>
@@ -17,7 +44,7 @@
 <description>&lt;p&gt;Serves: Complex X, Kram, Qix, Qix II, Slither, Space Dungeon, The Electric Yo-Yo, Zoo Keeper.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-03 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Qix_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] S.S. Mission (Arcade)</title>
+<title>[Updated] S.S. Mission (kuzearcade) (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#ssmissin</link>
 <guid isPermaLink="false">kuzecores:_Arcade/S.S. Mission [MD].mra:2026-12-03T21:24:25+00:00</guid>
 <pubDate>Thu, 03 Dec 2026 21:24:25 +0000</pubDate>
@@ -879,33 +906,6 @@
 <category>updated</category>
 <category>Computer core</category>
 <description>&lt;p&gt;1989 / Apple&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacSE30_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] 1942 (PlayChoice-10) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#pc_1942</link>
-<guid isPermaLink="false">ongo:_Arcade/1942 (PlayChoice-10).mra:2026-11-25T21:45:07+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 21:45:07 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_1942.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1987 / Capcom&lt;/p&gt;&lt;p&gt;Core: ppriest_PlayChoice10&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Age Of Heroes - Silkroad 2 (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#aoh</link>
-<guid isPermaLink="false">ongo:_Arcade/Age Of Heroes - Silkroad 2 (v0.63 - 2001-02-07).mra:2026-11-25T21:45:07+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 21:45:07 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/aoh.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 2001 / Unico&lt;/p&gt;&lt;p&gt;Core: ppriest_Vamphalf&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Balloon Fight (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#pc_bfght</link>
-<guid isPermaLink="false">ongo:_Arcade/Balloon Fight (PlayChoice-10).mra:2026-11-25T21:45:07+00:00</guid>
-<pubDate>Wed, 25 Nov 2026 21:45:07 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_bfght.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1984 / Nintendo&lt;/p&gt;&lt;p&gt;Core: ppriest_PlayChoice10&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-11-25 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

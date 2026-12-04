@@ -1,5 +1,5 @@
 {
-  "signature": "d6d2fd6e9931bd7727a732b6d31389ac59a6431872202bdfb4a96df18f693daf",
+  "signature": "c86e629ba9610036017b3dc826f707e1ebd4dbe122101451c13494f2d8e4c5b4",
   "files": {
     "_Arcade/cores/10YardFight_20261026.rbf": [
       "bf3246352dee36c530be067fb7cbb2b3",
@@ -709,6 +709,30 @@
         "MiSTer-devel/Arcade-MysticMarathon_MiSTer"
       ]
     ],
+    "_Arcade/cores/NMK16_AfegaMD_20261203.rbf": [
+      "54ca3352b90d0f9fb86130af7d27d42b",
+      [
+        "MiSTer-devel/Arcade-NMK16_MiSTer"
+      ]
+    ],
+    "_Arcade/cores/NMK16_GunnailMD_20261203.rbf": [
+      "d6c0e226b0733ce16030fe81c5b97903",
+      [
+        "MiSTer-devel/Arcade-NMK16_MiSTer"
+      ]
+    ],
+    "_Arcade/cores/NMK16_Macross2MD_20261203.rbf": [
+      "0a745759d2449ee0be3b4097263dcfa5",
+      [
+        "MiSTer-devel/Arcade-NMK16_MiSTer"
+      ]
+    ],
+    "_Arcade/cores/NMK16_RapheroMD_20261203.rbf": [
+      "69504e9c99e60fba66c143ca7a3433be",
+      [
+        "MiSTer-devel/Arcade-NMK16_MiSTer"
+      ]
+    ],
     "_Arcade/cores/NaughtyBoy_20260714.rbf": [
       "f21fdbe8b3b1ea685a46ca6159c7b320",
       [
@@ -847,9 +871,11 @@
         "MiSTer-devel/Arcade-QBert_MiSTer"
       ]
     ],
-    "_Arcade/cores/Qix_20261114.rbf": [
-      "3412404122c32e6fa3be7805ea7eb9ef",
-      []
+    "_Arcade/cores/Qix_20261203.rbf": [
+      "ba2590e328ba3174dc363101441af65b",
+      [
+        "MiSTer-devel/Arcade-Qix_MiSTer"
+      ]
     ],
     "_Arcade/cores/Raiden2_20260825.rbf": [
       "39fbceeee36e85ec61e900ff5df02007",
@@ -1577,8 +1603,8 @@
         "MiSTer-devel/Lynx48_MiSTer"
       ]
     ],
-    "_Computer/MSX_20261201.rbf": [
-      "674c02530df6a5b84c4b07d15e460e16",
+    "_Computer/MSX_20261203.rbf": [
+      "f90a2033fe367a44b258633d2d08f79b",
       [
         "MiSTer-devel/MSX_MiSTer"
       ]
@@ -1673,9 +1699,11 @@
         "MiSTer-devel/Oric_MiSTer"
       ]
     ],
-    "_Computer/P2000T_20261202.rbf": [
-      "d05c7122918d6d5eab452b817c46becc",
-      []
+    "_Computer/P2000T_20261203.rbf": [
+      "0df60d42c7e37a6b49fe8623d84f4717",
+      [
+        "MiSTer-devel/P2000T_MiSTer"
+      ]
     ],
     "_Computer/PC6001_20261113.rbf": [
       "4acf86cd7b43e58e86b84fd8c5f01fe4",
@@ -2365,7 +2393,8 @@
   "msx_history": {
     "14ec9357327276675cdfadec9a6ba7130da5b9b8": "MDEwOlJlcG9zaXRvcnkxMDUyOTUwMzM=",
     "8d50c054ff7e664b73e417d781d7bd418a7b9fd7": "R_kgDOIiLORw",
-    "1f9069536ec087d407c805973e6931b6b818c1c8": "R_kgDOIiLORw"
+    "1f9069536ec087d407c805973e6931b6b818c1c8": "R_kgDOIiLORw",
+    "65d38399fa449c732b0150626f1b8b49bbe1a14c": "R_kgDOIiLORw"
   },
   "msx_projects": {
     "R_kgDOIiLORw": "MiSTer-devel/MSX_MiSTer",

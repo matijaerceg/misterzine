@@ -284,6 +284,192 @@
  ],
  "patches": [
   {
+   "artifact": {
+    "parents": [],
+    "variants": [
+     {
+      "fbneo": {
+       "renames": {
+        "vam.01": "vamex.01",
+        "vam.02": "vam.02",
+        "vam.11m": "vamex.11m",
+        "vam.12m": "vamex.12m",
+        "vam.13m": "vamex.13m",
+        "vam.14m": "vam.14m",
+        "vam.15m": "vamex.15m",
+        "vam.16m": "vam.16m",
+        "vam.17m": "vamex.17m",
+        "vam.18m": "vam.18m",
+        "vam.19m": "vamex.19m",
+        "vam.20m": "vam.20m",
+        "vamj.03a": "vamex.03a",
+        "vamj.04b": "vamex.04b",
+        "vamj.05a": "vamex.05a",
+        "vamj.06a": "vamex.06a",
+        "vamj.07a": "vamex.07a",
+        "vamj.08a": "vamj.08a",
+        "vamj.09a": "vamex.09a",
+        "vamj.10a": "vamex.10a",
+        "vampj.key": "vampj.key"
+       },
+       "setname": "dstlkex"
+      },
+      "hbmame": {
+       "complete": true,
+       "renames": {
+        "vam.01": "vamex.01",
+        "vam.02": "c53.m2",
+        "vam.11m": "vamex.11m",
+        "vam.12m": "vamex.12m",
+        "vam.13m": "vamex.13m",
+        "vam.14m": "c53.c5",
+        "vam.15m": "vamex.15m",
+        "vam.16m": "c53.c6",
+        "vam.17m": "vamex.17m",
+        "vam.18m": "c53.c7",
+        "vam.19m": "vamex.19m",
+        "vam.20m": "c53.c8",
+        "vamj.03a": "vamex.03a",
+        "vamj.04b": "vamex.04b",
+        "vamj.05a": "vamex.05a",
+        "vamj.06a": "vamex.06a",
+        "vamj.07a": "vamex.07a",
+        "vamj.08a": "c53j.p6",
+        "vamj.09a": "vamex.09a",
+        "vamj.10a": "vamex.10a",
+        "vampj.key": "vampj.key"
+       },
+       "setname": "dstlkex"
+      },
+      "key": "usa",
+      "label": "USA (English)",
+      "mra": {
+       "filename": "Darkstalkers The Night Warriors (USA) [EX].mra",
+       "name": "Darkstalkers: The Night Warriors (USA) [EX]",
+       "region": "USA",
+       "setname": "dstlkex"
+      }
+     },
+     {
+      "fbneo": {
+       "renames": {
+        "vam.01": "vamex.01",
+        "vam.02": "vam.02",
+        "vam.11m": "vamex.11m",
+        "vam.12m": "vamex.12m",
+        "vam.13m": "vamexj.13m",
+        "vam.14m": "vam.14m",
+        "vam.15m": "vamexj.15m",
+        "vam.16m": "vam.16m",
+        "vam.17m": "vamexj.17m",
+        "vam.18m": "vam.18m",
+        "vam.19m": "vamexj.19m",
+        "vam.20m": "vam.20m",
+        "vamj.03a": "vamexj.03a",
+        "vamj.04b": "vamexj.04b",
+        "vamj.05a": "vamex.05a",
+        "vamj.06a": "vamex.06a",
+        "vamj.07a": "vamex.07a",
+        "vamj.08a": "vamj.08a",
+        "vamj.09a": "vamexj.09a",
+        "vamj.10a": "vamexj.10a",
+        "vampj.key": "vampj.key"
+       },
+       "setname": "dstlkexj"
+      },
+      "hbmame": {
+       "complete": true,
+       "renames": {
+        "vam.01": "vamex.01",
+        "vam.02": "c53.m2",
+        "vam.11m": "vamex.11m",
+        "vam.12m": "vamex.12m",
+        "vam.13m": "vamexj.13m",
+        "vam.14m": "c53.c5",
+        "vam.15m": "vamexj.15m",
+        "vam.16m": "c53.c6",
+        "vam.17m": "vamexj.17m",
+        "vam.18m": "c53.c7",
+        "vam.19m": "vamexj.19m",
+        "vam.20m": "c53.c8",
+        "vamj.03a": "vamexj.03a",
+        "vamj.04b": "vamexj.04b",
+        "vamj.05a": "vamex.05a",
+        "vamj.06a": "vamex.06a",
+        "vamj.07a": "vamex.07a",
+        "vamj.08a": "c53j.p6",
+        "vamj.09a": "vamexj.09a",
+        "vamj.10a": "vamexj.10a",
+        "vampj.key": "vampj.key"
+       },
+       "setname": "dstlkexj"
+      },
+      "key": "japan",
+      "label": "Japan (Japanese)",
+      "mra": {
+       "filename": "Vampire The Night Warriors (Japan) [EX].mra",
+       "name": "Vampire: The Night Warriors (Japan) [EX]",
+       "region": "Japan",
+       "setname": "vampireex",
+       "subdir": "_Japan"
+      }
+     }
+    ]
+   },
+   "changes": [
+    "Open Arcade, Versus, Training, and Options from the Console title screen, with pause and quick restart.",
+    "Play as Huitzil and Pyron across all modes and finish their full Arcade stories with their Vampire Hunter ending themes.",
+    "Fight a friend or the CPU in Versus, pick a stage and individual handicaps, and track wins with a results screen.",
+    "Practice with a configurable Training dummy and set each fighter’s Special gauge.",
+    "See Pyron join the attract sequence and Huitzil get his own entrance. Use Huitzil’s completed Plasma Beam and Pyron’s new forward medium punch animation, and see Demitri’s restored Chaos Flare sparks.",
+    "Keep the original and alternate colors and choose eight Night Warriors palettes for every fighter using Player Select shortcuts.",
+    "Read the English restoration’s win quotes, endings, and continue advice in Darkstalkers EX, or play in the original Japanese as Vampire EX."
+   ],
+   "collection_api": 1,
+   "date": "2026-12-04",
+   "description": [
+    "Darkstalkers EX is the definitive edition of the original arcade game. Its full Console mode puts Arcade, Versus, Training, and Options on the title screen. Set up a match against a friend or the CPU, or practice with a configurable dummy.",
+    "Huitzil and Pyron join the full twelve-fighter roster with playable Arcade runs and complete endings scored with their Vampire Hunter themes. An updated attract sequence, restored fighter animations and moves, and Night Warriors colors bring more of the series to the original game.",
+    "Darkstalkers EX builds on the English restoration of the Japanese arcade script. Vampire EX keeps the original Japanese presentation. Both editions are built from Vampire: The Night Warriors (Japan 940705) for MAME, MiSTer, Darksoft CPS-2, and HBMAME and FBNeo versions with the EX sets.",
+    "This is a release candidate."
+   ],
+   "game": "Vampire: The Night Warriors (Japan 940705)",
+   "hardware": "Capcom CPS-2",
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "platform": "CPS-2",
+    "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+   },
+   "notes": [
+    "Supply your Japan 940705 vampj ROMs and their QSound firmware. The kit accepts matching ROMs from complete, split, merged, or extracted collections. FBNeo and HBMAME use dstlkex for USA and dstlkexj for Japan.",
+    "This fan patch is unaffiliated with Capcom. Supply your own original game dump."
+   ],
+   "patch_kind": "EX edition patch",
+   "patch_noun": "edition",
+   "release_history": [
+    {
+     "date": "2026-12-04",
+     "items": [
+      "Added full Console mode with Arcade, Versus, Training, and Options. Versus supports human and CPU opponents, stage selection, handicaps, and match records. Training has a configurable dummy, gauges, and quick restart.",
+      "Made Huitzil and Pyron playable in all modes, including complete Arcade endings with their Vampire Hunter themes.",
+      "Updated the attract sequence and restored fighter intros, moves, and effects, including Huitzil’s entrance and Plasma Beam, Pyron’s forward medium punch animation, and Demitri’s Chaos Flare sparks.",
+      "Added eight Night Warriors palettes for every fighter alongside both original Darkstalkers colors.",
+      "Built the USA edition on the English restoration and retained the original Japanese text in Vampire EX."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "section": "enhanced",
+   "set": "vampj",
+   "slug": "dstlk-ex",
+   "status": "release-candidate",
+   "subtitle": "Enhanced version",
+   "summary": "The definitive original Darkstalkers, with full Console mode, both bosses playable, restored fighter animations, and the English restoration.",
+   "title": "Darkstalkers: The Night Warriors EX",
+   "version": "rc1"
+  },
+  {
    "changes": [
     "Read the Japanese revision’s victory quotes, continue prompts, Automode tips and endings in English.",
     "Unlock Doctor Doom, Thanos and Anita with their original Japanese codes. Anita has a nameplate on both lifebars.",

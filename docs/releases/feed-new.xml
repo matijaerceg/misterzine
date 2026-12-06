@@ -6,7 +6,16 @@
 <description>Cores and arcade games newly added to the public MiSTer databases. See feed.xml for updates too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-new.xml"/>
-<lastBuildDate>Sat, 05 Dec 2026 06:47:50 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 03:45:00 +0000</lastBuildDate>
+<item>
+<title>[New] XL1200 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#XL1200</link>
+<guid isPermaLink="false">distribution_mister:_Computer/XL1200_20261201.rbf:2026-12-06T03:45:00+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 03:45:00 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Symbolics-XL1200_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] Osborne (Computer core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#Osborne</link>
@@ -897,15 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sabotenb.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1992 / NMK / Tecmo&lt;/p&gt;&lt;p&gt;Core: NMK16_GunnailMD&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-NMK16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Spectrum 2000 (NMK16_AfegaMD) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#spectrum-2000-nmk16-afegamd</link>
-<guid isPermaLink="false">distribution_mister:_Arcade/Spectrum 2000 (vertical, Korea) [MD].mra:2026-12-04T08:12:05+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 08:12:05 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/spec2k.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 2000 / Yona Tech&lt;/p&gt;&lt;p&gt;Core: NMK16_AfegaMD&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-NMK16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

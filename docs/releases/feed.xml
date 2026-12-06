@@ -6,7 +6,52 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Sat, 05 Dec 2026 22:46:03 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 03:45:00 +0000</lastBuildDate>
+<item>
+<title>[Updated] Arabian (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#arabian</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/Arabian_20261205.rbf:2026-12-06T03:45:00+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 03:45:00 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/arabian.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1983 / Sun Electronics&lt;/p&gt;&lt;p&gt;Core: Arabian&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Arabian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] BluePrint (Arcade core, 3 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#blueprnt</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/BluePrint_20261205.rbf:2026-12-06T03:45:00+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 03:45:00 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Blue Print, Grasspin, Saturn (Zilec).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-BluePrint_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] S32 (Arcade core, 18 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#arescue</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/S32_20261205.rbf:2026-12-06T03:45:00+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 03:45:00 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Air Rescue (S32), Alien3: The Gun (S32), Arabian Fight (S32), Burning Rival (S32), Dark Edge (S32), Dragon Ball Z: V.R. V.S. (S32), F1 Exhaust Note, F1 Super Lap, Golden Axe: The Revenge of Death Adder (S32), Holosseum (S32), Jurassic Park (S32), Rad Mobile (S32), Rad Rally (S32), SegaSonic The Hedgehog (S32), Slip Stream (S32), Spider-Man: The Videogame (S32), Super Visual Football: European Sega Cup (S32), The J.League 1994.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-SegaSystem32_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Tatung Einstein (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#TatungEinstein</link>
+<guid isPermaLink="false">distribution_mister:_Computer/TatungEinstein_20261205.rbf:2026-12-06T03:45:00+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 03:45:00 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1984 / Tatung&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/TatungEinstein_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] XL1200 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#XL1200</link>
+<guid isPermaLink="false">distribution_mister:_Computer/XL1200_20261201.rbf:2026-12-06T03:45:00+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 03:45:00 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Symbolics-XL1200_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Odyssey 2 (Console core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#Odyssey2</link>
@@ -861,51 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bigkarnk.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1991 / Gaelco&lt;/p&gt;&lt;p&gt;Core: jtgae1&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/gae1"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Biomechanical Toy (Jotego) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#biomtoy</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Biomechanical Toy (ver. 1.0.1885, checksum 69f5e032).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/biomtoy.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1995 / Gaelco / Zeus&lt;/p&gt;&lt;p&gt;Core: jtgae1&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/gae1"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Bionic Commando (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#bionicc</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Bionic Commando (Euro).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bionicc.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1987 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtbiocom&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/biocom"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Black Tiger (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#blktiger</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Black Tiger.mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/blktiger.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1987 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtbtiger&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/btiger"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Blast Off (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#blastoff</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Blast Off (Japan).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/blastoff.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1989 / Namco&lt;/p&gt;&lt;p&gt;Core: jtshouse&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/shouse"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Blazer (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#blazer</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Blazer (Japan).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/blazer.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1987 / Namco&lt;/p&gt;&lt;p&gt;Core: jtshouse&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/shouse"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

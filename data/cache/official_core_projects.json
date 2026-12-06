@@ -1,5 +1,5 @@
 {
-  "signature": "d5f479f8dde94bea0a430b377db630e56bbc4f08ee95389dad26db2517527927",
+  "signature": "4fcf78a324943226a296372ce52edc78449e18ce04c823830769fe535d5a9141",
   "files": {
     "_Arcade/cores/10YardFight_20261026.rbf": [
       "bf3246352dee36c530be067fb7cbb2b3",
@@ -25,8 +25,8 @@
         "MiSTer-devel/Arcade-Alpha68k_MiSTer"
       ]
     ],
-    "_Arcade/cores/Arabian_20261204.rbf": [
-      "451bb97dd44998c901c6141bfbbe4d60",
+    "_Arcade/cores/Arabian_20261205.rbf": [
+      "a2a3af243ba39b876b6af7ee7b02e466",
       [
         "MiSTer-devel/Arcade-Arabian_MiSTer"
       ]
@@ -133,11 +133,9 @@
         "MiSTer-devel/Arcade-BloodBros_MiSTer"
       ]
     ],
-    "_Arcade/cores/BluePrint_20261204.rbf": [
-      "cfe90e231ac87c882bb694ec87ef073d",
-      [
-        "MiSTer-devel/Arcade-BluePrint_MiSTer"
-      ]
+    "_Arcade/cores/BluePrint_20261205.rbf": [
+      "e6a53ce3631937df5d7056905ba9a6ee",
+      []
     ],
     "_Arcade/cores/BombJack_20240804.rbf": [
       "90464a25f9fb7239257b4d39eeae2fa2",
@@ -937,8 +935,8 @@
         "MiSTer-devel/Arcade-RushnAttack_MiSTer"
       ]
     ],
-    "_Arcade/cores/S32_20261125.rbf": [
-      "654a11808f70a996e03ee657b4acc6eb",
+    "_Arcade/cores/S32_20261205.rbf": [
+      "41e1f18d14f1e0c3930b3e297f7877db",
       [
         "MiSTer-devel/Arcade-SegaSystem32_MiSTer"
       ]
@@ -1891,8 +1889,8 @@
         "MiSTer-devel/Tandy1000_MiSTer"
       ]
     ],
-    "_Computer/TatungEinstein_20250907.rbf": [
-      "06e9fc3b361a5015c14e42229998b80c",
+    "_Computer/TatungEinstein_20261205.rbf": [
+      "5cfc6f5f80e2d9843aab35535af85830",
       [
         "MiSTer-devel/TatungEinstein_MiSTer"
       ]
@@ -1955,6 +1953,12 @@
       "68904fecec885e153572e2887188262e",
       [
         "MiSTer-devel/X68000_MiSTer"
+      ]
+    ],
+    "_Computer/XL1200_20261201.rbf": [
+      "fdce456748602b8a3df70ae1ef23a3ab",
+      [
+        "MiSTer-devel/Symbolics-XL1200_MiSTer"
       ]
     ],
     "_Computer/ZX-Spectrum_20260823.rbf": [

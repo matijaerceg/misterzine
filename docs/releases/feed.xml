@@ -6,7 +6,25 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 22:48:56 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 12:09:25 +0000</lastBuildDate>
+<item>
+<title>[Updated] DECOCassette (Arcade core, 39 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#cadanglr</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/DECOCassette_20261206.rbf:2026-12-07T12:09:25+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 12:09:25 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Angler Dangler, Astro Fantasia, Boulder Dash, Burger Time (DECO), Burnin' Rubber (DECO), Cluster Buster, DECO Darksoft Multigame, DECO Test Tape, DECO Widel Multigame, DS Telejan, Explorer, Fighting Ice Hockey, Flash Boy, Flying Ball, Highway Chase, Lock'n'Chase, Lucky Poker, Manhattan, Mission-X, Nebula, Night Star, Ocean to Ocean, Oozumou - The Grand Sumo, Peter Pepper's Ice Cream Factory, Pro Bowling, Pro Soccer, Pro Tennis, Rootin' Tootin', Scrum Try, Skater, Super Astro Fighter, Super Doubles Tennis, Sweet Heart, Terranean, The Tower, Tornado, Tournament Pro Golf, Treasure Island, Zeroize.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-DECOCassette_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] rmFmTownsIIMX (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#rmFmTownsIIMX</link>
+<guid isPermaLink="false">rmcores:_Computer/rmFmTownsIIMX_20261206.rbf:2026-12-07T09:06:00+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 09:06:00 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-07 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] Cannon Spike (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#cspike</link>
@@ -59,7 +77,7 @@
 <pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;Shoot 'em up / 2000 / Takumi / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/snap/giga-wing-2.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 2000 / Takumi / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[New] Guilty Gear X (Arcade)</title>
@@ -77,7 +95,7 @@
 <pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;Beat 'em up / 2001 / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/heavy-metal-geomatrix.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 2001 / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[New] Kasei Channel Mars TV (Arcade)</title>
@@ -95,7 +113,7 @@
 <pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;Fighting / 2000 / Capcom / Marvel&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/snap/marvel-vs-capcom-2-new-age-of-heroes.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fighting / 2000 / Capcom / Marvel&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[New] Mobile Suit Gundam: Federation Vs. Zeon (Arcade)</title>
@@ -104,7 +122,7 @@
 <pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;Run 'n gun / 2001 / Banpresto / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mobile-suit-gundam-federation-vs-zeon.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 2001 / Banpresto / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[New] Power Stone 2 (Arcade)</title>
@@ -239,7 +257,7 @@
 <pubDate>Sun, 06 Dec 2026 21:51:05 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;Racing / 1991 / Taito&lt;/p&gt;&lt;p&gt;Core: KA_RacingBeat&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/racing-beat.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1991 / Taito&lt;/p&gt;&lt;p&gt;Core: KA_RacingBeat&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Updated] Fix-It Felix Jr. (Arcade)</title>
@@ -888,24 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/jungler.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1981 / Konami&lt;/p&gt;&lt;p&gt;Core: Konami82&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Konami82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Kicker (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#kicker-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Kicker.mra:2026-12-04T17:45:02+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:45:02 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/kicker.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1985 / Konami&lt;/p&gt;&lt;p&gt;Core: Konami82&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Konami82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Konami's Ping-Pong (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#konami-s-ping-pong-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Konami's Ping-Pong.mra:2026-12-04T17:45:02+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:45:02 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pingpong.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1985 / Konami&lt;/p&gt;&lt;p&gt;Core: Konami82&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Konami82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

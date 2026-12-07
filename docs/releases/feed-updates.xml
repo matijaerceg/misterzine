@@ -6,7 +6,16 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 21:51:05 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 12:09:25 +0000</lastBuildDate>
+<item>
+<title>[Updated] DECOCassette (Arcade core, 39 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#cadanglr</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/DECOCassette_20261206.rbf:2026-12-07T12:09:25+00:00</guid>
+<pubDate>Mon, 07 Dec 2026 12:09:25 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Angler Dangler, Astro Fantasia, Boulder Dash, Burger Time (DECO), Burnin' Rubber (DECO), Cluster Buster, DECO Darksoft Multigame, DECO Test Tape, DECO Widel Multigame, DS Telejan, Explorer, Fighting Ice Hockey, Flash Boy, Flying Ball, Highway Chase, Lock'n'Chase, Lucky Poker, Manhattan, Mission-X, Nebula, Night Star, Ocean to Ocean, Oozumou - The Grand Sumo, Peter Pepper's Ice Cream Factory, Pro Bowling, Pro Soccer, Pro Tennis, Rootin' Tootin', Scrum Try, Skater, Super Astro Fighter, Super Doubles Tennis, Sweet Heart, Terranean, The Tower, Tornado, Tournament Pro Golf, Treasure Island, Zeroize.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-DECOCassette_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Fix-It Felix Jr. (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#felixjr</link>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dino.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1993 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps15&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps15"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Caliber 50 (Jotego) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#calibr50</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Caliber 50 (Ver. 1.01).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/calibr50.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1989 / Seta&lt;/p&gt;&lt;p&gt;Core: jtcal50&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cal50"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

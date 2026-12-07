@@ -6,7 +6,25 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Sun, 06 Dec 2026 17:41:38 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 21:51:05 +0000</lastBuildDate>
+<item>
+<title>[Updated] Fix-It Felix Jr. (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#felixjr</link>
+<guid isPermaLink="false">ongo:_Arcade/cores/fifelix_20261204.rbf:2026-12-06T21:51:05+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 21:51:05 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;1982 / Tobikomi&lt;/p&gt;&lt;p&gt;Core: fifelix&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] IremM90 (Arcade core, 3 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dynablst</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/IremM90_20261206.rbf:2026-12-06T21:07:53+00:00</guid>
+<pubDate>Sun, 06 Dec 2026 21:07:53 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Bomber Man, Bomber Man World, Risky Challenge.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-IremM90_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Bulls Eye Darts (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#bullsdrt</link>
@@ -888,24 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/calibr50.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1989 / Seta&lt;/p&gt;&lt;p&gt;Core: jtcal50&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cal50"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Capcom Sports Club (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#csclub</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Capcom Sports Club (Europe 971017).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/csclub.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1997 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Capcom World (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#cworld</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Capcom World (Japan).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/cworld.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1989 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtpang&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/pang"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

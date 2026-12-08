@@ -6,7 +6,61 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 06:47:31 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 17:08:37 +0000</lastBuildDate>
+<item>
+<title>[New] Dragon Gun (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dragngun</link>
+<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Dragon Gun (US).mra:2026-12-08T17:08:37+00:00</guid>
+<pubDate>Tue, 08 Dec 2026 17:08:37 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;Light gun / 1992 / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: Arcade-DragonGunB01&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Locked 'n Loaded (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#lockloadu</link>
+<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Locked n Loaded (US).mra:2026-12-08T17:08:37+00:00</guid>
+<pubDate>Tue, 08 Dec 2026 17:08:37 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;Light gun / 1994 / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: Arcade-LockedNLoadedB01&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Kangaroo (Arcade core, 2 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#fnkyfish</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/Kangaroo_20261207.rbf:2026-12-08T13:25:58+00:00</guid>
+<pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Funky Fish, Kangaroo.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] HP9K385 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#HP9K385</link>
+<guid isPermaLink="false">distribution_mister:_Computer/HP9K385_20261017.rbf:2026-12-08T13:25:58+00:00</guid>
+<pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/HP9K385_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] HP9K715 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#HP9K715</link>
+<guid isPermaLink="false">distribution_mister:_Computer/HP9K715_20261122.rbf:2026-12-08T13:25:58+00:00</guid>
+<pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/HP9K715_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] SGI Indy (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#SGIIndy</link>
+<guid isPermaLink="false">distribution_mister:_Computer/SGIIndy_20261116.rbf:2026-12-08T13:25:58+00:00</guid>
+<pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1993 / Silicon Graphics&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/SGIIndy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] Double Axle (Ongo) (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#double-axle-ongo</link>
@@ -152,13 +206,13 @@
 <description>&lt;p&gt;Serves: Angler Dangler, Astro Fantasia, Boulder Dash, Burger Time (DECO), Burnin' Rubber (DECO), Cluster Buster, DECO Darksoft Multigame, DECO Test Tape, DECO Widel Multigame, DS Telejan, Explorer, Fighting Ice Hockey, Flash Boy, Flying Ball, Highway Chase, Lock'n'Chase, Lucky Poker, Manhattan, Mission-X, Nebula, Night Star, Ocean to Ocean, Oozumou - The Grand Sumo, Peter Pepper's Ice Cream Factory, Pro Bowling, Pro Soccer, Pro Tennis, Rootin' Tootin', Scrum Try, Skater, Super Astro Fighter, Super Doubles Tennis, Sweet Heart, Terranean, The Tower, Tornado, Tournament Pro Golf, Treasure Island, Zeroize.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-DECOCassette_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[New] rmFmTownsIIMX (Computer core)</title>
+<title>[New] FM Towns II MX (rmCores) (Computer core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#rmFmTownsIIMX</link>
 <guid isPermaLink="false">rmcores:_Computer/rmFmTownsIIMX_20261206.rbf:2026-12-07T09:06:00+00:00</guid>
 <pubDate>Mon, 07 Dec 2026 09:06:00 +0000</pubDate>
 <category>new</category>
 <category>Computer core</category>
-<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-07 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;1993 / Fujitsu&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-07 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rm-FMTownsIIMX_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[New] Cannon Spike (Arcade)</title>
@@ -575,13 +629,13 @@
 <description>&lt;p&gt;1984 / Tatung&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/TatungEinstein_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[New] XL1200 (Computer core)</title>
+<title>[New] Symbolics XL1200 (Computer core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#XL1200</link>
 <guid isPermaLink="false">distribution_mister:_Computer/XL1200_20261201.rbf:2026-12-06T03:45:00+00:00</guid>
 <pubDate>Sun, 06 Dec 2026 03:45:00 +0000</pubDate>
 <category>new</category>
 <category>Computer core</category>
-<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Symbolics-XL1200_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;1990 / Symbolics&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Symbolics-XL1200_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Updated] Odyssey 2 (Console core)</title>
@@ -764,13 +818,13 @@
 <description>&lt;p&gt;Serves: Blue Print, Grasspin, Saturn (Zilec).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-05 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-BluePrint_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[New] Osborne (Computer core)</title>
+<title>[New] Osborne 1 (Computer core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#Osborne</link>
 <guid isPermaLink="false">distribution_mister:_Computer/Osborne_20261204.rbf:2026-12-05T06:47:50+00:00</guid>
 <pubDate>Sat, 05 Dec 2026 06:47:50 +0000</pubDate>
 <category>new</category>
 <category>Computer core</category>
-<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-05 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Osborne_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;1981 / Osborne&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-05 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Osborne_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Updated] Arabian (Arcade)</title>
@@ -852,60 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/oli-boo-chu.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1981 / Irem (GDI license)&lt;/p&gt;&lt;p&gt;Core: IremM52_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM52_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Wily Tower (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#wilytowr</link>
-<guid isPermaLink="false">rodimus:_Arcade/Wily Tower.mra:2026-12-04T22:05:21+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 22:05:21 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/wily-tower.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1984 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM52_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM52_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] DECOCassette (Arcade core, 39 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#cadanglr</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/DECOCassette_20261204.rbf:2026-12-04T22:05:21+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 22:05:21 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Angler Dangler, Astro Fantasia, Boulder Dash, Burger Time (DECO), Burnin' Rubber (DECO), Cluster Buster, DECO Darksoft Multigame, DECO Test Tape, DECO Widel Multigame, DS Telejan, Explorer, Fighting Ice Hockey, Flash Boy, Flying Ball, Highway Chase, Lock'n'Chase, Lucky Poker, Manhattan, Mission-X, Nebula, Night Star, Ocean to Ocean, Oozumou - The Grand Sumo, Peter Pepper's Ice Cream Factory, Pro Bowling, Pro Soccer, Pro Tennis, Rootin' Tootin', Scrum Try, Skater, Super Astro Fighter, Super Doubles Tennis, Sweet Heart, Terranean, The Tower, Tornado, Tournament Pro Golf, Treasure Island, Zeroize.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-DECOCassette_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] PolePosition (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#polepos</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/PolePosition_20261204.rbf:2026-12-04T22:05:21+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 22:05:21 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Pole Position, Pole Position II.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-PolePosition_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Aqua Jack (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#aqua-jack-ongo</link>
-<guid isPermaLink="false">ongo:_Arcade/Aqua Jack (World).mra:2026-12-04T21:16:58+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 21:16:58 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/aquajack.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Rail shooter / 1990 / Taito&lt;/p&gt;&lt;p&gt;Core: KA_AquaJack&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Chain Reaction (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#chain-reaction-ongo</link>
-<guid isPermaLink="false">ongo:_Arcade/Chain Reaction (World, Version 2.2, 1995.09.25).mra:2026-12-04T21:16:58+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 21:16:58 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/chainrec.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1995 / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: Deco156Simple&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Charlie Ninja (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#charlie-ninja-ongo</link>
-<guid isPermaLink="false">ongo:_Arcade/Charlie Ninja.mra:2026-12-04T21:16:58+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 21:16:58 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/charlien.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1995 / Mitchell&lt;/p&gt;&lt;p&gt;Core: Deco156Simple&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-04 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

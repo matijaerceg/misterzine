@@ -6,7 +6,16 @@
 <description>Cores and arcade games newly added to the public MiSTer databases. See feed.xml for updates too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-new.xml"/>
-<lastBuildDate>Mon, 07 Dec 2026 09:06:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 06:47:31 +0000</lastBuildDate>
+<item>
+<title>[New] Double Axle (Ongo) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#double-axle-ongo</link>
+<guid isPermaLink="false">ongo:_Arcade/Double Axle (US, Rev 1, set 1).mra:2026-12-08T06:47:31+00:00</guid>
+<pubDate>Tue, 08 Dec 2026 06:47:31 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dblaxle.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1991 / Taito America&lt;/p&gt;&lt;p&gt;Core: KA_DoubleAxle&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] rmFmTownsIIMX (Computer core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#rmFmTownsIIMX</link>
@@ -897,15 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sgemf.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fighting / 1997 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Super Puzzle Fighter II Turbo (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#spf2t</link>
-<guid isPermaLink="false">jtbindb:_Arcade/_alternatives/_Super Puzzle Fighter II Turbo/Super Puzzle Fighter II Turbo (Europe 960529) (High Scores).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/spf2t.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1996 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

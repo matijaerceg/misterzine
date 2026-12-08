@@ -1628,6 +1628,7 @@ CORE_REPO_OVERRIDES = {
     "GameOfLife": "Life",
     "Studio-II": "StudioII",  # rbf is Studio-II, repo is StudioII_MiSTer
     "MacIIcx": "MacSE30",      # IIcx and SE/30 cores build from one source tree
+    "XL1200": "Symbolics-XL1200",  # rbf is XL1200, repo is Symbolics-XL1200_MiSTer
 }
 
 # Hand-verified MiSTer debut dates for cores the repo crawl can't reach via the
@@ -1672,6 +1673,8 @@ CORE_FROZEN_DATES = {
     "Tamagotchi":    "2026-05-15",  # new core; repo had imported dev history from 2023
     "MacIIcx":       "2026-10-12",  # ships from the SE/30 repo; IIcx core itself arrived Oct 2026
     "PC8001":        "2026-11-16",  # repo carries private dev history from 2026-11-03; went public 2026-11-15, in Distribution 2026-11-16
+    "XL1200":        "2026-12-06",  # repo carries dev history from 2026-10-29; went public 2026-11-26, in Distribution 2026-12-06
+    "P2000T":        "2026-12-03",  # repo carries dev history from 2026-11-24; went public 2026-12-02, in Distribution 2026-12-03
     "Laser500":      "2026-11-24",  # new core; repo (created 2026-11-24) carries the MiST core's history from 2022
 }
 
@@ -2597,6 +2600,7 @@ RMCORES_CORE_REPOS = {
     "rmboogiewings": "rmonic79/rm-BoogieWings_MiSTer",
     "rmraiden": "rmonic79/rm-Raiden_MiSTer",
     "rmneogeo": "rmonic79/rmNeoGeo_MiSTer",
+    "rmfmtownsiimx": "rmonic79/rm-FMTownsIIMX_MiSTer",
 }
 # Debut dates for the rmcores initial import (2026-09-12 seed), mined the
 # same way as MEATHAX_FROZEN_DATES: each mainline MRA's first-add commit in
@@ -5181,7 +5185,10 @@ COMPUTER_MANUFACTURER = {
     "SonySMC777": "Sony",
     "PC88": "NEC", "PC6001": "NEC", "PC8001": "NEC",
     "FM-7": "Fujitsu",
+    "rmFmTownsIIMX": "Fujitsu",  # rmCores only; its own machine, not a build of a Distribution core
     "SGIIndy": "Silicon Graphics",
+    "XL1200": "Symbolics",
+    "Osborne": "Osborne",
     "Sun-2": "Sun Microsystems",
     "Sun-3": "Sun Microsystems",
     "SunSparcStation20": "Sun Microsystems",
@@ -5195,7 +5202,7 @@ COMPUTER_MANUFACTURER = {
     "Casio_PV-2000": "Casio", "SC3000": "Sega", "SordM5": "Sord", "Svi328": "Spectravideo",
     "Laser310": "VTech", "Laser500": "VTech", "eg2000": "EACA", "RX78": "Bandai",
     "TatungEinstein": "Tatung", "MTX512": "Memotech", "Lynx48": "Camputers", "Oric": "Oric",
-    "Jupiter": "Jupiter Cantab", "Enterprise": "Enterprise Computers", "VG5000": "Philips",
+    "Jupiter": "Jupiter Cantab", "Enterprise": "Enterprise Computers", "VG5000": "Philips", "P2000T": "Philips",
     "Interact": "Interact Electronics", "Altair8800": "MITS",
     "UK101": "Compukit", "EDSAC": "University of Cambridge",
     "MSX": "ASCII/Microsoft", "MSX1": "ASCII/Microsoft",
@@ -5236,10 +5243,13 @@ CORE_YEAR = {
     "SuperAcan": "1995",  # Funtech Super A'Can, Taiwan, 1995
     "Marty": "1993",  # FM Towns Marty, Japan-only, Feb 1993
     # computers
+    "rmFmTownsIIMX": "1993",  # FM Towns II MX, autumn 1993 (with the MA and ME)
     "C64": "1982", "C128": "1985", "C16": "1984", "VIC20": "1980", "PET2001": "1977",
     "Minimig": "1985", "Apple-I": "1976", "Apple-II": "1977", "Apple-III": "1980", "Apple-IIgs": "1986",
     "Apple-Lisa": "1983", "NeXT": "1988", "NeXT-Color": "1992", "MacPlus": "1986", "MacLC": "1990", "MacSE30": "1989", "MacQuadra800": "1993", "MacIIcx": "1989", "MacIIci": "1989",
     "SGIIndy": "1993",  # SGI Indy announced 1993-07-12
+    "XL1200": "1990",  # launched May 1990 (Computer Business Review, 1990-05-17)
+    "Osborne": "1981",  # Osborne 1, April 1981
     "Sun-2": "1983",
     "Sun-3": "1985",
     "SunSparcStation20": "1994",  # SPARCstation 20 announced May 1994
@@ -5257,7 +5267,7 @@ CORE_YEAR = {
     "X68000": "1987", "PC88": "1981", "PC6001": "1981", "PC8001": "1979", "FM-7": "1982", "Ti994a": "1981", "ColecoAdam": "1983", "Aquarius": "1983",
     "TomyTutor": "1982", "Casio_PV-2000": "1983", "SC3000": "1983", "SordM5": "1982", "Svi328": "1983",
     "Laser310": "1983", "Laser500": "1985", "eg2000": "1982", "RX78": "1983", "TatungEinstein": "1984", "MTX512": "1983",
-    "Lynx48": "1983", "Oric": "1983", "Jupiter": "1982", "Enterprise": "1985", "VG5000": "1984",
+    "Lynx48": "1983", "Oric": "1983", "Jupiter": "1982", "Enterprise": "1985", "VG5000": "1984", "P2000T": "1980",
     "Interact": "1978", "Altair8800": "1975", "UK101": "1979", "EDSAC": "1949",
     "MSX": "1985", "MSX1": "1983", "TK2000": "1984", "Galaksija": "1983", "Homelab": "1983",
     "Specialist": "1985", "Ondra_SPO186": "1985", "PMD85": "1985", "IQ151": "1985",
@@ -5302,6 +5312,7 @@ SYSTEM_TITLES = {
     "GameGear2P": "Game Gear",
     "GBA": "Game Boy Advance",
     "Marty": "FM Towns Marty",
+    "rmFmTownsIIMX": "FM Towns II MX (rmCores)",
     "Loopy": "Casio Loopy",
     "MegaCD": "Mega CD",
     "MegaDrive": "Mega Drive",
@@ -5391,6 +5402,8 @@ SYSTEM_TITLES = {
     "SAMCoupe": "SAM Coupé",
     "SC3000": "Sega SC-3000",
     "SGIIndy": "SGI Indy",
+    "XL1200": "Symbolics XL1200",
+    "Osborne": "Osborne 1",
     "SunSparcStation20": "SPARCstation 20",
     "SharpMZ": "Sharp MZ",
     "SharpMZ2500": "Sharp MZ-2500",

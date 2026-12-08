@@ -2,6 +2,10 @@
 
 User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
+## 2026-12-08
+
+- The new FM Towns II MX (rmCores), Symbolics XL1200, Osborne 1 and P2000T cores are listed with their year, maker and a hardware photo.
+
 ## 2026-11-30
 
 - Release tracker: Racin' Force (both versions) has new screenshots captured from the MiSTer core itself. The old ones were emulator frames that drew no road. Each version now shows its title, a race in progress and a third frame.

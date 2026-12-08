@@ -4,7 +4,7 @@ User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
 ## 2026-12-08
 
-- The new FM Towns II MX (rmCores), Symbolics XL1200, Osborne 1, P2000T and EXL 100 cores are listed with their year, maker and a hardware photo.
+- The new FM Towns II MX (rmCores), Symbolics XL1200, Osborne 1, P2000T, EXL 100 and PC-FX cores are listed with their year, maker and a hardware photo.
 
 ## 2026-11-30
 

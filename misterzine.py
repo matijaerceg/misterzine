@@ -1676,6 +1676,7 @@ CORE_FROZEN_DATES = {
     "XL1200":        "2026-12-06",  # repo carries dev history from 2026-10-29; went public 2026-11-26, in Distribution 2026-12-06
     "P2000T":        "2026-12-03",  # repo carries dev history from 2026-11-24; went public 2026-12-02, in Distribution 2026-12-03
     "EXL100":        "2026-12-03",  # repo carries dev history from 2026-11-18; went public 2026-12-02, in Distribution 2026-12-03
+    "PCFX":          "2026-12-03",  # repo carries dev history from 2025-11-22; MiSTer-devel repo created 2026-10-18, in Distribution 2026-12-03
     "Laser500":      "2026-11-24",  # new core; repo (created 2026-11-24) carries the MiST core's history from 2022
 }
 
@@ -5135,6 +5136,7 @@ CONSOLE_MANUFACTURER = {
     "Atari5200": "Atari", "Atari7800": "Atari", "AtariLynx": "Atari", "Jaguar": "Atari",
     "NeoGeo": "SNK", "NeoGeoPocket": "SNK", "NeoGeoPocket-Color": "SNK", "NGPC": "SNK",
     "TurboGrafx16": "NEC",
+    "PCFX": "NEC",
     "Studio-II": "RCA",
     "PSX": "Sony",
     "3DO": "Panasonic",  # licensed standard (The 3DO Company); reference unit = Panasonic REAL FZ-1
@@ -5230,7 +5232,7 @@ CORE_YEAR = {
     "S32X": "1994", "Saturn": "1994",
     "Atari5200": "1982", "Atari7800": "1986", "AtariLynx": "1989", "Jaguar": "1993",
     "NeoGeo": "1990", "NeoGeoPocket": "1998", "NeoGeoPocket-Color": "1999", "NGPC": "1999",
-    "TurboGrafx16": "1987", "PSX": "1994", "Studio-II": "1977",
+    "TurboGrafx16": "1987", "PCFX": "1994", "PSX": "1994", "Studio-II": "1977",
     "3DO": "1993",  # Panasonic REAL FZ-1, Oct 1993
     "CDi": "1991", "Intellivision": "1979", "ColecoVision": "1982", "Odyssey2": "1978",
     "ChannelF": "1976", "Astrocade": "1978", "Arcadia": "1982", "Vectrex": "1982",
@@ -5337,6 +5339,7 @@ SYSTEM_TITLES = {
     "Super_Vision_8000": "Super Vision 8000",
     "SuperVision": "Supervision",
     "TurboGrafx16": "TurboGrafx-16",
+    "PCFX": "PC-FX",
     "VC4000": "VC 4000",
     "VirtualBoy": "Virtual Boy",
     # computers

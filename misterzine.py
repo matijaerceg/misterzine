@@ -1675,6 +1675,7 @@ CORE_FROZEN_DATES = {
     "PC8001":        "2026-11-16",  # repo carries private dev history from 2026-11-03; went public 2026-11-15, in Distribution 2026-11-16
     "XL1200":        "2026-12-06",  # repo carries dev history from 2026-10-29; went public 2026-11-26, in Distribution 2026-12-06
     "P2000T":        "2026-12-03",  # repo carries dev history from 2026-11-24; went public 2026-12-02, in Distribution 2026-12-03
+    "EXL100":        "2026-12-03",  # repo carries dev history from 2026-11-18; went public 2026-12-02, in Distribution 2026-12-03
     "Laser500":      "2026-11-24",  # new core; repo (created 2026-11-24) carries the MiST core's history from 2022
 }
 
@@ -5202,7 +5203,7 @@ COMPUTER_MANUFACTURER = {
     "Casio_PV-2000": "Casio", "SC3000": "Sega", "SordM5": "Sord", "Svi328": "Spectravideo",
     "Laser310": "VTech", "Laser500": "VTech", "eg2000": "EACA", "RX78": "Bandai",
     "TatungEinstein": "Tatung", "MTX512": "Memotech", "Lynx48": "Camputers", "Oric": "Oric",
-    "Jupiter": "Jupiter Cantab", "Enterprise": "Enterprise Computers", "VG5000": "Philips", "P2000T": "Philips",
+    "Jupiter": "Jupiter Cantab", "Enterprise": "Enterprise Computers", "VG5000": "Philips", "P2000T": "Philips", "EXL100": "Exelvision",
     "Interact": "Interact Electronics", "Altair8800": "MITS",
     "UK101": "Compukit", "EDSAC": "University of Cambridge",
     "MSX": "ASCII/Microsoft", "MSX1": "ASCII/Microsoft",
@@ -5267,7 +5268,7 @@ CORE_YEAR = {
     "X68000": "1987", "PC88": "1981", "PC6001": "1981", "PC8001": "1979", "FM-7": "1982", "Ti994a": "1981", "ColecoAdam": "1983", "Aquarius": "1983",
     "TomyTutor": "1982", "Casio_PV-2000": "1983", "SC3000": "1983", "SordM5": "1982", "Svi328": "1983",
     "Laser310": "1983", "Laser500": "1985", "eg2000": "1982", "RX78": "1983", "TatungEinstein": "1984", "MTX512": "1983",
-    "Lynx48": "1983", "Oric": "1983", "Jupiter": "1982", "Enterprise": "1985", "VG5000": "1984", "P2000T": "1980",
+    "Lynx48": "1983", "Oric": "1983", "Jupiter": "1982", "Enterprise": "1985", "VG5000": "1984", "P2000T": "1980", "EXL100": "1984",
     "Interact": "1978", "Altair8800": "1975", "UK101": "1979", "EDSAC": "1949",
     "MSX": "1985", "MSX1": "1983", "TK2000": "1984", "Galaksija": "1983", "Homelab": "1983",
     "Specialist": "1985", "Ondra_SPO186": "1985", "PMD85": "1985", "IQ151": "1985",
@@ -5402,6 +5403,7 @@ SYSTEM_TITLES = {
     "SAMCoupe": "SAM Coupé",
     "SC3000": "Sega SC-3000",
     "SGIIndy": "SGI Indy",
+    "EXL100": "EXL 100",
     "XL1200": "Symbolics XL1200",
     "Osborne": "Osborne 1",
     "SunSparcStation20": "SPARCstation 20",

@@ -6,7 +6,43 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Tue, 08 Dec 2026 21:11:12 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 04:48:44 +0000</lastBuildDate>
+<item>
+<title>[Updated] Dragon Buster (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dragon-buster-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Dragon Buster.mra:2026-12-09T04:48:44+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 04:48:44 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/drgnbstr.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1984 / Namco&lt;/p&gt;&lt;p&gt;Core: Namco6809_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Namco6809_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Phozon (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#phozon</link>
+<guid isPermaLink="false">rodimus:_Arcade/Phozon.mra:2026-12-09T04:48:44+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 04:48:44 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/phozon.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1983 / Namco&lt;/p&gt;&lt;p&gt;Core: Namco6809_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Namco6809_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Sky Kid (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#sky-kid-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Sky Kid.mra:2026-12-09T04:48:44+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 04:48:44 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/skykid.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1985 / Namco&lt;/p&gt;&lt;p&gt;Core: Namco6809_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Namco6809_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Kyugo (Arcade core, 6 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#airwolf</link>
+<guid isPermaLink="false">rodimus:_Arcade/cores/Kyugo_20261208.rbf:2026-12-09T04:48:44+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 04:48:44 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Airwolf, Flashgal, Gyrodine, Legend, Repulse, S.R.D. Mission.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] 119 (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#119</link>
@@ -870,42 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ppd.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 2000 / Konami&lt;/p&gt;&lt;p&gt;Core: Firebeat_ppp&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-05 (source: ppriest).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ppriest/Arcade-Firebeat_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] ParaParaParadise v1.1 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ppp11</link>
-<guid isPermaLink="false">ppriest:_Arcade/ParaParaParadise v1.1.mra:2026-12-05T19:43:45+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 19:43:45 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ppp11.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 2000 / Konami&lt;/p&gt;&lt;p&gt;Core: Firebeat_ppp&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-05 (source: ppriest).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ppriest/Arcade-Firebeat_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] ParaParaParadise (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ppp</link>
-<guid isPermaLink="false">ppriest:_Arcade/ParaParaParadise.mra:2026-12-05T19:43:45+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 19:43:45 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ppp.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 2000 / Konami&lt;/p&gt;&lt;p&gt;Core: Firebeat_ppp&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-05 (source: ppriest).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ppriest/Arcade-Firebeat_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Pop'n Music 4 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#popn4</link>
-<guid isPermaLink="false">ppriest:_Arcade/Pop'n Music 4.mra:2026-12-05T19:43:45+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 19:43:45 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/popn4.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 2000 / Konami&lt;/p&gt;&lt;p&gt;Core: Firebeat_popn&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-05 (source: ppriest).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ppriest/Arcade-Firebeat_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Pop'n Music 5 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#popn5</link>
-<guid isPermaLink="false">ppriest:_Arcade/Pop'n Music 5.mra:2026-12-05T19:43:45+00:00</guid>
-<pubDate>Sat, 05 Dec 2026 19:43:45 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/popn5.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 2000 / Konami&lt;/p&gt;&lt;p&gt;Core: Firebeat_popn&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-05 (source: ppriest).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/ppriest/Arcade-Firebeat_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

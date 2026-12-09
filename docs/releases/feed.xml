@@ -6,7 +6,61 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 04:48:44 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 11:45:10 +0000</lastBuildDate>
+<item>
+<title>[Updated] ChampionBaseball (Arcade core, 5 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#champbas</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/ChampionBaseball_20261208.rbf:2026-12-09T11:45:10+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Champion Base Ball, Champion Base Ball Part-2, Exciting Soccer, Exciting Soccer II, Talbot.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-ChampionBaseball_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Kyugo (Arcade core, 6 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#airwolf</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/Kyugo_20261208.rbf:2026-12-09T11:45:10+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Airwolf, Flashgal, Gyrodine, Legend, Repulse, S.R.D. Mission.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] BandaiPippin (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#BandaiPippin</link>
+<guid isPermaLink="false">distribution_mister:_Computer/BandaiPippin_20261024.rbf:2026-12-09T11:45:10+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/BandaiPippin_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] DECAlphaStation200 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#DECAlphaStation200</link>
+<guid isPermaLink="false">distribution_mister:_Computer/DECAlphaStation200_20261113.rbf:2026-12-09T11:45:10+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/DECAlphaStation200_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] IBMRS6K7248_90MHz (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#IBMRS6K7248_90MHz</link>
+<guid isPermaLink="false">distribution_mister:_Computer/IBMRS6K7248_90MHz_20261109.rbf:2026-12-09T11:45:10+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/IBMRS6K7248_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] MacPPC7300_OC (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MacPPC7300_OC</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MacPPC7300_OC_20261113.rbf:2026-12-09T11:45:10+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacPPC7300_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Dragon Buster (Rodimus Cores) (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#dragon-buster-rodimus-cores</link>
@@ -852,60 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;Beat 'em up / 1999 / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Project Justice (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#pjustic</link>
-<guid isPermaLink="false">decoryah:_Arcade/_Decoryah/_Naomi/Project Justice - Moero! Justice Gakuen (Rev B).mra:2026-12-06T22:48:56+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;Fighting / 2000 / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Puyo Puyo Da! (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#puyoda</link>
-<guid isPermaLink="false">decoryah:_Arcade/_Decoryah/_Naomi/Puyo Puyo Da! (Japan).mra:2026-12-06T22:48:56+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;Other / 1999 / Compile&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#toukon4</link>
-<guid isPermaLink="false">decoryah:_Arcade/_Decoryah/_Naomi/Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition (Japan, TRF1 Ver.A).mra:2026-12-06T22:48:56+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;Sports / 2000 / Namco&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Slashout (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#slasho</link>
-<guid isPermaLink="false">decoryah:_Arcade/_Decoryah/_Naomi/Slashout.mra:2026-12-06T22:48:56+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;Beat 'em up / 2000 / Sega&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Spawn: In the Demon's Hand (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#spawn</link>
-<guid isPermaLink="false">decoryah:_Arcade/_Decoryah/_Naomi/Spawn - In the Demon's Hand (Rev B).mra:2026-12-06T22:48:56+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;Run 'n gun / 1999 / Todd McFarlane / Capcom&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Toy Fighter (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#toyfight</link>
-<guid isPermaLink="false">decoryah:_Arcade/_Decoryah/_Naomi/Toy Fighter.mra:2026-12-06T22:48:56+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 22:48:56 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;Fighting / 1999 / Sega / Anchor Inc.&lt;/p&gt;&lt;p&gt;Core: NaomiDV1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-06 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -6,7 +6,16 @@
 <description>Cores and arcade games newly added to the public MiSTer databases. See feed.xml for updates too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-new.xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 11:45:10 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 21:45:14 +0000</lastBuildDate>
+<item>
+<title>[New] Pack'n Bang Bang (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#packbang</link>
+<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Pack'n Bang Bang.mra:2026-12-09T21:45:14+00:00</guid>
+<pubDate>Wed, 09 Dec 2026 21:45:14 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pack-n-bang-bang.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1994 / Kaneko&lt;/p&gt;&lt;p&gt;Core: Arcade-PackNBangBang&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] BandaiPippin (Computer core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#BandaiPippin</link>
@@ -897,15 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/nwarr.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fighting / 1995 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Progear (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#progear</link>
-<guid isPermaLink="false">jtbindb:_Arcade/_alternatives/_Progear/Progear (USA 010117) (High Scores).mra:2026-12-04T17:03:57+00:00</guid>
-<pubDate>Fri, 04 Dec 2026 17:03:57 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/progear.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 2001 / Cave (Capcom license)&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-04 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

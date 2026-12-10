@@ -723,7 +723,7 @@
     "Oboro Bishamon's win plays his own victory music, as intended"
    ],
    "collection_api": 1,
-   "date": "2026-10-11",
+   "date": "2026-12-07",
    "description": [
     "Vampire Hunter 2 is a Japan-only follow-up to the game the West knew as Night Warriors: Darkstalkers' Revenge. It never came out in English. This patch translates the entire game and gives it the name it should have had, Night Warriors 2.",
     "Where Capcom's own English exists, in the Western Night Warriors and Vampire Savior and the PlayStation Darkstalkers 3, the patch uses it, as long as it says what the Japanese says, so it reads like the official localization. The rest gets a fresh translation, written to read naturally while staying true to the original: the victory quotes, the boss exchanges, and every ending.",
@@ -761,10 +761,17 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-07",
+     "items": [
+      "Win quotes, ending pages and the final-battle dialogue use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.",
+      "The service menu's MEMORY CHECK passes: PROGRAM ROM 1 no longer shows NG."
+     ],
+     "version": "rc4"
+    },
+    {
      "date": "2026-10-11",
      "items": [
-      "Win quotes now break across their two lines at natural points instead of splitting phrases.",
-      "The set has new checksums, so rebuild it with the rc3 kit."
+      "Win quotes now break across their two lines at natural points instead of splitting phrases."
      ],
      "version": "rc3"
     },
@@ -794,7 +801,7 @@
    "subtitle": "English translation",
    "summary": "Vampire Hunter 2 never left Japan. This translates all of it, under the Western name it should have had: Western character names, all 225 post-fight quotes, every boss exchange, and every ending.",
    "title": "Night Warriors 2",
-   "version": "rc3"
+   "version": "rc4"
   },
   {
    "artifact": {},
@@ -808,7 +815,7 @@
     "Oboro Bishamon's win plays his own victory music, as intended"
    ],
    "collection_api": 1,
-   "date": "2026-10-11",
+   "date": "2026-12-07",
    "description": [
     "Vampire Savior 2 is a Japan-only update of Vampire Savior with a shuffled roster. Donovan, Huitzil, and Pyron join the fight, while Gallon, Aulbath, and Sasquatch sit this one out, and it carries its own set of endings. It never came out in English. This patch translates the entire game.",
     "Where Capcom's own English exists, in the Western Vampire Savior and the PlayStation Darkstalkers 3, the patch uses it, as long as it says what the Japanese says, so it reads like the official localization. The lines unique to this version get a fresh translation, written to read naturally while staying true to the original: the quotes for Huitzil, Pyron, and Donovan, plus every ending and the final confrontation with Jedah.",
@@ -846,10 +853,17 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-07",
+     "items": [
+      "Win quotes, ending pages and the final-battle dialogue use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.",
+      "The service menu's MEMORY CHECK passes: PROGRAM ROM 1 no longer shows NG."
+     ],
+     "version": "rc4"
+    },
+    {
      "date": "2026-10-11",
      "items": [
-      "Win quotes now break across their two lines at natural points instead of splitting phrases.",
-      "The set has new checksums, so rebuild it with the rc3 kit."
+      "Win quotes now break across their two lines at natural points instead of splitting phrases."
      ],
      "version": "rc3"
     },
@@ -880,7 +894,7 @@
    "subtitle": "English translation",
    "summary": "Vampire Savior 2 never left Japan. This translates all of it: Western character names, all 241 post-fight quotes, every ending, and the final showdown with Jedah.",
    "title": "Vampire Savior 2",
-   "version": "rc3"
+   "version": "rc4"
   },
   {
    "changes": [
@@ -1008,8 +1022,7 @@
       "Fixed Ryu and his alternate forms breaking apart incorrectly as the VS screen ends in the English builds.",
       "Jessica reacts to Cody looking at Cammy on Guy's stage.",
       "Charlie and Chun-Li now use CHL and CHN as their default score initials in the USA and English Asia builds.",
-      "Corrected the program-ROM results in MEMORY CHECK.",
-      "Every set has new checksums, so rebuild them with the rc8 kit."
+      "Corrected the program-ROM results in MEMORY CHECK."
      ],
      "version": "rc8"
     },
@@ -1023,8 +1036,7 @@
       "Charlie's Sonic Boom and Chun-Li's Kikoken get the fix from Capcom's later Alpha 2 release.",
       "The English builds gain Japan's held-button win-quote pick, computer opponents, two-player damage and factory settings, and Cammy's lines to M. Bison and Rose are no longer cut off.",
       "The English next-stage maps now show the Japanese place names in English, with a darker banner stripe.",
-      "A new REGULATION operator setting; OFF, the default, keeps the red blood.",
-      "Every set has new checksums, so rebuild them with the rc7 kit."
+      "A new REGULATION operator setting; OFF, the default, keeps the red blood."
      ],
      "version": "rc7"
     },
@@ -1033,8 +1045,7 @@
      "items": [
       "The 4 MB builds now have all of Cammy's voices, including her special moves, dizzy and defeat. To fit, ten of them and five of the game's own sounds are compressed. rc5's 4 MB builds had only five of her voices, and some of her moves, such as Cannon Drill, played another fighter's voice.",
       "In the English builds, Dan's ending now has his spoken “Oyaji!”, as in Japan.",
-      "The USA build now shows ALPHA under the round timer, as Europe's Alpha 2 Dash does. rc5 showed ZERO.",
-      "Every set has new checksums, so rebuild them with the rc6 kit."
+      "The USA build now shows ALPHA under the round timer, as Europe's Alpha 2 Dash does. rc5 showed ZERO."
      ],
      "version": "rc6"
     },
@@ -1045,8 +1056,7 @@
       "Cammy's Psycho Streak now freezes the fight through her salute, as on the PlayStation 2: the stage darkens, and the opponent, projectiles and round timer stop.",
       "Psycho Streak now clashes with fireballs, knocking out a Hadouken instead of passing through it.",
       "Fifteen of Cammy's attacks now have their correct hitboxes.",
-      "In Cammy's Arcade mode, her rival fight is against Rose again. rc4 showed Rose's dialogue, then a fight with Sakura.",
-      "Every set has new checksums, so rebuild them with the rc5 kit."
+      "In Cammy's Arcade mode, her rival fight is against Rose again. rc4 showed Rose's dialogue, then a fight with Sakura."
      ],
      "version": "rc5"
     },
@@ -1068,8 +1078,7 @@
       "Story, ending and quote text is translated from the Japanese. Where Capcom's English said the same thing, it's kept.",
       "Red blood on hits in the English builds, as in Japan.",
       "Birdie's third victory pose is back; the English builds showed another pose in its place.",
-      "The Manual guard panel on the select screen now explains itself. It appears when the operator turns on Auto Guard.",
-      "Every set has new checksums, so rebuild them with the rc3 kit."
+      "The Manual guard panel on the select screen now explains itself. It appears when the operator turns on Auto Guard."
      ],
      "version": "rc3"
     },
@@ -1178,8 +1187,7 @@
       "Computer opponents and two-player damage now follow the Japanese version.",
       "A new REGULATION operator setting switches the blood to white; it's off by default.",
       "Factory settings now match Japan, including the Manual or Auto guard choice at the select screen.",
-      "Dan's ending has his spoken line, and Charlie's Sonic Boom and Chun-Li's Kikoken get Capcom's later fix.",
-      "The set has new checksums, so rebuild it with the rc2 kit."
+      "Dan's ending has his spoken line, and Charlie's Sonic Boom and Chun-Li's Kikoken get Capcom's later fix."
      ],
      "version": "rc2"
     },
@@ -1713,8 +1721,7 @@
      "date": "2026-10-15",
      "items": [
       "Akuma, Shin Akuma and Ten Akuma keep their portraits after a win and when another player joins, including their extra colors.",
-      "Fighter names are centered beside the VS emblem without running beneath it.",
-      "Both regional builds have new checksums; rebuild them with the rc8 kit."
+      "Fighter names are centered beside the VS emblem without running beneath it."
      ],
      "version": "rc8"
     },
@@ -1724,8 +1731,7 @@
       "Cammy's stage no longer flashes gaps at the aurora boundary or beside the right-hand pillar, while retaining the floor's perspective and the game's timing.",
       "JAMAICA's final A now has a complete outline.",
       "ULTRA SF2 artwork shows RUSSIA for Zangief's country. ORIGINAL and 30TH ANNIVERSARY keep U.S.S.R.",
-      "EX CONFIGURATION's EXIT shows the 1P Start prompt and uses 1P Start to save and return, like SYSTEM CONFIGURATION.",
-      "Both regional builds have new checksums; rebuild them with the rc7 kit."
+      "EX CONFIGURATION's EXIT shows the 1P Start prompt and uses 1P Start to save and return, like SYSTEM CONFIGURATION."
      ],
      "version": "rc7"
     },
@@ -1734,8 +1740,7 @@
      "items": [
       "A third ARTWORK choice, ULTRA SF2, uses Ultra Street Fighter II's stage art: its runway emblem and a gold can on Guile's stage, Chun-Li's storefront without its signs, a red sun on E. Honda's bathhouse mural and a plain floor on Zangief's stage, with the 30th Anniversary Hong Kong flag.",
       "The 30th Anniversary art now shows Guile's runway emblem with red wings, as in the collection.",
-      "Saved rc5 settings carry over.",
-      "Both regional builds have new checksums; rebuild them with the rc6 kit."
+      "Saved rc5 settings carry over."
      ],
      "version": "rc6"
     },
@@ -1747,8 +1752,7 @@
       "Player 2's Akuma HUD portrait now faces the opponent.",
       "Ten Akuma's fireballs, uppercuts and Tatsumakis now build Super meter.",
       "Shin and Ten Akuma's teleport no longer leaves them stuck in a pose.",
-      "After an Akuma mirror match, the staff-roll gallery no longer shows Akuma in place of the other defeated fighters.",
-      "Both regional builds have new checksums; rebuild them with the rc5 kit."
+      "After an Akuma mirror match, the staff-roll gallery no longer shows Akuma in place of the other defeated fighters."
      ],
      "version": "rc5"
     },
@@ -1759,8 +1763,7 @@
       "The bonus stages run at the selected Turbo speed, and a new BONUS STAGE setting in the operator menu can turn them off.",
       "Akuma's country appears while previewing him. Win portraits and staff-roll portraits now reflect the correct Akuma result.",
       "Continuing as Akuma returns directly to his select cell and portrait without a brief Ryu flash.",
-      "The NEXT FIGHTER question mark uses the stock art.",
-      "Both regional builds have new checksums; rebuild them with the rc4 kit."
+      "The NEXT FIGHTER question mark uses the stock art."
      ],
      "version": "rc4"
     },
@@ -1770,8 +1773,7 @@
       "Akuma has eleven new colors, his classic colors from Ultra Street Fighter II, picked on his own cell: three punches or three kicks for the first two, a single button for the next six, and LP+LK, MP+MK or HP+HK for the last three. LP+HK keeps the EX blue. His portraits follow the color, even in a mirror match.",
       "Shin Akuma has eleven colors of his own from Ultra Street Fighter II. Pick Shin on Akuma's cell, let go of every button, then press one of the same buttons before the select screen moves on.",
       "Akuma's Continue screen shows his own defeated face, in the color you picked.",
-      "Tournament Battle's select screen now has the Akuma and random-select cells.",
-      "Both builds have new checksums, so rebuild them with the rc3 kit."
+      "Tournament Battle's select screen now has the Akuma and random-select cells."
      ],
      "version": "rc3"
     },
@@ -2065,8 +2067,7 @@
      "items": [
       "Cyber-Akuma and Apocalypse now have their own spots on the select screen, instead of a Start hold on Akuma or Norimaro.",
       "New Console mode: a title menu with Arcade, Versus, Training and Options, and a pause menu in every fight. MiSTer starts in Console mode; GAME MODE in the service menu's EX page switches it.",
-      "Versus names now use the arcade's own lettering, centered, and wrap to two lines when long names would crowd the middle.",
-      "Both kits have new checksums, so rebuild them with the rc5 downloads."
+      "Versus names now use the arcade's own lettering, centered, and wrap to two lines when long names would crowd the middle."
      ],
      "version": "rc5"
     },
@@ -2074,16 +2075,14 @@
      "date": "2026-10-11",
      "items": [
       "HP and HK colors now stay on through intros, special moves and hypers instead of switching to the Kick colors.",
-      "On the first stage, your team is back on screen for the opponent reveal instead of disappearing after MODE and SPEED.",
-      "Both kits have new checksums, so rebuild them with the rc4 downloads."
+      "On the first stage, your team is back on screen for the opponent reveal instead of disappearing after MODE and SPEED."
      ],
      "version": "rc4"
     },
     {
      "date": "2026-10-06",
      "items": [
-      "The colors you pick now stay with your team for the whole arcade run instead of going back to the first color after the first match.",
-      "Both kits have new checksums, so rebuild them with the rc3 downloads."
+      "The colors you pick now stay with your team for the whole arcade run instead of going back to the first color after the first match."
      ],
      "version": "rc3"
     },
@@ -2093,8 +2092,7 @@
       "Apocalypse and Cyber-Akuma now have character-specific ending artwork over the animated arcade burst.",
       "Selected names stay above the fighters, and versus names have more space, with two lines for long hidden names.",
       "The HP and HK colors now carry through the select, versus and fight HUD portraits, the win-quote portrait, Spider-Man's intro, Dhalsim's Yoga Teleport, Zangief's and Mech-Zangief's heat, and M. Bison's aura and glow.",
-      "Akuma's HK color is now his red gi from the Saturn version.",
-      "Both kits have new checksums, so rebuild them with the rc2 downloads."
+      "Akuma's HK color is now his red gi from the Saturn version."
      ],
      "version": "rc2"
     },
@@ -2128,7 +2126,7 @@
     "Lord Raptor's name spelled right"
    ],
    "collection_api": 1,
-   "date": "2026-10-11",
+   "date": "2026-12-07",
    "description": [
     "Vampire Savior wasn't the same game everywhere. The export versions recolored Jedah's blood purple and Forever Torment's green, cut a few gory touches entirely, and defaulted to sweat instead of blood. Their English script dropped fourteen win quotes and 47 ending pages. Even the damage values differ: in places the export versions hit a little harder.",
     "The English Restoration is the Japanese game, in English. The blood is red again, everywhere it was in Japan. All 241 win quotes and every ending page are here, translated from the Japanese: where Capcom's English said the same thing it's kept, and everything else is newly translated, including the pages the export dropped. The fights run on Japan's damage values and Japan's computer difficulty.",
@@ -2148,7 +2146,8 @@
      "vm3.19m": "vm3.19m",
      "vm3j.03d": "vm3j.03d",
      "vm3j.04d": "vm3j.04d",
-     "vm3j.07b": "vm3j.07b"
+     "vm3j.07b": "vm3j.07b",
+     "vm3j.10b": "vm3j.10b"
     },
     "setname": "vsavru"
    },
@@ -2184,10 +2183,18 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-07",
+     "items": [
+      "Win quotes, ending pages and the final-battle dialogue use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.",
+      "The letterbox bars in the attract intro are true black instead of dark gray on MiSTer.",
+      "The service menu's MEMORY CHECK passes: PROGRAM ROM 1 no longer shows NG."
+     ],
+     "version": "rc3"
+    },
+    {
      "date": "2026-10-11",
      "items": [
-      "Win quotes now break across their two lines at natural points instead of splitting phrases.",
-      "The sets have new checksums, so rebuild them with the rc2 kit."
+      "Win quotes now break across their two lines at natural points instead of splitting phrases."
      ],
      "version": "rc2"
     },
@@ -2206,7 +2213,7 @@
    "subtitle": "English restoration",
    "summary": "The export versions toned Vampire Savior down: less blood, recolored gore, dropped win quotes and endings cut short. This is the Japanese game, in English, with all of it back.",
    "title": "Vampire Savior",
-   "version": "rc2"
+   "version": "rc3"
   },
   {
    "artifact": {
@@ -2297,8 +2304,7 @@
      "date": "2026-12-01",
      "items": [
       "Win quotes, continue tips and ending text use the large arcade lettering with natural letter spacing, and each ending page sits centered under its picture.",
-      "The endings and the attract-mode story have true black backgrounds instead of dark gray.",
-      "The startup screen shows RESTORATION and the build date."
+      "The endings and the attract-mode story have true black backgrounds instead of dark gray."
      ],
      "version": "rc2"
     },
@@ -2411,8 +2417,7 @@
       "Ending text and win quotes use the large arcade lettering with natural letter spacing. Ending pages need fewer, tidier lines and sit centered under each picture.",
       "Lei-Lei's ending is easier to read: her text moves into the clear space above the artwork, with a shadow where it has to cross the art.",
       "Ending backgrounds and the backdrops behind the ending pictures are true black instead of dark gray.",
-      "Fixed artwork flaws carried over from the arcade original: the gray border and brown patches around Donovan's ending picture, a black box in Bishamon's stage sky and a black line on Hsien-Ko's stage.",
-      "The startup screen shows RESTORATION and the build date."
+      "Fixed artwork flaws carried over from the arcade original: the gray border and brown patches around Donovan's ending picture, a black box in Bishamon's stage sky and a black line on Hsien-Ko's stage."
      ],
      "version": "rc2"
     },
@@ -2522,8 +2527,7 @@
       "Fixed Ryu and his alternate forms breaking apart incorrectly as the VS screen ends in the English builds.",
       "Jessica reacts to Cody looking at Cammy on Guy's stage.",
       "Charlie and Chun-Li now use CHL and CHN as their default score initials in the USA build.",
-      "Corrected the program-ROM results in MEMORY CHECK.",
-      "Every set has new checksums, so rebuild them with the rc4 kit."
+      "Corrected the program-ROM results in MEMORY CHECK."
      ],
      "version": "rc4"
     },
@@ -2548,8 +2552,7 @@
       "Gold rc7's fixes: Cammy's Hooligan Combination leaps properly, her throws and a computer-controlled Cammy no longer freeze the game, and her Psycho Streak finishes are corrected.",
       "The USA build gains Japan's held-button win-quote pick, computer opponents, two-player damage and factory settings.",
       "A new REGULATION operator setting; OFF, the default, keeps the red blood.",
-      "The USA next-stage maps show the Japanese place names in English, with a darker banner stripe, and Cammy’s full story lines are restored.",
-      "Every set has new checksums, so rebuild them with the rc2 kit."
+      "The USA next-stage maps show the Japanese place names in English, with a darker banner stripe, and Cammy’s full story lines are restored."
      ],
      "version": "rc2"
     },
@@ -2595,7 +2598,7 @@
     "The Collection’s music for the restored scenes and Dee’s boss fight, on MiSTer",
     "USA (English) and Japan builds"
    ],
-   "date": "2026-11-14",
+   "date": "2026-12-07",
    "description": [
     "Vampire Savior Arrange is one of the arranged editions in Capcom’s 2005 PlayStation 2 Vampire: Darkstalkers Collection, and it never had an arcade release. This backport rebuilds it as a CPS-2 game.",
     "It keeps Vampire Savior’s game system, with recoverable health and Dark Force, and brings back Donovan, Huitzil and Pyron (Donovan, Phobos and Pyron in Japan). Dee, the fighter Capcom made for the Arrange, joins them on his own cell at the bottom of the select screen.",
@@ -2630,6 +2633,17 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-07",
+     "items": [
+      "Fixed Dee’s ending freezing at the initials entry; you now enter your initials during the staff roll.",
+      "Fixed a rare crash that could reset the game during one of Anakaris’s victory poses.",
+      "A finishing Lightning Sword or ES Lightning Sword now knocks the opponent out instead of leaving them standing.",
+      "English win quotes and story text use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.",
+      "Dee now takes normal damage; he had been using Morrigan’s defense values."
+     ],
+     "version": "rc7"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -2709,7 +2723,7 @@
    "subtitle": "Arcade backport",
    "summary": "The Arrange edition of Vampire Savior from Capcom’s PlayStation 2 collection, as a CPS-2 game: Donovan, Huitzil and Pyron return, and Dee joins the roster. USA and Japan builds.",
    "title": "Vampire Savior Arrange",
-   "version": "rc6"
+   "version": "rc7"
   },
   {
    "builds": [
@@ -2738,7 +2752,7 @@
     "The Collection’s Dee music on MiSTer, with the shared music pack built from your disc",
     "USA (English) and Japan builds"
    ],
-   "date": "2026-11-14",
+   "date": "2026-12-07",
    "description": [
     "Vampire Savior 2 Arrange is one of the arranged editions in Capcom's 2005 PlayStation 2 Vampire: Darkstalkers Collection, and it never had an arcade release. This backport rebuilds it as a CPS-2 game.",
     "It keeps Vampire Savior 2's game system, with Jedah as the final boss, and brings back Jon Talbain, Rikuo and Sasquatch (Gallon, Aulbath and Sasquatch in Japan) with their Vampire Hunter 2 move sets, so every fighter is selectable. Dee, the fighter Capcom made for the Arrange, has his own cell at the bottom of the select screen, and Pyron becomes an ordinary opponent.",
@@ -2772,6 +2786,15 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-07",
+     "items": [
+      "Fixed a rare crash that could reset the game during one of Anakaris’s victory poses.",
+      "English win quotes and story text use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.",
+      "Dee now takes normal damage; he had been using Morrigan’s defense values."
+     ],
+     "version": "rc6"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -2829,7 +2852,7 @@
    "subtitle": "Arcade backport",
    "summary": "The Arrange edition of Vampire Savior 2 from Capcom's PlayStation 2 collection, as a CPS-2 game: Jon Talbain, Rikuo and Sasquatch return, Dee joins the roster, and NIGHTMARE difficulty hides a fight with him. USA and Japan builds.",
    "title": "Vampire Savior 2 Arrange",
-   "version": "rc5"
+   "version": "rc6"
   },
   {
    "builds": [
@@ -2859,7 +2882,7 @@
     "The Collection’s Dee music on MiSTer, with the shared music pack built from your disc",
     "USA (Night Warriors 2 Arrange, English) and Japan (Vampire Hunter 2 Arrange) builds"
    ],
-   "date": "2026-11-14",
+   "date": "2026-12-07",
    "description": [
     "Night Warriors 2 Arrange (Vampire Hunter 2 Arrange in Japan) is one of the arranged editions in Capcom's 2005 PlayStation 2 Vampire: Darkstalkers Collection, and it never had an arcade release. This backport rebuilds it as a CPS-2 game.",
     "It keeps Vampire Hunter 2's presentation, with Pyron as the final boss, and adds the four Vampire Savior fighters it lacked: Jedah, Lilith, Q-Bee and B.B. Hood (Bulleta in Japan). Dee, the fighter Capcom made for the Arrange, joins them on his own select cell.",
@@ -2895,6 +2918,15 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-07",
+     "items": [
+      "Fixed a rare crash that could reset the game during one of Anakaris’s victory poses.",
+      "English win quotes and story text use natural letter spacing instead of fixed-width cells, so lines are tidier and easier to read.",
+      "Dee now takes normal damage; he had been using Morrigan’s defense values."
+     ],
+     "version": "rc6"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -2955,7 +2987,7 @@
    "subtitle": "Arcade backport",
    "summary": "The Arrange edition of Vampire Hunter 2 from Capcom's PlayStation 2 collection, as a CPS-2 game: Jedah, Lilith, Q-Bee, B.B. Hood and Dee join the roster, with the Arrange's game system and NIGHTMARE difficulty. USA and Japan builds.",
    "title": "Night Warriors 2 Arrange",
-   "version": "rc5"
+   "version": "rc6"
   },
   {
    "builds": [
@@ -4095,8 +4127,7 @@
      "items": [
       "New Console mode: a title menu with Arcade, Time Attack and Options, and a pause menu during play. MiSTer starts in Console mode; GAME MODE in the test menu's EX page switches it.",
       "New Time Attack mode from the Sega CD, with its arenas, enemy waves and results screen, and on MiSTer its music.",
-      "Fixed a freeze in the Industrial Area.",
-      "The sets have new checksums, so rebuild them with the rc3 kit."
+      "Fixed a freeze in the Industrial Area."
      ],
      "version": "rc3"
     },
@@ -4904,6 +4935,93 @@
    "subtitle": "Enhanced version",
    "summary": "The definitive Cyberbots: Console mode with Versus, Training and Options, every pilot and machine from the Saturn and PlayStation versions, and fully voiced story scenes on MiSTer in English and Japanese.",
    "title": "Cyberbots EX",
+   "version": "rc1"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "The definitive Darkstalkers game, with every game in the arcade series: Darkstalkers, Night Warriors, Vampire Savior, Vampire Savior 2 and Vampire Hunter 2, picked from MODE SELECT.",
+    "Play every game through with its own stages, music and endings, against its own opponents and boss. Darkstalkers and Night Warriors play their full arcade ladders (11 and 10 fights) on a two-ring route map, with Phobos and Pyron last.",
+    "Play as every fighter: all 19, each chosen directly from the select screen. Dee, Shadow, Marionette, Oboro Bishamon and Jon Talbain’s dark form need no codes.",
+    "Play as any fighter from any era in any game mode: each fighter comes in five versions, chosen after the fighter, so every game plays differently.",
+    "Built on CPS-2+: on MiSTer it runs on the included CPS+ core.",
+    "Every Darkstalkers and Night Warriors stage, with its arcade music, background sounds and breakable scenery.",
+    "Each mode’s own win quotes, winner portraits, life-bar colors and select-screen colors.",
+    "A new opening from all five arcade intros, and the Chronicle EX title.",
+    "USA version in English with our restorations’ win quotes and endings, and one coin per credit; Japan version in Japanese.",
+    "On MiSTer, the Arrange editions’ music from the Collection and the Vampire Chronicle opening song, from a music pack built from your discs."
+   ],
+   "date": "2026-12-08",
+   "description": [
+    "Darkstalkers Chronicle EX (Vampire Chronicle EX in Japan) is the definitive Darkstalkers game: the whole arcade series in one CPS-2+ game. Choose from five modes of play, one for each arcade game. Each mode follows its own game’s rules and plays its own stages, music, opponents, boss, win quotes and endings. All 19 fighters can be played in every mode, in any of five versions, and every one is picked directly from the select screen, Dee and the Arrange’s hidden fighters included.",
+    "Darkstalkers and Night Warriors modes play their full arcade ladders, 11 and 10 fights with Phobos (Huitzil) and Pyron last, on a two-ring route map. Every stage from those two games is back, with its own arcade music, background sounds and breakable scenery. After picking a fighter you choose one of five versions, as in Vampire Chronicle.",
+    "A new opening plays scenes from all five arcade intros before the Chronicle EX title. The USA version is in English, with the win quotes and endings of our English restorations, and one coin buys one credit. The Japan version keeps the Japanese text.",
+    "On MiSTer it requires the included CPS+ core and 128 MB SDRAM; a music pack built from your discs adds the Arrange editions’ music from the Collection and the Vampire Chronicle opening song. On a computer it requires an HBMAME or FBNeo build that includes the Darkstalkers Chronicle EX sets. This is a release candidate."
+   ],
+   "game": "Darkstalkers Chronicle EX",
+   "hardware": "Capcom CPS-2 with the CPS+ core",
+   "mister_hbmame": true,
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Darkstalkers Chronicle EX (USA).mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Darkstalkers Chronicle EX (USA)",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "dstlkcex",
+    "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+   },
+   "notes": [
+    "Shadow and Marionette select portraits by Molly.",
+    "Fan work, unaffiliated with Capcom. The sets and music are built from the romsets and discs you already own; the kit ships only our own code and data, plus the CPS+ core with its source and licenses."
+   ],
+   "related": [
+    {
+     "label": "Vampire Savior 2 Arrange",
+     "note": "The Arrange edition this game builds on",
+     "url": "../vsav2-arrange/"
+    },
+    {
+     "label": "Darkstalkers: The Night Warriors (English restoration)",
+     "note": "The English text of Darkstalkers mode",
+     "url": "../dstlk-restoration/"
+    },
+    {
+     "label": "Night Warriors: Darkstalkers’ Revenge (English restoration)",
+     "note": "The English text of Night Warriors mode",
+     "url": "../nwarr-restoration/"
+    },
+    {
+     "label": "Secret Character VS Portraits (Vampire Savior)",
+     "note": "Molly’s Shadow and Marionette portraits used on the select screen",
+     "url": "https://www.spriters-resource.com/custom_edited/darkstalkerscustoms/asset/241624/"
+    }
+   ],
+   "release_history": [
+    {
+     "date": "2026-12-08",
+     "items": [
+      "First release candidate: the whole Darkstalkers arcade series in one game, each with its own stages, music and endings, and all 19 fighters from every era playable in every mode, in USA and Japan versions."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "requirements": {
+    "link": {
+     "label": "About CPS-2+ hardware",
+     "url": "../cps2-plus/"
+    },
+    "text": "Reconstruction requires your own arcade romsets and two discs: the PlayStation 2 Vampire: Darkstalkers Collection (Japan) and the PSP Vampire Chronicle: The Chaos Tower (Japan). MiSTer play requires the included CPS+ core and 128 MB SDRAM. It does not run on the standard jtCPS2 core or in stock MAME."
+   },
+   "section": "enhanced",
+   "set": "dstlkcex / dstlkcexj",
+   "slug": "darkstalkers-chronicle-ex",
+   "sort_title": "Darkstalkers Chronicle EX",
+   "status": "release-candidate",
+   "subtitle": "Enhanced version",
+   "summary": "The definitive Darkstalkers game: all five arcade games in one, each played through with its own stages, music and endings, and every fighter from every era playable in any mode. Built on CPS-2+. USA and Japan versions.",
+   "title": "Darkstalkers Chronicle EX",
    "version": "rc1"
   }
  ],

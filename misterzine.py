@@ -5176,7 +5176,7 @@ COMPUTER_MANUFACTURER = {
     "C64": "Commodore", "C128": "Commodore", "C16": "Commodore", "VIC20": "Commodore",
     "PET2001": "Commodore", "Minimig": "Commodore",
     "Apple-I": "Apple", "Apple-II": "Apple", "Apple-III": "Apple", "Apple-IIgs": "Apple", "Apple-Lisa": "Apple", "NeXT": "NeXT", "NeXT-Color": "NeXT", "MacPlus": "Apple",
-    "MacLC": "Apple", "MacSE30": "Apple", "MacQuadra800": "Apple", "MacIIcx": "Apple", "MacIIci": "Apple", "MacPPC7300_OC": "Apple",
+    "MacLC": "Apple", "MacSE30": "Apple", "MacQuadra800": "Apple", "MacIIcx": "Apple", "MacIIci": "Apple", "MacPPC7300_OC": "Apple", "BandaiPippin": "Apple / Bandai",
     "ZX-Spectrum": "Sinclair", "ZX81": "Sinclair", "QL": "Sinclair",
     "ZXNext": "SpecNext", "SAMCoupe": "MGT", "TSConf": "TS-Labs",
     "AcornAtom": "Acorn", "AcornElectron": "Acorn", "BBCMicro": "Acorn", "Archie": "Acorn",
@@ -5252,7 +5252,7 @@ CORE_YEAR = {
     "rmFmTownsIIMX": "1993",  # FM Towns II MX, autumn 1993 (with the MA and ME)
     "C64": "1982", "C128": "1985", "C16": "1984", "VIC20": "1980", "PET2001": "1977",
     "Minimig": "1985", "Apple-I": "1976", "Apple-II": "1977", "Apple-III": "1980", "Apple-IIgs": "1986",
-    "Apple-Lisa": "1983", "NeXT": "1988", "NeXT-Color": "1992", "MacPlus": "1986", "MacLC": "1990", "MacSE30": "1989", "MacQuadra800": "1993", "MacIIcx": "1989", "MacIIci": "1989", "MacPPC7300_OC": "1997",
+    "Apple-Lisa": "1983", "NeXT": "1988", "NeXT-Color": "1992", "MacPlus": "1986", "MacLC": "1990", "MacSE30": "1989", "MacQuadra800": "1993", "MacIIcx": "1989", "MacIIci": "1989", "MacPPC7300_OC": "1997", "BandaiPippin": "1996",
     "SGIIndy": "1993",  # SGI Indy announced 1993-07-12
     "XL1200": "1990",  # launched May 1990 (Computer Business Review, 1990-05-17)
     "Osborne": "1981",  # Osborne 1, April 1981
@@ -5386,6 +5386,7 @@ SYSTEM_TITLES = {
     "MacSE30": "Macintosh SE/30",
     "MacQuadra800": "Macintosh Quadra 800",
     "MacPPC7300_OC": "Power Macintosh 7300 (100 MHz)",
+    "BandaiPippin": "Bandai Pippin",
     "MacIIcx": "Macintosh IIcx",
     "MacIIci": "Macintosh IIci",
     "Cray-XMP": "Cray X-MP",

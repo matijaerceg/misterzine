@@ -5185,7 +5185,7 @@ COMPUTER_MANUFACTURER = {
     "CoCo2": "Tandy", "CoCo3": "Tandy", "TRS-80": "Tandy", "Tandy1000": "Tandy",
     "AliceMC10": "Tandy / Matra",
     "PCXT": "IBM", "PCXT-EGA": "IBM", "PCjr": "IBM", "IBMRS6K7248_90MHz": "IBM",
-    "PDP1": "DEC", "VT52": "DEC",
+    "PDP1": "DEC", "VT52": "DEC", "DECAlphaStation200": "DEC",
     "SharpMZ": "Sharp", "SharpMZ2500": "Sharp", "SharpX1": "Sharp", "X68000": "Sharp",
     "SonySMC777": "Sony",
     "Pasopia7": "Toshiba",
@@ -5259,6 +5259,7 @@ CORE_YEAR = {
     "Sun-2": "1983",
     "Sun-3": "1985",
     "SunSparcStation20": "1994",  # SPARCstation 20 announced May 1994
+    "DECAlphaStation200": "1995",  # AlphaStation 200 4/100 ("Avanti"), 1995
     "IBMRS6K7248_90MHz": "1995",  # 43P 7248 announced June 1995
     "Cray-XMP": "1982",
     "3B1": "1985",  # AT&T UNIX PC (PC 7300), 1985; the 3B1 revision followed in 1986
@@ -5415,6 +5416,7 @@ SYSTEM_TITLES = {
     "XL1200": "Symbolics XL1200",
     "Osborne": "Osborne 1",
     "SunSparcStation20": "SPARCstation 20",
+    "DECAlphaStation200": "AlphaStation 200",
     "IBMRS6K7248_90MHz": "RS/6000 43P 7248 (90 MHz)",
     "SharpMZ": "Sharp MZ",
     "SharpMZ2500": "Sharp MZ-2500",

@@ -1629,6 +1629,8 @@ CORE_REPO_OVERRIDES = {
     "Studio-II": "StudioII",  # rbf is Studio-II, repo is StudioII_MiSTer
     "MacIIcx": "MacSE30",      # IIcx and SE/30 cores build from one source tree
     "XL1200": "Symbolics-XL1200",  # rbf is XL1200, repo is Symbolics-XL1200_MiSTer
+    "IBMRS6K7248_90MHz": "IBMRS6K7248",  # Distribution ships only the 90 MHz build; repo public since 2026-11-02
+    "MacPPC7300_OC": "MacPPC7300",       # Distribution ships only the 100 MHz (OC) build; repo public since 2026-10-22
 }
 
 # Hand-verified MiSTer debut dates for cores the repo crawl can't reach via the
@@ -5174,7 +5176,7 @@ COMPUTER_MANUFACTURER = {
     "C64": "Commodore", "C128": "Commodore", "C16": "Commodore", "VIC20": "Commodore",
     "PET2001": "Commodore", "Minimig": "Commodore",
     "Apple-I": "Apple", "Apple-II": "Apple", "Apple-III": "Apple", "Apple-IIgs": "Apple", "Apple-Lisa": "Apple", "NeXT": "NeXT", "NeXT-Color": "NeXT", "MacPlus": "Apple",
-    "MacLC": "Apple", "MacSE30": "Apple", "MacQuadra800": "Apple", "MacIIcx": "Apple", "MacIIci": "Apple",
+    "MacLC": "Apple", "MacSE30": "Apple", "MacQuadra800": "Apple", "MacIIcx": "Apple", "MacIIci": "Apple", "MacPPC7300_OC": "Apple",
     "ZX-Spectrum": "Sinclair", "ZX81": "Sinclair", "QL": "Sinclair",
     "ZXNext": "SpecNext", "SAMCoupe": "MGT", "TSConf": "TS-Labs",
     "AcornAtom": "Acorn", "AcornElectron": "Acorn", "BBCMicro": "Acorn", "Archie": "Acorn",
@@ -5182,7 +5184,7 @@ COMPUTER_MANUFACTURER = {
     "Atari800": "Atari", "AtariST": "Atari",
     "CoCo2": "Tandy", "CoCo3": "Tandy", "TRS-80": "Tandy", "Tandy1000": "Tandy",
     "AliceMC10": "Tandy / Matra",
-    "PCXT": "IBM", "PCXT-EGA": "IBM", "PCjr": "IBM",
+    "PCXT": "IBM", "PCXT-EGA": "IBM", "PCjr": "IBM", "IBMRS6K7248_90MHz": "IBM",
     "PDP1": "DEC", "VT52": "DEC",
     "SharpMZ": "Sharp", "SharpMZ2500": "Sharp", "SharpX1": "Sharp", "X68000": "Sharp",
     "SonySMC777": "Sony",
@@ -5250,13 +5252,14 @@ CORE_YEAR = {
     "rmFmTownsIIMX": "1993",  # FM Towns II MX, autumn 1993 (with the MA and ME)
     "C64": "1982", "C128": "1985", "C16": "1984", "VIC20": "1980", "PET2001": "1977",
     "Minimig": "1985", "Apple-I": "1976", "Apple-II": "1977", "Apple-III": "1980", "Apple-IIgs": "1986",
-    "Apple-Lisa": "1983", "NeXT": "1988", "NeXT-Color": "1992", "MacPlus": "1986", "MacLC": "1990", "MacSE30": "1989", "MacQuadra800": "1993", "MacIIcx": "1989", "MacIIci": "1989",
+    "Apple-Lisa": "1983", "NeXT": "1988", "NeXT-Color": "1992", "MacPlus": "1986", "MacLC": "1990", "MacSE30": "1989", "MacQuadra800": "1993", "MacIIcx": "1989", "MacIIci": "1989", "MacPPC7300_OC": "1997",
     "SGIIndy": "1993",  # SGI Indy announced 1993-07-12
     "XL1200": "1990",  # launched May 1990 (Computer Business Review, 1990-05-17)
     "Osborne": "1981",  # Osborne 1, April 1981
     "Sun-2": "1983",
     "Sun-3": "1985",
     "SunSparcStation20": "1994",  # SPARCstation 20 announced May 1994
+    "IBMRS6K7248_90MHz": "1995",  # 43P 7248 announced June 1995
     "Cray-XMP": "1982",
     "3B1": "1985",  # AT&T UNIX PC (PC 7300), 1985; the 3B1 revision followed in 1986
     "JR100": "1981",
@@ -5381,6 +5384,7 @@ SYSTEM_TITLES = {
     "MacPlus": "Macintosh Plus",
     "MacSE30": "Macintosh SE/30",
     "MacQuadra800": "Macintosh Quadra 800",
+    "MacPPC7300_OC": "Power Macintosh 7300 (100 MHz)",
     "MacIIcx": "Macintosh IIcx",
     "MacIIci": "Macintosh IIci",
     "Cray-XMP": "Cray X-MP",
@@ -5411,6 +5415,7 @@ SYSTEM_TITLES = {
     "XL1200": "Symbolics XL1200",
     "Osborne": "Osborne 1",
     "SunSparcStation20": "SPARCstation 20",
+    "IBMRS6K7248_90MHz": "RS/6000 43P 7248 (90 MHz)",
     "SharpMZ": "Sharp MZ",
     "SharpMZ2500": "Sharp MZ-2500",
     "SharpX1": "Sharp X1",

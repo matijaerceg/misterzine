@@ -2,6 +2,10 @@
 
 User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
+## 2026-12-09
+
+- The new RS/6000 43P 7248 and Power Macintosh 7300 cores are listed with their year, maker and a hardware photo.
+
 ## 2026-12-08
 
 - The new FM Towns II MX (rmCores), Symbolics XL1200, Osborne 1, P2000T, EXL 100, PC-FX and Pasopia 7 cores are listed with their year, maker and a hardware photo.

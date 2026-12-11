@@ -6,7 +6,16 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 08:36:27 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 13:44:16 +0000</lastBuildDate>
+<item>
+<title>[Updated] rmDarius (Arcade core, 2 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#darius-rmcores</link>
+<guid isPermaLink="false">rmcores:_Arcade/cores/rmDarius_20261211.rbf:2026-12-11T13:44:16+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 13:44:16 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Darius (rmCores), Darius Extra Version (rmCores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] MSX (MSX1, MSX2, MSX2+ and turboR) (Computer core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#MSX1</link>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mazeinv.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1981 / Atari&lt;/p&gt;&lt;p&gt;Core: Centipede_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Centipede_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Millipede (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#millipede-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Millipede.mra:2026-12-06T17:41:38+00:00</guid>
-<pubDate>Sun, 06 Dec 2026 17:41:38 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/milliped.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1982 / Atari&lt;/p&gt;&lt;p&gt;Core: Centipede_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-06 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Centipede_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

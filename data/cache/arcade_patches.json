@@ -4224,7 +4224,7 @@
     "Added stages, arcade endings, voices and QSound music",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-11-28",
+   "date": "2026-12-10",
    "description": [
     "Street Fighter Alpha 3 Upper comes to CPS-2 with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma. The boxer, Juli and Juni have their own cells on the select screen.",
     "Guile, Fei Long, Dee Jay and T. Hawk bring their stages, music and arcade endings. The USA build includes the Street Fighter Alpha 3 English restoration; the Japan build keeps Japanese text and names.",
@@ -4259,6 +4259,22 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-10",
+     "items": [
+      "Every ending now rolls the Upper staff credits from the NAOMI version, followed by the original Alpha 3 staff.",
+      "Fixed Fei Long’s three-punch and three-kick throws showing broken graphics against a grounded opponent.",
+      "Shin M. Bison (hold Start and press punch or kick on M. Bison) now spends his whole super gauge on a super combo, as in the NAOMI original.",
+      "Life bars take the NAOMI version’s ISM colors.",
+      "The select cursor wraps from one edge of the grid to the other, as in the NAOMI original.",
+      "Busy fights slow down less often.",
+      "Fixed garbled graphics and text on Karin’s ship and other added stages in the attract demo.",
+      "After losing on one of the added stages, the select, versus and map screens show their own background instead of black or garbled graphics.",
+      "Fixed the title logo flashing over the score ranking after entering initials.",
+      "Ending scenes fade without pausing the action, and hit sparks on Guile’s, Fei Long’s and Dee Jay’s basic moves appear in the right place."
+     ],
+     "version": "rc5"
+    },
     {
      "date": "2026-11-28",
      "items": [
@@ -4345,7 +4361,7 @@
    "subtitle": "Arcade backport",
    "summary": "Upper on CPS-2, with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 Upper (CPS-2)",
-   "version": "rc4"
+   "version": "rc5"
   },
   {
    "artifact": null,
@@ -4354,7 +4370,7 @@
     "Includes everything in Street Fighter Alpha 3 Upper (CPS-2)",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-11-28",
+   "date": "2026-12-10",
    "description": [
     "Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper’s roster with their own select cells, story scenes, endings and attract appearances.",
     "The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.",
@@ -4382,6 +4398,33 @@
      "url": "../sfa3-upper-cps2/"
     }
    ],
+   "release_history": [
+    {
+     "date": "2026-12-10",
+     "items": [
+      "Fixed the new fighters’ endings: Eagle, Maki, Yun and Ingrid no longer show broken graphics, text or credits. Every ending now rolls the Upper staff credits, and M. Bison’s defeat card in the new fighters’ endings has the PSP’s tint.",
+      "Fixed Ingrid’s Sun Delta corrupting her colors and the screen and leaving the music playing, and her super finish now shows its background. Her high reversal and Sun Upper and Sun Lower knock opponents down properly.",
+      "The new fighters sound as on the PSP: Eagle, Maki, Yun and Ingrid voice their specials, throws and supers, and hit sounds no longer cut off their voice lines or KO voices.",
+      "Arcade mode brings Upper fighters and the new fighters as CPU opponents, the attract demo shows them, and the PSP’s special round intros are in: Eagle vs Sagat and Zangief, Yun vs Fei Long, Maki vs Rolento, and Ingrid vs Blanka.",
+      "Life bars take the PSP’s ISM colors, and on-screen text uses the PSP’s green.",
+      "Fixed on MiSTer: green marks no longer scroll down the left side of the map screen.",
+      "Yun’s Hiten Souryujin and You-Hou land every hit, his close standing roundhouse hits twice and knocks down as on the PSP, and Sourai-Rengeki has its proper timing.",
+      "The new fighters are drawn at full width next to the arcade cast.",
+      "Fixed Balrog’s straight-up jumping light and hard kicks showing scrambled graphics, Fei Long’s three-button throws against a grounded opponent, and Shin M. Bison’s super combo gauge.",
+      "Fixed the score ranking screen, with the new fighters’ poses and ISM colors; the Game Over screen after the new fighters’ endings; rival dialogue portraits; Ingrid’s music on random VS stages; and an extra victory screen after Eagle beats Balrog.",
+      "The select cursor wraps from edge to edge, the title shows the PSP’s copyright lines, the fighter introduction panels use the Dreamcast version’s smaller font, and the USA story intro says Street Fighter Alpha 3.",
+      "The ROM files inside the MAX sets now use FBNeo’s naming (sz3max for USA, sz3dup for Japan)."
+     ],
+     "version": "rc2"
+    },
+    {
+     "date": "2026-11-28",
+     "items": [
+      "First release candidate."
+     ],
+     "version": "rc1"
+    }
+   ],
    "requirements": {
     "text": "Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the USA Alpha Anthology and Japanese Zero Fighter’s Generation PS2 disc images, the Zero 3 Upper NAOMI GD-ROM and PIC, and the Alpha 3 MAX (USA) or Zero 3 Double Upper (Japan) PSP disc image for each version you build. MiSTer play requires the CPS+ core and 128 MB SDRAM."
    },
@@ -4393,7 +4436,7 @@
    "subtitle": "Arcade backport",
    "summary": "Alpha 3 MAX on CPS-2: Eagle, Maki, Yun and Ingrid join the Upper roster, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 MAX (CPS-2)",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": {

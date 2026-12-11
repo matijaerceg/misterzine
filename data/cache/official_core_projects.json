@@ -1,5 +1,5 @@
 {
-  "signature": "e2cff10235f2c1fcbd1c28603203181d3cc299062dc0491ba81401f92aeb7255",
+  "signature": "098a023aca4720932a51495ce029102a0ec8c8b16ad5f4903ff90df9eac0a514",
   "files": {
     "_Arcade/cores/10YardFight_20261026.rbf": [
       "bf3246352dee36c530be067fb7cbb2b3",
@@ -1459,12 +1459,6 @@
         "MiSTer-devel/BK0011M_MiSTer"
       ]
     ],
-    "_Computer/BandaiPippin_20261024.rbf": [
-      "7aa381f83f5b9f3510cd05e0816b0cce",
-      [
-        "MiSTer-devel/BandaiPippin_MiSTer"
-      ]
-    ],
     "_Computer/BasicMasterJr_20261031.rbf": [
       "576e5cbd1560429b8cb59b486a404b3c",
       [
@@ -1633,8 +1627,8 @@
         "MiSTer-devel/Lynx48_MiSTer"
       ]
     ],
-    "_Computer/MSX_20261205.rbf": [
-      "ba9b3d96dbab4d17e100877231ce727b",
+    "_Computer/MSX_20261210.rbf": [
+      "ab481b382815ccbdc80ba27e05bbb54d",
       [
         "MiSTer-devel/MSX_MiSTer"
       ]
@@ -1747,8 +1741,8 @@
         "MiSTer-devel/P2000T_MiSTer"
       ]
     ],
-    "_Computer/PC6001_20261113.rbf": [
-      "4acf86cd7b43e58e86b84fd8c5f01fe4",
+    "_Computer/PC6001_20261210.rbf": [
+      "bf255e7d898c4f69d3ff9197e851248e",
       [
         "MiSTer-devel/PC-6001_MiSTer"
       ]
@@ -1915,8 +1909,8 @@
         "MiSTer-devel/TRS-80_MiSTer"
       ]
     ],
-    "_Computer/TSConf_20260603.rbf": [
-      "628c0c1a5d822de7c9697d56b818883a",
+    "_Computer/TSConf_20261210.rbf": [
+      "0adc8a3e1e5d23d05d13072f8a34137f",
       [
         "MiSTer-devel/TSConf_MiSTer"
       ]
@@ -2087,6 +2081,12 @@
       "1ebe43ebbc1c8639d40cc6a533787d48",
       [
         "MiSTer-devel/BBCBridgeCompanion_MiSTer"
+      ]
+    ],
+    "_Console/BandaiPippin_20261024.rbf": [
+      "7aa381f83f5b9f3510cd05e0816b0cce",
+      [
+        "MiSTer-devel/BandaiPippin_MiSTer"
       ]
     ],
     "_Console/CDi_20260502.rbf": [
@@ -2443,7 +2443,8 @@
     "8d50c054ff7e664b73e417d781d7bd418a7b9fd7": "R_kgDOIiLORw",
     "1f9069536ec087d407c805973e6931b6b818c1c8": "R_kgDOIiLORw",
     "65d38399fa449c732b0150626f1b8b49bbe1a14c": "R_kgDOIiLORw",
-    "3cd1b03cf98f39247ca0ac4a0d726e47d1c62eaa": "R_kgDOIiLORw"
+    "3cd1b03cf98f39247ca0ac4a0d726e47d1c62eaa": "R_kgDOIiLORw",
+    "597b2cd41edb25fc997459f06ee9a17dd959f1c1": "R_kgDOIiLORw"
   },
   "msx_projects": {
     "R_kgDOIiLORw": "MiSTer-devel/MSX_MiSTer",

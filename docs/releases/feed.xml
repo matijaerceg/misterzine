@@ -6,7 +6,52 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 02:22:46 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 12:24:37 +0000</lastBuildDate>
+<item>
+<title>[New] Mug Smashers (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#mugsmash</link>
+<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Mug Smashers.mra:2026-12-11T12:24:37+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 12:24:37 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mug-smashers.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1990? / Electronic Devices Italy / 3D Games England&lt;/p&gt;&lt;p&gt;Core: Arcade-MugSmashers&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] MSX (MSX1, MSX2, MSX2+ and turboR) (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MSX1</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MSX_20261210.rbf:2026-12-11T08:36:27+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 08:36:27 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1983 / ASCII/Microsoft&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MSX_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] PC-6001 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#PC6001</link>
+<guid isPermaLink="false">distribution_mister:_Computer/PC6001_20261210.rbf:2026-12-11T08:36:27+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 08:36:27 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1981 / NEC&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/PC-6001_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] TSConf (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#TSConf</link>
+<guid isPermaLink="false">distribution_mister:_Computer/TSConf_20261210.rbf:2026-12-11T08:36:27+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 08:36:27 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;2014 / TS-Labs&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/TSConf_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Bandai Pippin (Console core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#BandaiPippin</link>
+<guid isPermaLink="false">distribution_mister:_Console/BandaiPippin_20261024.rbf:2026-12-11T08:36:27+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 08:36:27 +0000</pubDate>
+<category>new</category>
+<category>Console core</category>
+<description>&lt;p&gt;1996&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/BandaiPippin_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Drakton (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#drakton</link>
@@ -161,13 +206,13 @@
 <description>&lt;p&gt;Serves: Airwolf, Flashgal, Gyrodine, Legend, Repulse, S.R.D. Mission.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[New] Bandai Pippin (Computer core)</title>
+<title>[New] Bandai Pippin (Console core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#BandaiPippin</link>
 <guid isPermaLink="false">distribution_mister:_Computer/BandaiPippin_20261024.rbf:2026-12-09T11:45:10+00:00</guid>
 <pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
 <category>new</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1996 / Apple / Bandai&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/BandaiPippin_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<category>Console core</category>
+<description>&lt;p&gt;1996&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/BandaiPippin_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[New] AlphaStation 200 (Computer core)</title>
@@ -861,51 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sidetrac.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Star Fire 2 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#starfir2</link>
-<guid isPermaLink="false">rodimus:_Arcade/Star Fire 2.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/starfir2.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Rail shooter / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Star Fire (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#starfire</link>
-<guid isPermaLink="false">rodimus:_Arcade/Star Fire.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/starfire.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Rail shooter / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Teeter Torture (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#teetert</link>
-<guid isPermaLink="false">rodimus:_Arcade/Teeter Torture.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/teetert.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1982 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Trapeze (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#trapeze</link>
-<guid isPermaLink="false">rodimus:_Arcade/Trapeze - Trampoline.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/trapeze.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1978 / Exidy / Taito&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] DECOCassette (Arcade core, 39 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#cadanglr</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/DECOCassette_20261206.rbf:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Angler Dangler, Astro Fantasia, Boulder Dash, Burger Time (DECO), Burnin' Rubber (DECO), Cluster Buster, DECO Darksoft Multigame, DECO Test Tape, DECO Widel Multigame, DS Telejan, Explorer, Fighting Ice Hockey, Flash Boy, Flying Ball, Highway Chase, Lock'n'Chase, Lucky Poker, Manhattan, Mission-X, Nebula, Night Star, Ocean to Ocean, Oozumou - The Grand Sumo, Peter Pepper's Ice Cream Factory, Pro Bowling, Pro Soccer, Pro Tennis, Rootin' Tootin', Scrum Try, Skater, Super Astro Fighter, Super Doubles Tennis, Sweet Heart, Terranean, The Tower, Tornado, Tournament Pro Golf, Treasure Island, Zeroize.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-DECOCassette_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

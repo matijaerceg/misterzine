@@ -6,7 +6,52 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 22:51:36 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:27:03 +0000</lastBuildDate>
+<item>
+<title>[Updated] UPLFramebuffer (Arcade core, 10 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#arkarea</link>
+<guid isPermaLink="false">rodimus:_Arcade/cores/UPLFramebuffer_20261211.rbf:2026-12-12T04:27:03+00:00</guid>
+<pubDate>Sat, 12 Dec 2026 04:27:03 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Ark Area, Atomic Robo-kid, Mutant Night, Ninja-Kid II, Ninjakun Majou No Bouken, Nova 2001, Omega Fighter, Penguin-Kun Wars, Raiders5, XX Mission.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-12 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-UPLFramebuffer_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Vastar (Arcade core, 7 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dogfight</link>
+<guid isPermaLink="false">rodimus:_Arcade/cores/Vastar_20261211.rbf:2026-12-12T04:27:03+00:00</guid>
+<pubDate>Sat, 12 Dec 2026 04:27:03 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Dog Fight, Mogu Chan, Planet Probe, The Bounty, The Percussor, Vastar, Zodiack.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-12 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Vastar_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Arabian (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#arabian</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/Arabian_20261211.rbf:2026-12-12T01:55:19+00:00</guid>
+<pubDate>Sat, 12 Dec 2026 01:55:19 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/arabian.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1983 / Sun Electronics&lt;/p&gt;&lt;p&gt;Core: Arabian&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-12 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Arabian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Kangaroo (Arcade core, 6 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#banbam-rodimus-cores</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/Kangaroo_20261211.rbf:2026-12-12T01:55:19+00:00</guid>
+<pubDate>Sat, 12 Dec 2026 01:55:19 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: BanBam (Rodimus Cores), Funky Fish, Ikki (Rodimus Cores), Kangaroo, Markham (Rodimus Cores), Strength &amp;amp; Skill (Rodimus Cores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-12 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] PolePosition (Arcade core, 2 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#polepos</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/PolePosition_20261211.rbf:2026-12-12T01:55:19+00:00</guid>
+<pubDate>Sat, 12 Dec 2026 01:55:19 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Pole Position, Pole Position II.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-12 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-PolePosition_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Arm Wrestling (Rodimus Cores) (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#arm-wrestling-rodimus-cores</link>
@@ -89,13 +134,13 @@
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/galagamw.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1981 / Namco&lt;/p&gt;&lt;p&gt;Core: galaga&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Galaga_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Kangaroo (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fnkyfish</link>
+<title>[Updated] Kangaroo (Arcade core, 6 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#banbam-rodimus-cores</link>
 <guid isPermaLink="false">rodimus:_Arcade/cores/Kangaroo_20261211.rbf:2026-12-11T22:51:36+00:00</guid>
 <pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
 <category>updated</category>
 <category>Arcade core</category>
-<description>&lt;p&gt;Serves: Funky Fish, Kangaroo.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Serves: BanBam (Rodimus Cores), Funky Fish, Ikki (Rodimus Cores), Kangaroo, Markham (Rodimus Cores), Strength &amp;amp; Skill (Rodimus Cores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Updated] PolePosition (Arcade core, 2 games)</title>
@@ -791,13 +836,13 @@
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/galagamw.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1981 / Namco&lt;/p&gt;&lt;p&gt;Core: galaga&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Galaga_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Kangaroo (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fnkyfish</link>
+<title>[Updated] Kangaroo (Arcade core, 6 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#banbam-rodimus-cores</link>
 <guid isPermaLink="false">rodimus:_Arcade/cores/Kangaroo_20261207.rbf:2026-12-08T21:11:12+00:00</guid>
 <pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
 <category>updated</category>
 <category>Arcade core</category>
-<description>&lt;p&gt;Serves: Funky Fish, Kangaroo.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Serves: BanBam (Rodimus Cores), Funky Fish, Ikki (Rodimus Cores), Kangaroo, Markham (Rodimus Cores), Strength &amp;amp; Skill (Rodimus Cores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Updated] Konami82 (Arcade core, 19 games)</title>
@@ -809,13 +854,13 @@
 <description>&lt;p&gt;Serves: Bikkuri Card, Chance Kun, Circus Charlie (Rodimus Cores), Hyper Sports (Rodimus Cores), Jungler, Kicker (Rodimus Cores), Konami's Ping-Pong (Rodimus Cores), Loco-Motion, Mega Zone (Rodimus Cores), Mikie (Rodimus Cores), Pandora's Palace, Power Surge, Reaktor (Rodimus Cores), Road Fighter (Rodimus Cores), Roc'n Rope (Rodimus Cores), Super Basketball (Rodimus Cores), Tactician, Track &amp;amp; Field (Rodimus Cores), Yie Ar Kung-Fu (Rodimus Cores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Konami82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Kangaroo (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fnkyfish</link>
+<title>[Updated] Kangaroo (Arcade core, 6 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#banbam-rodimus-cores</link>
 <guid isPermaLink="false">distribution_mister:_Arcade/cores/Kangaroo_20261207.rbf:2026-12-08T13:25:58+00:00</guid>
 <pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
 <category>updated</category>
 <category>Arcade core</category>
-<description>&lt;p&gt;Serves: Funky Fish, Kangaroo.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Serves: BanBam (Rodimus Cores), Funky Fish, Ikki (Rodimus Cores), Kangaroo, Markham (Rodimus Cores), Strength &amp;amp; Skill (Rodimus Cores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Updated] SGI Indy (Computer core)</title>
@@ -861,51 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fax.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1983 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Fire One (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fireone</link>
-<guid isPermaLink="false">rodimus:_Arcade/Fire One.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fireone.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Moon War (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#moonwarp</link>
-<guid isPermaLink="false">rodimus:_Arcade/Moon War.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/moonwar.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1981 / Stern Electronics&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Rip Cord (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ripcord</link>
-<guid isPermaLink="false">rodimus:_Arcade/Rip Cord.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ripcord.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Robot Bowl (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#robotbwl</link>
-<guid isPermaLink="false">rodimus:_Arcade/Robot Bowl.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/robotbwl.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1977 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Side Trak (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#sidetrac</link>
-<guid isPermaLink="false">rodimus:_Arcade/Side Trak.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sidetrac.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

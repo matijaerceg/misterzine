@@ -6,906 +6,906 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Fri, 11 Dec 2026 13:44:16 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 22:51:36 +0000</lastBuildDate>
 <item>
-<title>[Updated] rmDarius (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#darius-rmcores</link>
-<guid isPermaLink="false">rmcores:_Arcade/cores/rmDarius_20261211.rbf:2026-12-11T13:44:16+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 13:44:16 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Darius (rmCores), Darius Extra Version (rmCores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Mug Smashers (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#mugsmash</link>
-<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Mug Smashers.mra:2026-12-11T12:24:37+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 12:24:37 +0000</pubDate>
+<title>[New] Acrobatic Dog-Fight (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dogfgt</link>
+<guid isPermaLink="false">rodimus:_Arcade/Acrobatic Dog-Fight.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mug-smashers.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1990? / Electronic Devices Italy / 3D Games England&lt;/p&gt;&lt;p&gt;Core: Arcade-MugSmashers&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/acrobatic-dog-fight.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1984 / Technos Japan&lt;/p&gt;&lt;p&gt;Core: Technos6502_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Technos6502_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] MSX (MSX1, MSX2, MSX2+ and turboR) (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#MSX1</link>
-<guid isPermaLink="false">distribution_mister:_Computer/MSX_20261210.rbf:2026-12-11T08:36:27+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 08:36:27 +0000</pubDate>
-<category>updated</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1983 / ASCII/Microsoft&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MSX_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] PC-6001 (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#PC6001</link>
-<guid isPermaLink="false">distribution_mister:_Computer/PC6001_20261210.rbf:2026-12-11T08:36:27+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 08:36:27 +0000</pubDate>
-<category>updated</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1981 / NEC&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/PC-6001_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] TSConf (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#TSConf</link>
-<guid isPermaLink="false">distribution_mister:_Computer/TSConf_20261210.rbf:2026-12-11T08:36:27+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 08:36:27 +0000</pubDate>
-<category>updated</category>
-<category>Computer core</category>
-<description>&lt;p&gt;2014 / TS-Labs&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/TSConf_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Bandai Pippin (Console core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#BandaiPippin</link>
-<guid isPermaLink="false">distribution_mister:_Console/BandaiPippin_20261024.rbf:2026-12-11T08:36:27+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 08:36:27 +0000</pubDate>
-<category>new</category>
-<category>Console core</category>
-<description>&lt;p&gt;1996&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/BandaiPippin_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Drakton (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#drakton</link>
-<guid isPermaLink="false">rodimus:_Arcade/Drakton.mra:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/drakton.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1984 / Epos Corporation&lt;/p&gt;&lt;p&gt;Core: Nintendo_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Nintendo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] HeliFire (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#helifire</link>
-<guid isPermaLink="false">rodimus:_Arcade/HeliFire.mra:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/helifire.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1980 / Nintendo&lt;/p&gt;&lt;p&gt;Core: Nintendo_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Nintendo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] SF-HiSplitter (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#highsplt</link>
-<guid isPermaLink="false">rodimus:_Arcade/SF-HiSplitter.mra:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/highsplt.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1979 / Nintendo&lt;/p&gt;&lt;p&gt;Core: Nintendo_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Nintendo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Sheriff (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#sheriff</link>
-<guid isPermaLink="false">rodimus:_Arcade/Sheriff.mra:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sheriff.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1979 / Nintendo&lt;/p&gt;&lt;p&gt;Core: Nintendo_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Nintendo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Space Fever (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#spacefev</link>
-<guid isPermaLink="false">rodimus:_Arcade/Space Fever.mra:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/spacefev.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1979 / Nintendo&lt;/p&gt;&lt;p&gt;Core: Nintendo_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Nintendo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Space Launcher (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#spacelnc</link>
-<guid isPermaLink="false">rodimus:_Arcade/Space Launcher.mra:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/spacelnc.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1979 / Nintendo&lt;/p&gt;&lt;p&gt;Core: Nintendo_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Nintendo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Street Heat (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#strtheat</link>
-<guid isPermaLink="false">rodimus:_Arcade/Street Heat.mra:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/strtheat.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Rail shooter / 1985 / Epos Corporation&lt;/p&gt;&lt;p&gt;Core: Nintendo_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Nintendo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Pacman (Arcade core, 33 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#alibaba</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/Pacman_20261210.rbf:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Ali Baba and 40 Thieves, Big Bucks, Birdiy, Boardwalk Casino, Cannon Ball (Pac-Man Hardware), Crush Roller, Dream Shopper, Driving Force, Eeekk!, Eggor, Eyes, Jr. Pac-Man, Jump Shot, Lizard Wizard, MTV Rock-N-Roll Trivia, Mr. TNT, Ms Pac Man Twin, Ms. Pac-Man, Naughty Mouse, Number Crash, Pac-Man, Pac-Man Club, Pac-Man Plus, Pac-Manic Miner, Pac-Manic Miner, Ponpoko, Porky, Shoot the Bull, Super ABC, Super Chick, Super Glob, Van-Van Car, Woodpecker.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Pacman_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] PolePosition (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#polepos</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/PolePosition_20261209.rbf:2026-12-11T02:22:46+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 02:22:46 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Pole Position, Pole Position II.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-PolePosition_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Mr. Jong (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#mrjong</link>
-<guid isPermaLink="false">distribution_mister:_Arcade/Mr. Jong.mra:2026-12-10T17:18:35+00:00</guid>
-<pubDate>Thu, 10 Dec 2026 17:18:35 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mrjong.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1983 / Kiwako&lt;/p&gt;&lt;p&gt;Core: mrjong&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-10 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-MrJong_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] PolePosition (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#polepos</link>
-<guid isPermaLink="false">distribution_mister:_Arcade/cores/PolePosition_20261209.rbf:2026-12-10T17:18:35+00:00</guid>
-<pubDate>Thu, 10 Dec 2026 17:18:35 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Pole Position, Pole Position II.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-10 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-PolePosition_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] PC-FX (Console core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#PCFX</link>
-<guid isPermaLink="false">distribution_mister:_Console/PCFX_20261207.rbf:2026-12-10T17:18:35+00:00</guid>
-<pubDate>Thu, 10 Dec 2026 17:18:35 +0000</pubDate>
-<category>updated</category>
-<category>Console core</category>
-<description>&lt;p&gt;1994 / NEC&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-10 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/PC-FX_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] ChampionBaseball (Arcade core, 5 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#champbas</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/ChampionBaseball_20261208.rbf:2026-12-09T23:56:01+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 23:56:01 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Champion Base Ball, Champion Base Ball Part-2, Exciting Soccer, Exciting Soccer II, Talbot.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-ChampionBaseball_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Dragon Gun (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#dragngun</link>
-<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Dragon Gun (US).mra:2026-12-09T21:45:14+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 21:45:14 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dragon-gun.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Light gun / 1992 / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: Arcade-DragonGunB01&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Pack'n Bang Bang (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#packbang</link>
-<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Pack'n Bang Bang.mra:2026-12-09T21:45:14+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 21:45:14 +0000</pubDate>
+<title>[New] Action Fighter (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#action-fighter-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Action Fighter.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pack-n-bang-bang.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1994 / Kaneko&lt;/p&gt;&lt;p&gt;Core: Arcade-PackNBangBang&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/afighter.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1986 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] ChampionBaseball (Arcade core, 5 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#champbas</link>
-<guid isPermaLink="false">distribution_mister:_Arcade/cores/ChampionBaseball_20261208.rbf:2026-12-09T11:45:10+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Champion Base Ball, Champion Base Ball Part-2, Exciting Soccer, Exciting Soccer II, Talbot.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-ChampionBaseball_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Kyugo (Arcade core, 6 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#airwolf</link>
-<guid isPermaLink="false">distribution_mister:_Arcade/cores/Kyugo_20261208.rbf:2026-12-09T11:45:10+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Airwolf, Flashgal, Gyrodine, Legend, Repulse, S.R.D. Mission.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Bandai Pippin (Console core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#BandaiPippin</link>
-<guid isPermaLink="false">distribution_mister:_Computer/BandaiPippin_20261024.rbf:2026-12-09T11:45:10+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
-<category>new</category>
-<category>Console core</category>
-<description>&lt;p&gt;1996&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/BandaiPippin_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] AlphaStation 200 (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#DECAlphaStation200</link>
-<guid isPermaLink="false">distribution_mister:_Computer/DECAlphaStation200_20261113.rbf:2026-12-09T11:45:10+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
-<category>new</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1995 / DEC&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/DECAlphaStation200_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] RS/6000 43P 7248 (90 MHz) (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#IBMRS6K7248_90MHz</link>
-<guid isPermaLink="false">distribution_mister:_Computer/IBMRS6K7248_90MHz_20261109.rbf:2026-12-09T11:45:10+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
-<category>new</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1995 / IBM&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/IBMRS6K7248_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Power Macintosh 7300 (100 MHz) (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#MacPPC7300_OC</link>
-<guid isPermaLink="false">distribution_mister:_Computer/MacPPC7300_OC_20261113.rbf:2026-12-09T11:45:10+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 11:45:10 +0000</pubDate>
-<category>new</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1997 / Apple&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-09 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacPPC7300_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Dragon Buster (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#dragon-buster-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Dragon Buster.mra:2026-12-09T04:48:44+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 04:48:44 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/drgnbstr.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1984 / Namco&lt;/p&gt;&lt;p&gt;Core: Namco6809_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Namco6809_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Phozon (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#phozon</link>
-<guid isPermaLink="false">rodimus:_Arcade/Phozon.mra:2026-12-09T04:48:44+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 04:48:44 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/phozon.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1983 / Namco&lt;/p&gt;&lt;p&gt;Core: Namco6809_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Namco6809_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Sky Kid (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#sky-kid-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Sky Kid.mra:2026-12-09T04:48:44+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 04:48:44 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/skykid.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1985 / Namco&lt;/p&gt;&lt;p&gt;Core: Namco6809_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Namco6809_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Kyugo (Arcade core, 6 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#airwolf</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/Kyugo_20261208.rbf:2026-12-09T04:48:44+00:00</guid>
-<pubDate>Wed, 09 Dec 2026 04:48:44 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Airwolf, Flashgal, Gyrodine, Legend, Repulse, S.R.D. Mission.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-09 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kyugo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] 119 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#119</link>
-<guid isPermaLink="false">rodimus:_Arcade/119.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/119.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1986 / Coreland / Sega&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] 4 Fun in 1 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#4in1</link>
-<guid isPermaLink="false">rodimus:_Arcade/4 Fun In 1.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/4in1.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 1981 / Armenia / Food and Fun&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] A. D. 2083 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ad2083</link>
-<guid isPermaLink="false">rodimus:_Arcade/A. D. 2083.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ad2083.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1983 / Midcoin&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Alpha One (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#alpha1v</link>
-<guid isPermaLink="false">rodimus:_Arcade/Alpha One.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/alpha1v.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1988 / Vision Electronics&lt;/p&gt;&lt;p&gt;Core: IremM52_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM52_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] BMX Stunts (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#bmxstunts</link>
-<guid isPermaLink="false">rodimus:_Arcade/BMX Stunts.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bmxstunts.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1985 / Jetsoft&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Beyond Kung-Fu (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#beyond-kung-fu-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Beyond Kung-Fu.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bkungfu.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1987 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM52_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM52_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Boggy '84 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#boggy84</link>
-<guid isPermaLink="false">rodimus:_Arcade/Boggy '84.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/boggy84.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1983 / Kaneko&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Bongo (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#bongo</link>
-<guid isPermaLink="false">rodimus:_Arcade/Bongo.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bongo.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1983 / Jetsoft&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Check Man (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#checkman</link>
-<guid isPermaLink="false">rodimus:_Arcade/Check Man.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/checkman.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1982 / Zilec-Zenitone&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Dambusters (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#dambustr</link>
-<guid isPermaLink="false">rodimus:_Arcade/Dambusters.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dambustr.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1981 / South West Research&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Defend the Terra Attack on the Red UFO (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#redufo</link>
-<guid isPermaLink="false">rodimus:_Arcade/Defend The Terra Attack On The Red UFO.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/redufo.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1981 / Artic&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Devil Fish (Mars Hardware) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#devilfsh</link>
-<guid isPermaLink="false">rodimus:_Arcade/Devil Fish.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/devilfsh.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1982 / Artic&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Dingo (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#dingo</link>
-<guid isPermaLink="false">rodimus:_Arcade/Dingo.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dingo.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1983 / Ashby Computers and Graphics Ltd. (Jaleco license)&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Fantastic (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fantastc</link>
-<guid isPermaLink="false">rodimus:_Arcade/Fantastic.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fantastc.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 198? / Taito do Brasil&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Fighting Basketball (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fghtbskt</link>
-<guid isPermaLink="false">rodimus:_Arcade/Fighting Basketball.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fighting-basketball.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1984 / Paradise Co. Ltd.&lt;/p&gt;&lt;p&gt;Core: IremM52_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM52_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Fly-Boy (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#flyboy</link>
-<guid isPermaLink="false">rodimus:_Arcade/Fly-Boy.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/flyboy.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1982 / Kaneko&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Four Play (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fourplay</link>
-<guid isPermaLink="false">rodimus:_Arcade/Four Play.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fourplay.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 2002 / Macro&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Ghostmuncher Galaxian (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#gmgalax</link>
-<guid isPermaLink="false">rodimus:_Arcade/Ghostmuncher Galaxian.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/gmgalax.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 1981 / bootleg&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Harem (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#harem</link>
-<guid isPermaLink="false">rodimus:_Arcade/Harem.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/harem.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1983 / I.G.R.&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Hot Shocker (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#hotshock</link>
-<guid isPermaLink="false">rodimus:_Arcade/Hot Shocker.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/hotshock.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1982 / E.G. Felaco (Domino license)&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Imago (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#imago</link>
-<guid isPermaLink="false">rodimus:_Arcade/Imago.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/imago.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1984 / Acom&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Jump Bug (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#jumpbug</link>
-<guid isPermaLink="false">rodimus:_Arcade/Jump Bug.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/jumpbug.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1981 / Hoei (Rock-Ola license)&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Jump Coaster (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#jumpcoas</link>
-<guid isPermaLink="false">rodimus:_Arcade/Jump Coaster.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/jumpcoas.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1983 / Kaneko Elc. Co.&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Kong (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#kong</link>
-<guid isPermaLink="false">rodimus:_Arcade/Kong.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/kong.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 198? / Taito do Brasil&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Levers (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#levers</link>
-<guid isPermaLink="false">rodimus:_Arcade/Levers.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/levers.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1983 / Rock-Ola&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Lot Lot (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#lotlot</link>
-<guid isPermaLink="false">rodimus:_Arcade/Lot Lot.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/lot-lot.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1985 / Irem (licensed from Tokuma Shoten)&lt;/p&gt;&lt;p&gt;Core: IremM52_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM52_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Mariner (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#mariner</link>
-<guid isPermaLink="false">rodimus:_Arcade/Mariner.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mariner.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1981 / Amenip&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Moon Alien Part 2 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#moonal2</link>
-<guid isPermaLink="false">rodimus:_Arcade/Moon Alien Part 2.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/moonal2.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1980 / Namco / Nichibutsu&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Moon Shuttle (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#mshuttle</link>
-<guid isPermaLink="false">rodimus:_Arcade/Moon Shuttle.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mshuttle.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1981 / Nichibutsu&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Mr. Kougar (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#mrkougar</link>
-<guid isPermaLink="false">rodimus:_Arcade/Mr. Kougar.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mrkougar.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1984 / ATW&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Namennayo (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#namenayo</link>
-<guid isPermaLink="false">rodimus:_Arcade/Namennayo.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/namenayo.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1982 / Cat's&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] New Sinbad 7 (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#newsin7</link>
-<guid isPermaLink="false">rodimus:_Arcade/New Sinbad 7.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/newsin7.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1983 / ATW USA&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Oli-Boo-Chu (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#olibochu</link>
-<guid isPermaLink="false">rodimus:_Arcade/Oli-Boo-Chu.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/oli-boo-chu.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1981 / Irem (GDI license)&lt;/p&gt;&lt;p&gt;Core: IremM52_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM52_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Ozon I (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ozon1</link>
-<guid isPermaLink="false">rodimus:_Arcade/Ozon I.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ozon1.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1983 / Proma&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Rack + Roll (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#racknrol</link>
-<guid isPermaLink="false">rodimus:_Arcade/Rack + Roll.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/racknrol.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1986 / Senko Industries (Status license from Shinkai Inc.)&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Red Robin (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#redrobin</link>
-<guid isPermaLink="false">rodimus:_Arcade/Red Robin.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/redrobin.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1986 / Elettronolo&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Rock Climber (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#rockclim</link>
-<guid isPermaLink="false">rodimus:_Arcade/Rock Climber.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/rockclim.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1981 / Taito&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Scorpion (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#scorpion</link>
-<guid isPermaLink="false">rodimus:_Arcade/Scorpion.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/scorpion.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1982 / Zaccaria&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Sky Base (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#skybase</link>
-<guid isPermaLink="false">rodimus:_Arcade/Sky Base.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/skybase.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1982 / Omori Electric Co., Ltd.&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Space Battle (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#sbhoei</link>
-<guid isPermaLink="false">rodimus:_Arcade/Space Battle.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sbhoei.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1980 / Hoei&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Streaking (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#streakng</link>
-<guid isPermaLink="false">rodimus:_Arcade/Streaking.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/streakng.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1980 / Shoei&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Time Fighter (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#timefgtr</link>
-<guid isPermaLink="false">rodimus:_Arcade/Time Fighter.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/timefgtr.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 198? / Taito do Brasil&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Triple Draw Poker (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#tdpgal</link>
-<guid isPermaLink="false">rodimus:_Arcade/Triple Draw Poker.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/tdpgal.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 1983 / Design Labs / Thomas Automatics&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Triple Punch (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#triplep</link>
-<guid isPermaLink="false">rodimus:_Arcade/Triple Punch.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/triplep.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1982 / K.K. International&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Video Eight (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#videight</link>
-<guid isPermaLink="false">rodimus:_Arcade/Video Eight.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/videight.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 2001 / Macro&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Video Hustler (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#hustler</link>
-<guid isPermaLink="false">rodimus:_Arcade/Video Hustler.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/hustler.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1981 / Konami&lt;/p&gt;&lt;p&gt;Core: Galaxian_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Galaxian_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Wily Tower (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#wilytowr</link>
-<guid isPermaLink="false">rodimus:_Arcade/Wily Tower.mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/wily-tower.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1984 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM52_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM52_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Bulls Eye Darts (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#bullsdrt</link>
-<guid isPermaLink="false">rodimus:_Arcade/_alternatives/_Bulls Eye Darts/Bulls Eye Darts (Galaxian Conversion).mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bullsdrt.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1985 / Shinkai Inc. (Magic Electronics Inc. license)&lt;/p&gt;&lt;p&gt;Core: Centipede_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Centipede_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Driving Force (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#drivfrcp</link>
-<guid isPermaLink="false">rodimus:_Arcade/_alternatives/_Driving Force/Driving Force (Galaxian Conversion Bootleg).mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/drivfrcp.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1984 / Shinkai Inc. (Magic Electronics Inc. license)&lt;/p&gt;&lt;p&gt;Core: Pacman&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Pacman_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Moon War (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#moonwarp</link>
-<guid isPermaLink="false">rodimus:_Arcade/_alternatives/_Moon Cresta/Moon War (Bootleg Of Moon Cresta).mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/moonwar.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1981 / Stern Electronics&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Space Trek (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#spacetrk</link>
-<guid isPermaLink="false">rodimus:_Arcade/_alternatives/_Scramble/Space Trek (Video Game S.A., Spanish Bootleg Of Scramble).mra:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/spacetrk.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1980 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaVICDual_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaVICDual_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Galaga (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#galagamw</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/Galaga_20261207.rbf:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/galagamw.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1981 / Namco&lt;/p&gt;&lt;p&gt;Core: galaga&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Galaga_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Kangaroo (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fnkyfish</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/Kangaroo_20261207.rbf:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Funky Fish, Kangaroo.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Konami82 (Arcade core, 19 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#bikkuric</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/Konami82_20261207.rbf:2026-12-08T21:11:12+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 21:11:12 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Bikkuri Card, Chance Kun, Circus Charlie (Rodimus Cores), Hyper Sports (Rodimus Cores), Jungler, Kicker (Rodimus Cores), Konami's Ping-Pong (Rodimus Cores), Loco-Motion, Mega Zone (Rodimus Cores), Mikie (Rodimus Cores), Pandora's Palace, Power Surge, Reaktor (Rodimus Cores), Road Fighter (Rodimus Cores), Roc'n Rope (Rodimus Cores), Super Basketball (Rodimus Cores), Tactician, Track &amp;amp; Field (Rodimus Cores), Yie Ar Kung-Fu (Rodimus Cores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Konami82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Dragon Gun (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#dragngun</link>
-<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Dragon Gun (US).mra:2026-12-08T17:08:37+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 17:08:37 +0000</pubDate>
+<title>[New] Alex Kidd: The Lost Stars (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#alex-kidd-the-lost-stars-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Alex Kidd- The Lost Stars.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dragon-gun.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Light gun / 1992 / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: Arcade-DragonGunB01&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/alexkidd.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1986 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[New] Locked 'n Loaded (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#lockloadu</link>
-<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Locked n Loaded (US).mra:2026-12-08T17:08:37+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 17:08:37 +0000</pubDate>
+<title>[New] Alien Syndrome (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#alien-syndrome-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Alien Syndrome.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;Light gun / 1994 / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: Arcade-LockedNLoadedB01&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/aliensyn.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1987 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Kangaroo (Arcade core, 2 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fnkyfish</link>
-<guid isPermaLink="false">distribution_mister:_Arcade/cores/Kangaroo_20261207.rbf:2026-12-08T13:25:58+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Funky Fish, Kangaroo.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Kangaroo_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] HP 9000/385 (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#HP9K385</link>
-<guid isPermaLink="false">distribution_mister:_Computer/HP9K385_20261017.rbf:2026-12-08T13:25:58+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
-<category>new</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1991 / Hewlett-Packard&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/HP9K385_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] HP 9000/715 (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#HP9K715</link>
-<guid isPermaLink="false">distribution_mister:_Computer/HP9K715_20261122.rbf:2026-12-08T13:25:58+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
-<category>new</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1994 / Hewlett-Packard&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/HP9K715_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] SGI Indy (Computer core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#SGIIndy</link>
-<guid isPermaLink="false">distribution_mister:_Computer/SGIIndy_20261116.rbf:2026-12-08T13:25:58+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 13:25:58 +0000</pubDate>
-<category>updated</category>
-<category>Computer core</category>
-<description>&lt;p&gt;1993 / Silicon Graphics&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-08 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/SGIIndy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Double Axle (Ongo) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#double-axle-ongo</link>
-<guid isPermaLink="false">ongo:_Arcade/Double Axle (US, Rev 1, set 1).mra:2026-12-08T06:47:31+00:00</guid>
-<pubDate>Tue, 08 Dec 2026 06:47:31 +0000</pubDate>
+<title>[New] Altered Beast (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#altered-beast-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Altered Beast.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
 <category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dblaxle.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1991 / Taito America&lt;/p&gt;&lt;p&gt;Core: KA_DoubleAxle&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-08 (source: ongo).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/OngoGablogian/MiSTer_Ongo/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/altbeast.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1988 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Car Polo (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#carpolo</link>
-<guid isPermaLink="false">rodimus:_Arcade/Car Polo.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
+<title>[New] Andromeda SS (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#andromed</link>
+<guid isPermaLink="false">rodimus:_Arcade/Andromeda SS.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/carpolo.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1977 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;Fixed shooter / 1980 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM10_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM10_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Circus (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#circus</link>
-<guid isPermaLink="false">rodimus:_Arcade/Circus - Acrobat TV.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
+<title>[Updated] Arm Wrestling (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#arm-wrestling-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Arm Wrestling.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
 <category>updated</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/circus.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1977 / Exidy / Taito&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/armwrest.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1985 / Nintendo&lt;/p&gt;&lt;p&gt;Core: PunchOut_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-PunchOut_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Crash (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#crash</link>
-<guid isPermaLink="false">rodimus:_Arcade/Crash.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
+<title>[New] Atomic Point (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#atomicp</link>
+<guid isPermaLink="false">rodimus:_Arcade/Atomic Point.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/crash.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/atomic-point.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1990 / Philko&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] FAX (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fax</link>
-<guid isPermaLink="false">rodimus:_Arcade/FAX.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
+<title>[New] Aurail (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#aurail-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Aurail.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fax.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1983 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/aurail.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1990 / Sega / Westone&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Fire One (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#fireone</link>
-<guid isPermaLink="false">rodimus:_Arcade/Fire One.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
+<title>[New] Bakutotsu Kijuutei (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bakutotsu-kijuutei-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Bakutotsu Kijuutei.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fireone.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bakutotu.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1988 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Moon War (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#moonwarp</link>
-<guid isPermaLink="false">rodimus:_Arcade/Moon War.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
+<title>[New] Bay Route (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bay-route-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Bay Route.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/moonwar.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1981 / Stern Electronics&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bayroute.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1989 / Sunsoft / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Rip Cord (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ripcord</link>
-<guid isPermaLink="false">rodimus:_Arcade/Rip Cord.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
-<category>updated</category>
+<title>[New] Big Event Golf (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bigevglf</link>
+<guid isPermaLink="false">rodimus:_Arcade/Big Event Golf.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ripcord.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1979 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/big-event-golf.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1986 / Taito America&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
-<title>[Updated] Robot Bowl (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#robotbwl</link>
-<guid isPermaLink="false">rodimus:_Arcade/Robot Bowl.mra:2026-12-07T22:31:15+00:00</guid>
-<pubDate>Mon, 07 Dec 2026 22:31:15 +0000</pubDate>
+<title>[New] Blast Off (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#blast-off-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Blast Off.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/blastoff.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1989 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Blazer (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#blazer-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Blazer.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/blazer.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1987 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Body Slam (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#body-slam-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Body Slam.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bodyslam.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1986 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Bogey Manor (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bogeyman</link>
+<guid isPermaLink="false">rodimus:_Arcade/Bogey Manor.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bogey-manor.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1985 / Technos Japan&lt;/p&gt;&lt;p&gt;Core: Technos6502_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Technos6502_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Bowmen (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bowmen</link>
+<guid isPermaLink="false">rodimus:_Arcade/Bowmen.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;Shoot 'em up / 1994 / Ten-Level&lt;/p&gt;&lt;p&gt;Core: IremM75_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM75_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Boxy Boy (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#boxy-boy-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Boxy Boy.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/boxyboy.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1990 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Buccaneers (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#buccaneers-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Buccaneers.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/buccanrs.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1989 / Duintronic&lt;/p&gt;&lt;p&gt;Core: IremM75_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM75_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Buck Rogers: Planet of Zoom (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#buckrog</link>
+<guid isPermaLink="false">rodimus:_Arcade/Buck Rogers- Planet Of Zoom.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/buck-rogers-planet-of-zoom.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Rail shooter / 1982 / Sega&lt;/p&gt;&lt;p&gt;Core: Sega82_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Sega82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Buggy Challenge (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#buggychl</link>
+<guid isPermaLink="false">rodimus:_Arcade/Buggy Challenge.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/buggy-challenge.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1984 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Bullet (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bullet-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Bullet.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bullet.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1987 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Bygone (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bygone</link>
+<guid isPermaLink="false">rodimus:_Arcade/Bygone.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bygone.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1985 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Chack'n Pop (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#chack-n-pop-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Chack'n Pop.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/chaknpop.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1983 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Change Lanes (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#changela</link>
+<guid isPermaLink="false">rodimus:_Arcade/Change Lanes.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/change-lanes.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1983 / Taito America&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Chou Zetsurinjin Berabowman (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#chou-zetsurinjin-berabowman-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Chou Zetsurinjin Berabowman.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/berabohm.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1988 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Conquest (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#conquest</link>
+<guid isPermaLink="false">rodimus:_Arcade/Conquest.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
 <category>updated</category>
 <category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/robotbwl.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1977 / Exidy&lt;/p&gt;&lt;p&gt;Core: Exidy_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-07 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Exidy_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/conquest.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1982 / Williams / Vid Kidz&lt;/p&gt;&lt;p&gt;Core: Williams_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Williams_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Cotton (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#cotton-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Cotton.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/cotton.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1991 / Success / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Cyber Police ESWAT (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#cyber-police-eswat-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Cyber Police ESWAT.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/eswat.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1989 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Daikaiju no Gyakushu (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#daikaiju-no-gyakushu-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Daikaiju No Gyakushu.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/daikaiju.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1986 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Dangerous Seed (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dangerous-seed-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Dangerous Seed.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dangseed.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1989 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Demoneye-X (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#demoneye</link>
+<guid isPermaLink="false">rodimus:_Arcade/Demoneye-X.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/demoneye-x.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1981 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM10_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM10_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Desert Dan (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#desertdn</link>
+<guid isPermaLink="false">rodimus:_Arcade/Desert Dan.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/desert-dan.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1982 / Kawakusu (Video Optics license)&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Dock Man (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dockman</link>
+<guid isPermaLink="false">rodimus:_Arcade/Dock Man.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dock-man.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1982 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Dragon Spirit (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dragon-spirit-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Dragon Spirit.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dspirit.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1987 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Dunk Shot (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dunk-shot-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Dunk Shot.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dunkshot.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1987 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Dynamite Dux (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#dynamite-dux-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Dynamite Dux.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ddux.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1988 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Face Off (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#face-off-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Face Off.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/faceoff.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1988 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Fantasy Zone II - The Tears of Opa-Opa (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#fantasy-zone-ii-the-tears-of-opa-opa-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Fantasy Zone II - The Tears Of Opa-Opa.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fantzn2x.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 2008 / Sega / M2&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Fantasy Zone (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#fantasy-zone-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Fantasy Zone.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fantzone.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1986 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Field Day (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#fieldday</link>
+<guid isPermaLink="false">rodimus:_Arcade/Field Day.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/field-day.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1984 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Flash Point (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#flash-point-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Flash Point.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/fpoint.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1989 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Forty-Love (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#40love</link>
+<guid isPermaLink="false">rodimus:_Arcade/Forty-Love.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/forty-love.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1984 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Galaga '88 (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#galaga-88-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Galaga '88.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/galaga88.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1987 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Genpei ToumaDen (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#genpei-toumaden-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Genpei ToumaDen.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/genpeitd.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1986 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Germ Wars (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#germwars</link>
+<guid isPermaLink="false">rodimus:_Arcade/Germ Wars.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/snap/germwars.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1982 / Microtrain (Seevend Automaten license)&lt;/p&gt;&lt;p&gt;Core: Phoenix_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Phoenix_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Golden Axe (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#golden-axe-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Golden Axe.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/goldnaxe.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1989 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Green Beret (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#greenber</link>
+<guid isPermaLink="false">rodimus:_Arcade/Green Beret (Irem).mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/green-beret.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1980 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM10_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM10_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Head On (Irem) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#headoni</link>
+<guid isPermaLink="false">rodimus:_Arcade/Head On (Irem).mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/head-on-irem.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1979 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM10_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM10_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Heavyweight Champ (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#hwchamp</link>
+<guid isPermaLink="false">rodimus:_Arcade/Heavyweight Champ.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/heavyweight-champ.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1987 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Hopping Mappy (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#hopping-mappy-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Hopping Mappy.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/hopmappy.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1986 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] IPM Invader (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#ipminvad</link>
+<guid isPermaLink="false">rodimus:_Arcade/IPM Invader.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ipm-invader.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1979 / IPM&lt;/p&gt;&lt;p&gt;Core: IremM10_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM10_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Intrepid (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#intrepid-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Intrepid.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/intrepid.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1983 / Nova Games&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Ixion (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#ixion</link>
+<guid isPermaLink="false">rodimus:_Arcade/Ixion.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ixion.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1983 / Sega&lt;/p&gt;&lt;p&gt;Core: Sega82_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Sega82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Jump Kun (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#jumpkun</link>
+<guid isPermaLink="false">rodimus:_Arcade/Jump Kun.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;Platformer / 1984 / Kaneko&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Kick Start: Wheelie King (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#kikstart</link>
+<guid isPermaLink="false">rodimus:_Arcade/Kick Start- Wheelie King.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/kick-start-wheelie-king.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1984 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Land Sea Air Squad (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#lsasquad</link>
+<guid isPermaLink="false">rodimus:_Arcade/Land Sea Air Squad - Riku Kai Kuu Saizensen.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/land-sea-air-squad-riku-kai-kuu-saizensen.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1986 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Lock On (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#lockonph</link>
+<guid isPermaLink="false">rodimus:_Arcade/Lock On.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/lock-on.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1991 / Philko&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Lotto Fun (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#lottofun</link>
+<guid isPermaLink="false">rodimus:_Arcade/Lotto Fun.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/lottofun.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Other / 1987 / HAR Management&lt;/p&gt;&lt;p&gt;Core: Williams_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Williams_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] MVP (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#mvp-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/MVP.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mvp.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1989 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Macho Mouse (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#machomou</link>
+<guid isPermaLink="false">rodimus:_Arcade/Macho Mouse.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/macho-mouse.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1982 / Techstar&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Major League (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#major-league-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Major League.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mjleague.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1985 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Mania Challenge (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#mania-challenge-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Mania Challenge.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/maniach.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1986 / Technos Japan (Taito America license)&lt;/p&gt;&lt;p&gt;Core: Technos6502_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Technos6502_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Marchen Maze (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#marchen-maze-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Marchen Maze.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mmaze.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1988 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Mat Mania (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#mat-mania-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Mat Mania.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/matmania.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1985 / Technos Japan (Taito America license)&lt;/p&gt;&lt;p&gt;Core: Technos6502_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Technos6502_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Match It (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#matchit</link>
+<guid isPermaLink="false">rodimus:_Arcade/Match It.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/match-it.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1989 / Tamtex&lt;/p&gt;&lt;p&gt;Core: IremM75_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM75_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Meikyu Jima (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#meikyu-jima-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Meikyu Jima.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/kikcubic.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1988 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM75_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM75_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Metal Soldier Isaac II (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#msisaac</link>
+<guid isPermaLink="false">rodimus:_Arcade/Metal Soldier Isaac II.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;Shoot 'em up / 1985 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Mini Vaders (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#minivadr</link>
+<guid isPermaLink="false">rodimus:_Arcade/Mini Vaders.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mini-vaders.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1990 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Monaco GP (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#monacogp</link>
+<guid isPermaLink="false">rodimus:_Arcade/Monaco GP.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;Racing / 1980 / Sega&lt;/p&gt;&lt;p&gt;Core: Sega82_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Sega82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Mysterious Stones- Dr. John's Adventure (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#mysterious-stones-dr-john-s-adventure-2</link>
+<guid isPermaLink="false">rodimus:_Arcade/Mysterious Stones- Dr. John's Adventure.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mystston.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1984 / Technos Japan&lt;/p&gt;&lt;p&gt;Core: Technos6502_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Technos6502_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] N.Y. Captor (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#n-y-captor-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/N.Y. Captor.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/nycaptor.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Light gun / 1985 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Onna Sanshirou - Typhoon Gal (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#onna-sanshirou-typhoon-gal-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Onna Sanshirou - Typhoon Gal.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/onna34ro.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fighting / 1985 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Pac-Mania (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#pac-mania-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Pac-Mania.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pacmania.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1987 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Panther (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#panther</link>
+<guid isPermaLink="false">rodimus:_Arcade/Panther.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;Fixed shooter / 1981 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM10_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM10_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Passing Shot (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#passing-shot-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Passing Shot.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/passsht.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1988 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Pistol Daimyo no Bouken (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#pistol-daimyo-no-bouken-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Pistol Daimyo No Bouken.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pistoldm.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1990 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Pit &amp; Run - F-1 Race (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#pitnrun</link>
+<guid isPermaLink="false">rodimus:_Arcade/Pit &amp; Run - F-1 Race.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pit-run-f-1-race.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1984 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Pro Tennis World Court (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#pro-tennis-world-court-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Pro Tennis World Court.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/wldcourt.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1988 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Pro Yakyuu World Stadium (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#pro-yakyuu-world-stadium-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Pro Yakyuu World Stadium.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ws.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1988 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Punch-Out!! (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#punch-out-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Punch-Out!!.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/punchout.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1984 / Nintendo&lt;/p&gt;&lt;p&gt;Core: PunchOut_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-PunchOut_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Puzzle Club (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#puzlclub</link>
+<guid isPermaLink="false">rodimus:_Arcade/Puzzle Club.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pclubys.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1990 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Quartet (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#quartet-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Quartet.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/quartet.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1986 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Quester (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#quester-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Quester.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/quester.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1987 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Razzmatazz (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#razmataz</link>
+<guid isPermaLink="false">rodimus:_Arcade/Razzmatazz.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/razzmatazz.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1983 / Sega&lt;/p&gt;&lt;p&gt;Core: Sega82_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Sega82_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Red Alert (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#redalert</link>
+<guid isPermaLink="false">rodimus:_Arcade/Red Alert.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/red-alert.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1981 / Irem (GDI license)&lt;/p&gt;&lt;p&gt;Core: IremM10_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM10_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Return of the Invaders (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#retofinv</link>
+<guid isPermaLink="false">rodimus:_Arcade/Return Of The Invaders.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/return-of-the-invaders.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1985 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Riot City (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#riot-city-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Riot City.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/riotcity.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1991 / Sega / Westone&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Rolling Thunder (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#rolling-thunder-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Rolling Thunder.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/rthunder.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1986 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Romar Triv (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#rtriv</link>
+<guid isPermaLink="false">rodimus:_Arcade/Romar Triv.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;Tabletop &amp;amp; quiz / 198? / Romar&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Rompers (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#rompers-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Rompers.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/rompers.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1989 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Round-Up (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#roundup</link>
+<guid isPermaLink="false">rodimus:_Arcade/Round-Up.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/round-up.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1981 / Taito (Amenip/Centuri license)&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Rumba Lumber (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#rumba-lumber-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Rumba Lumber.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/rumba.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1984 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] RyuKyu (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#ryukyu-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/RyuKyu.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ryukyu.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1990 / Success / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] SDI - Strategic Defense Initiative (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#sdi-strategic-defense-initiative-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/SDI - Strategic Defense Initiative.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sdi.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1987 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Shadowland (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#shadowland-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Shadowland.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/shadowld.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1987 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Shinobi (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#shinobi-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Shinobi.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/shinobi.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1987 / Sega&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Sky Chuter (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#skychut</link>
+<guid isPermaLink="false">rodimus:_Arcade/Sky Chuter.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sky-chuter.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1980 / Irem&lt;/p&gt;&lt;p&gt;Core: IremM10_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-IremM10_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Sky Kid Deluxe (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#sky-kid-deluxe-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Sky Kid Deluxe.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/skykiddx.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1986 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Snapper (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#snapper</link>
+<guid isPermaLink="false">rodimus:_Arcade/Snapper.mra:2026-12-11T22:51:36+00:00</guid>
+<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/snapper.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1990 / Philko&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

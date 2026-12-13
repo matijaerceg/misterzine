@@ -978,7 +978,7 @@
     "Four regional builds: USA (Alpha 2 Gold), Europe (Alpha 2 Dash), Japan (Zero 2 Dash), and an English Asia (Zero 2 Dash)",
     "4 MB builds for real hardware and stock MAME, with all of Cammy's voices, some compressed to fit, plus 8 MB builds with every sound uncompressed for HBMAME and MiSTer"
    ],
-   "date": "2026-11-14",
+   "date": "2026-12-11",
    "description": [
     "Street Fighter Alpha 2 Gold, known as Zero 2 Dash in Japan, was the console revision of Alpha 2 that added Cammy as a playable fighter, first on PlayStation and Saturn and in final form in Capcom's 2006 PlayStation 2 anthology. It was never released on arcade hardware. This project rebuilds the anthology's edition as a real CPS-2 game.",
     "The rebuild restores the anthology's Cammy, her graphics and audio, and the regional titles and endings. Four regional builds are provided, shown below. The English builds carry the full Japanese script in English: every story and ending page, Evil Ryu's own ending, and all 452 win quotes.",
@@ -1006,6 +1006,15 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-11",
+     "items": [
+      "Stage music follows the stage again: with Cammy as player 2, other fighters’ stages no longer play her theme.",
+      "Fixed the K.O. ring in the English builds: the expanding blue ring appears around the K.O. lettering again, instead of a sparkle beside it.",
+      "English win quotes, story dialogue and endings have variable-width lettering, including Cammy’s."
+     ],
+     "version": "rc10"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -1106,7 +1115,7 @@
    "subtitle": "Arcade backport",
    "summary": "Capcom's 2006 PlayStation 2 anthology carried the final revision of Alpha 2 Gold, the console edition of Alpha 2 that brought Cammy into the roster. It was never released on arcade hardware. This rebuilds it as a real CPS-2 game, in four regional builds, for emulators, MiSTer, and real hardware.",
    "title": "Street Fighter Alpha 2 Gold",
-   "version": "rc9"
+   "version": "rc10"
   },
   {
    "artifact": {},
@@ -2466,6 +2475,7 @@
     "EX Akuma (EX Gouki in Japan) and EX Cammy, under Capcom's EX rules with no Super Combos and distinct name colors on the select screen",
     "Alternate forms with one or two START presses, and every secret unlocked from the start",
     "Versus against another player or a computer, with human-first fighter selection; matches return straight to the select screen",
+    "STAGE SELECT after character selection in Console Versus and Training",
     "An OPTION MODE page, and GAME MODE (CONSOLE or ARCADE), eight GAME SPEED levels and a TIME LIMIT with infinity in the operator menu",
     "A new title screen with an EX mark",
     "The USA build includes the Japanese story and endings in English, held-button win-quote selection and the next-stage place names",
@@ -2474,7 +2484,7 @@
     "EX CONFIGURATION offers JAPAN or INTERNATIONAL backgrounds, with JAPAN as the default, and ORIGINAL or 30TH ANNIVERSARY artwork",
     "START on Gen switches between his two starting stances"
    ],
-   "date": "2026-11-14",
+   "date": "2026-12-11",
    "description": [
     "Street Fighter Alpha 2 EX builds on our Street Fighter Alpha 2 Gold backport. Every Gold fighter plays exactly as in Gold. EX adds the menus, modes and forms the arcade game kept behind codes or never had, and every secret starts unlocked.",
     "In CONSOLE game mode the game plays free, and START at the title opens a mode menu: Arcade, Versus, Survival, Dramatic Battle, Akuma, Training and Options. Versus lets each side be Human or Computer, with at least one human, and humans choose their fighters first. Matches go straight back to the select screen, and Coin opens Pause/Back on selection screens and during fights, with a confirmed Quit to the title menu. Training offers recording and replay, computer behavior and guard settings, input history and attack data. Cammy and a Random cell sit on the select screen, Cammy turns up as a CPU opponent in the other fighters' Arcade runs, and alternate forms take a START press or two instead of five.",
@@ -2501,6 +2511,20 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-11",
+     "items": [
+      "Added a stage select after character selection in Console Versus and Training.",
+      "Stage music follows the stage in every mode: Cammy’s theme plays on her own stage, other fighters’ stages keep their music when Cammy is player 2 or the computer opponent, and Sagat’s alternate stage plays its own music.",
+      "Training’s hit sparks keep their colors: with the Training display on, player 1’s sparks turned black or gray.",
+      "Fixed the K.O. ring in the USA build: the expanding blue ring appears around the K.O. lettering again, instead of a sparkle beside it.",
+      "The USA build’s win quotes, story dialogue and endings have variable-width lettering.",
+      "Training’s pause menu adds CHANGE CHARACTER and gathers every setting under SETUP, and multi-hit throws and lingering damage no longer take the dummy below 1 HP.",
+      "In single-player Dramatic Battle, the heading reads COMPUTER SELECT while you pick your partner, and the credit prompts on character select are green again.",
+      "Light Kick on the Console title returns to the attract sequence. The EX CONFIGURATION page follows the original menu colors, layout and prompts, with corrected Japanese characters, and the memory check no longer sometimes reports a false Sound RAM error."
+     ],
+     "version": "rc6"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -2570,7 +2594,7 @@
    "subtitle": "Enhanced version",
    "summary": "Our Alpha 2 Gold backport with a console-style mode menu, Training with recording and replay, Cammy and Random on the select screen, EX Akuma and EX Cammy, and more speed and time settings. In USA and Japan builds.",
    "title": "Street Fighter Alpha 2 EX",
-   "version": "rc5"
+   "version": "rc6"
   },
   {
    "builds": [
@@ -3781,6 +3805,7 @@
     "Classic Dramatic Battle and a four-opponent EX route, with a computer teammate or two human players",
     "Survival with Alpha Anthology's opponent order and health recovery, animated during FIGHT",
     "Direct access to the original Akuma challenge, named Gouki in Japan",
+    "STAGE SELECT after character selection in Versus and Training",
     "Versus rematches return to character selection, with shared win counters in Versus and Survival",
     "Coin or a START hold opens pause in Console fights; Quit returns directly to the title",
     "OPTIONS for difficulty, timer, rounds, damage, speed and sound; extended Turbo and slow speeds in operator configuration",
@@ -3788,10 +3813,10 @@
     "USA, Japan and Asia builds, with the regional restoration underneath"
    ],
    "collection_api": 1,
-   "date": "2026-11-14",
+   "date": "2026-12-11",
    "description": [
     "Street Fighter Alpha EX aims to be the definitive version of the first Alpha, bringing together features from its console releases and the CPS-1 Changer version. It builds on the regional restoration, with Akuma, Dan and M. Bison on the visible select screen and six colors per fighter: the original two plus four from Alpha 2.",
-    "CONSOLE mode adds a green title and a cycling mode menu: Arcade, Versus, Training, Dramatic Battle, Survival, Akuma and Options. Versus returns to fighter selection after each match. Training has recording and replay, computer behavior, stage and gauge controls, and health that refills after a combo while stopping at 1 HP.",
+    "CONSOLE mode adds a green title and a cycling mode menu: Arcade, Versus, Training, Dramatic Battle, Survival, Akuma and Options. Versus and Training offer a stage select after fighter selection, and Versus returns to fighter selection after each match. Training has recording and replay, computer behavior, stage and gauge controls, and health that refills after a combo while stopping at 1 HP.",
     "Dramatic Battle offers the original Ryu and Ken encounter and an EX route against Adon, Sagat, M. Bison and Akuma. Play with a computer teammate or a second player, and choose your team in EX. Survival follows Alpha Anthology's opponent order and health recovery. Akuma mode goes straight to the original boss challenge.",
     "OPTIONS covers difficulty, timer, rounds, damage, speed and sound. The operator menu adds CONSOLE or ARCADE game mode, six or original colors, extended Turbo and slow speeds, and optional CPS Changer route choices in Arcade. ARCADE mode retains the arcade title and coin handling.",
     "The USA build is Street Fighter Alpha EX, with the regional restoration's English story, quotes and endings. Japan is Street Fighter Zero EX, in Japanese; Asia retains the Zero title with English text. The MiSTer MRAs start in CONSOLE mode; MAME and HBMAME start in ARCADE mode. It runs in MAME and HBMAME and on MiSTer.",
@@ -3823,6 +3848,19 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-11",
+     "items": [
+      "Added a stage select after character selection in Versus and Training.",
+      "English win quotes, rival dialogue, endings and story pages have variable-width lettering.",
+      "Training starts straight at character selection; its settings remain in the pause menu’s Setup.",
+      "Fixed the Training infinity symbol cutting off the ends of the health bars and leaving stray marks on the winner screen.",
+      "In single-player Dramatic Battle, the heading reads COM SELECT while you pick your computer teammate, and the teammate appears once your own pick is complete.",
+      "Light Kick on the Console title returns to the attract sequence.",
+      "The service menu pages follow the original’s colors, controls and help text, and the memory check no longer sometimes reports a false Sound RAM error."
+     ],
+     "version": "rc5"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -3866,7 +3904,7 @@
    "subtitle": "Enhanced version",
    "summary": "Alpha with all thirteen fighters on the select screen, six colors each, a console mode menu, Training with recording, Survival and cooperative Dramatic Battle.",
    "title": "Street Fighter Alpha EX",
-   "version": "rc4"
+   "version": "rc5"
   },
   {
    "artifact": {
@@ -5065,6 +5103,71 @@
    "subtitle": "Enhanced version",
    "summary": "The definitive Darkstalkers game: all five arcade games in one, each played through with its own stages, music and endings, and every fighter from every era playable in any mode. Built on CPS-2+. USA and Japan versions.",
    "title": "Darkstalkers Chronicle EX",
+   "version": "rc1"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "Console mode from the title screen: Arcade, Versus, Training and Options, with a pause menu in every match.",
+    "Hear the first Darkstalkers’ stage music: twelve stage themes from the original game, chosen with the BGM option.",
+    "Fight in the first game’s colors: fighters, win-quote portraits and Player Select busts in their Darkstalkers palettes, and the stages in their Darkstalkers scenery.",
+    "Versus against a friend or the computer, with a handicap for each side and a stage select.",
+    "Training with a configurable dummy: action, guard, gauges, recovery, speed and stage.",
+    "Options for difficulty, time limit (including no limit), turbo speed, rounds, sound, music, scenery and colors.",
+    "The USA version is built on the Night Warriors English Restoration; the Japan version keeps the original Japanese text."
+   ],
+   "date": "2026-12-11",
+   "description": [
+    "Night Warriors EX adds a Console mode to Night Warriors: Darkstalkers’ Revenge. Arcade, Versus, Training and Options open from the title screen, and every match has a pause menu.",
+    "Options bring back the first Darkstalkers: its twelve stage themes, its fighter colors and its stage scenery, each with its own setting. Versus sets a handicap for each side and a stage, against a friend or the computer, and Training has a configurable dummy.",
+    "The USA version, Night Warriors EX, is built on the Night Warriors English Restoration. The Japan version, Vampire Hunter EX, keeps the original Japanese text. Both are built from your own Vampire Hunter (Japan 950316) and Vampire (Japan 940705) ROMs, for MiSTer, Darksoft CPS-2, and HBMAME and FBNeo builds that include the EX sets.",
+    "This is a release candidate."
+   ],
+   "game": "Vampire Hunter: Darkstalkers' Revenge (Japan 950316)",
+   "hardware": "Capcom CPS-2",
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Night Warriors Darkstalkers' Revenge (USA) [EX].mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Night Warriors: Darkstalkers' Revenge (USA) [EX]",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "nwarrex",
+    "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+   },
+   "related": [
+    {
+     "label": "Night Warriors: Darkstalkers' Revenge (English restoration)",
+     "note": "The English version this edition builds on",
+     "url": "../nwarr-restoration/"
+    },
+    {
+     "label": "Darkstalkers: The Night Warriors EX",
+     "note": "The first game's EX edition",
+     "url": "../dstlk-ex/"
+    }
+   ],
+   "release_history": [
+    {
+     "date": "2026-12-11",
+     "items": [
+      "First release candidate: Night Warriors with Console mode, Versus, Training and Options, and the first Darkstalkers’ stage music, colors and scenery, in USA and Japan versions."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "requirements": {
+    "text": "Reconstruction requires your own Vampire Hunter (Japan 950316) and Vampire (Japan 940705) arcade ROMs."
+   },
+   "section": "enhanced",
+   "set": "nwarrex / nwarrexj",
+   "slug": "nwarr-ex",
+   "sort_title": "Night Warriors 1 EX",
+   "status": "release-candidate",
+   "subtitle": "Enhanced version",
+   "summary": "Night Warriors with Console mode, Versus, Training and Options, and the first Darkstalkers’ stage music, colors and scenery. USA and Japan versions.",
+   "title": "Night Warriors: Darkstalkers' Revenge EX",
    "version": "rc1"
   }
  ],

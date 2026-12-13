@@ -1587,15 +1587,15 @@
    "changes": [
     "Akuma and random-select cells on the player-select screen. On Akuma or Ryu, hold Start and press three kicks for Shin, or MP, HP, MK and HK together for Ten (hold Start and three punches gives Akuma)",
     "Ten Akuma has his Super gauge and the Raging Demon, with the 天 pose",
-    "Akuma in eleven classic colors from Ultra Street Fighter II, picked on his own cell: three punches or three kicks, any single button, or LP+LK, MP+MK or HP+HK (LP+HK keeps the EX blue). His portraits follow the color, even in a mirror match",
-    "Shin Akuma in eleven colors from Ultra Street Fighter II: pick Shin on Akuma's cell, let go of every button, then press one of the same buttons before the select screen moves on",
+    "Akuma in ten classic colors from Ultra Street Fighter II, picked on his own cell: three punches or three kicks, any single button, or LP+LK or MP+MK. LP+HK gives the EX blue and HP+HK the default color. His portraits follow the color, even in a mirror match",
+    "Shin Akuma in ten colors from Ultra Street Fighter II: pick Shin on Akuma's cell, let go of every button, then press one of the same buttons before the select screen moves on",
     "Akuma's own defeated face on the Continue screen, in the color you picked",
     "The three bonus stages from Super Street Fighter II, back in one-player games: the car after three fights, the barrels after six, the oil drums after nine. They run at the selected Turbo speed; BONUS STAGE in EX CONFIGURATION turns them on or off",
     "Console mode with Arcade, Versus, Training and Options on the title screen; GAME MODE in EX CONFIGURATION selects Console or Arcade",
     "Versus against another player or a computer, with handicaps, stage selection, win counts and match results",
     "Training with computer actions, guard and Super gauge settings, delayed health recovery, Restart and Change Character",
     "Option Mode for difficulty, time limit on or off, game speed (including NORMAL, slower than Turbo 1), round count and stereo or mono sound; Coin pauses play in Console mode",
-    "EX CONFIGURATION in the operator menu: Console or Arcade mode; Japanese or international names; ORIGINAL, 30TH ANNIVERSARY or ULTRA SF2 artwork; BONUS STAGE on or off; and TIME LIMIT on or off. 30TH ANNIVERSARY, the default, uses the 30th Anniversary Collection's Hong Kong flag, Chun-Li's storefront signs and Guile's stage, with the red-winged runway emblem. Settings are saved between sessions. On EXIT, press 1P Start to save and return",
+    "EX CONFIGURATION in the operator menu: Console or Arcade mode; Japanese or international names; ORIGINAL, 30TH ANNIVERSARY or ULTRA SF2 artwork; BONUS STAGE on or off; SUPER SELECT on or off; and TIME LIMIT on or off. 30TH ANNIVERSARY, the default, uses the 30th Anniversary Collection's Hong Kong flag, Chun-Li's storefront signs and Guile's stage, with the red-winged runway emblem. Settings are saved between sessions. On EXIT, press 1P Start to save and return",
     "ULTRA SF2 artwork follows Ultra Street Fighter II's stages: its runway emblem and a gold can on Guile's stage, Chun-Li's storefront without its signs, a red sun on E. Honda's bathhouse mural and a plain floor on Zangief's stage, with China's flag and Russia's flag, RUSSIA caption and original-style Russia announcer call for Zangief's country",
     "Tournament Battle: with the link adapter, eight players and three matches across linked cabinets, with the Akuma and random-select cells on its select screen; without it, the game plays normally",
     "A new title screen with an EX mark",
@@ -1606,7 +1606,7 @@
     "The existing fighters play exactly as in Japan's Super Turbo"
    ],
    "collection_api": 1,
-   "date": "2026-11-18",
+   "date": "2026-12-12",
    "description": [
     "Super Turbo is the version competitive players swear by, but it left things behind. The bonus stages from Super Street Fighter II were gone. Shin Akuma was a hidden boss you had to earn, and Ten Akuma only turned up years later at home. Tournament Battle, the eight-player linked-cabinet mode, stayed with the earlier Super Street Fighter II.",
     "EX puts it together on the arcade game. Akuma has his own select-screen cell, with Shin and Ten available through codes there; the original Ryu codes still work. A random-select cell sits opposite him. The car, the falling barrels and the oil drums are back between fights. Link cabinets with the adapter and it runs Tournament Battle; without it, it plays as normal. Every fighter gets two more colors, Akuma and Shin Akuma get their colors from Ultra Street Fighter II, the move names are the modern ones, and the title screen carries an EX mark.",
@@ -1657,6 +1657,20 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-12",
+     "items": [
+      "Endings play in full again: Sagat's ending, the Akuma, Shin and Ten endings and the staff roll after a no-continue clear no longer go black, and stray fighter names no longer appear on Chun-Li's and Dee Jay's final pictures.",
+      "New SUPER SELECT setting in EX CONFIGURATION: after picking a fighter, choose the Turbo or Super (Old) version from a menu, as on the Dreamcast, in every mode. It is off by default, and the original codes still work.",
+      "The Old fighter codes work again in the USA build's Console Versus and Training.",
+      "Versus results show each player's total wins, losses and draws for the session.",
+      "In Training, the dummy no longer stays down after a throw that would have finished it.",
+      "HP+HK no longer gives a gray Akuma, Shin or Ten, and random select keeps its portrait, name and colors matched with COLORS set to EX. Before CPU Akuma's surprise entrance, the VS screen shows the Bison you are fighting instead of giving Akuma away.",
+      "Fixed the floor graphics at the left edge of Fei Long's stage.",
+      "Polish: the USA build's win quotes and ending text use proportional spacing; stage selection has a single green cursor and the selection cursors blink like the original; LK on the Console title returns to the attract demo; E. Honda's ULTRA mural stays steady during the win sunburst; EX CONFIGURATION uses the operator menu's original colors and layout; and the operator menu's sound RAM test passes reliably."
+     ],
+     "version": "rc16"
+    },
     {
      "date": "2026-11-18",
      "items": [
@@ -1813,7 +1827,7 @@
    "subtitle": "Enhanced version",
    "summary": "Japan's Super Turbo with Shin and Ten Akuma, the bonus stages, Tournament Battle, extra colors, and Console modes for Versus and Training. In English or Japanese.",
    "title": "Super Street Fighter II EX",
-   "version": "rc15"
+   "version": "rc16"
   },
   {
    "artifact": {
@@ -3039,15 +3053,17 @@
     "The Ultra title and intro, and ULTRA on the VS, Continue and Game Over screens",
     "ORIGINAL, CLASSIC and MODERN sound options, with the Switch edition's classic announcer in CLASSIC and arranged music on MiSTer",
     "MODERN command inputs with more forgiving motions, or CLASSIC inputs, selected in ULTRA CONFIGURATION",
+    "Console mode: coin-free Arcade, Versus with handicap and a results tally, Training and Options, with pause",
     "Configurable game speed, an optional player speed choice and a shared match-length setting for Arcade and Versus",
     "USA (English) and Japan builds"
    ],
-   "date": "2026-11-18",
+   "date": "2026-12-12",
    "description": [
     "Ultra Street Fighter II: The Final Challengers is the 2017 Nintendo Switch edition of Super Street Fighter II Turbo, and it never had an arcade release. This backport rebuilds it as a CPS-2 game.",
     "Akuma has his own select cell, and Evil Ryu and Violent Ken join the original sixteen fighters with their Ultra moves, colors and endings. Shin Akuma stays hidden, for twenty fighters in all.",
     "Ultra's presentation comes with them: the Ultra title and intro, \"The Final Challengers\" lettering, a color select for the new fighters, and a choice of sixteen stages or Random once you have picked a fighter.",
     "The Switch edition's sound effects play in every build, and on MiSTer its arranged music plays too. Choose ORIGINAL, CLASSIC or MODERN sound in ULTRA CONFIGURATION; MODERN is the default. CLASSIC adds the Switch edition's classic announcer, while ORIGINAL keeps the earlier arcade sound. On MiSTer you can choose the music there too. MODERN controls are the default; choose CLASSIC controls to retain the earlier command inputs.",
+    "Set GAME MODE to CONSOLE in ULTRA CONFIGURATION to play without coins: the title screen offers Arcade, Versus, Training and Options, and a held Start or Coin pauses the game. ARCADE is the default.",
     "The USA build is in English; the Japan build keeps the Japanese.",
     "This is a release candidate."
    ],
@@ -3083,6 +3099,25 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-12",
+     "items": [
+      "New: Console mode. Set GAME MODE to CONSOLE in ULTRA CONFIGURATION to play without coins; Start opens a title menu with Arcade, Versus, Training and Options.",
+      "New: Console Versus against a human or the computer, with speed and handicap choices, a Results screen that keeps each fighter’s wins, losses and draws, and CONTINUE for a rematch on the same stage.",
+      "New: Console Training. Pick a fighter, a dummy and a stage, then pause to Restart, open the Training Menu, Change Character or Quit.",
+      "New: In Console mode, hold Start or press Coin to pause during selection and fights; the music pauses too.",
+      "Improved: All 111 ending pictures are redrawn from the Switch artwork with cleaner edges, even dithering and clearer faces, and ending captions run through once instead of repeating pages.",
+      "Fix: Violent Ken walks and jumps with his own speed and height, and Evil Ryu walks at his own speed, as on Switch.",
+      "Restored: The breakable signboards on Ryu’s stage and E. Honda’s second paper lantern, as in Hyper Street Fighter II and the Switch edition.",
+      "Improved: Raging Demons use the Switch effects, with blue dash trails and a white flash for every Demon, and the opponent’s scream follows the final hit instead of arriving late.",
+      "Improved: Evil Ryu’s and Violent Ken’s fireballs, fire and hit sparks use their Switch colors.",
+      "Fix: Dhalsim’s jumping medium punch no longer shows stray graphics, and M. Bison’s HUD portrait keeps its colors in attract demo fights.",
+      "Fix: Dhalsim’s ending music lasts the whole scene, and Ken’s ending follows the Switch music order.",
+      "Improved: Win announcements no longer pause between words, and MODERN sound adds the Switch voice lines for the Demon and Violent Ken.",
+      "Polish: The 2 ROUND win star sits in its original place, E. Honda’s mural stays steady during win poses, Random names match their portraits, English quotes use proportional spacing, the title uses the Hyper Street Fighter II ULTRA lettering, and the test menus follow the original layout, colors and cursor."
+     ],
+     "version": "rc9"
+    },
     {
      "date": "2026-11-18",
      "items": [
@@ -3243,7 +3278,7 @@
    "subtitle": "Arcade backport",
    "summary": "Ultra Street Fighter II: The Final Challengers as a CPS-2 game: Akuma gets his own select cell, Evil Ryu and Violent Ken join the roster, and the Switch edition's title, color select and sound come along. USA and Japan builds.",
    "title": "Ultra Street Fighter II",
-   "version": "rc8"
+   "version": "rc9"
   },
   {
    "artifact": {
@@ -5168,6 +5203,84 @@
    "subtitle": "Enhanced version",
    "summary": "Night Warriors with Console mode, Versus, Training and Options, and the first Darkstalkers’ stage music, colors and scenery. USA and Japan versions.",
    "title": "Night Warriors: Darkstalkers' Revenge EX",
+   "version": "rc1"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "Every Street Fighter II in one: play the arcade mode of The World Warrior, Champion Edition, Hyper Fighting, Super, Super Turbo or Ultra, each with its own opponents, stages and endings.",
+    "Evil Ryu and Violent Ken from Ultra Street Fighter II join the roster with their moves, voices and endings.",
+    "The other fighters can also be played as they are in Ultra, and Akuma comes in his Shin and Ten forms.",
+    "Every stage, in each game's version, plus the Ultra stages.",
+    "Console mode from the title screen: Arcade, Versus, Training, Gallery and Options, with pause during fights.",
+    "The Gallery lets you watch every ending again.",
+    "Pick any fighter as they were in any game and change their color right on the character grid, then press Start to fight.",
+    "Plays on real CPS-2 boards through Darksoft and in MAME. On CPS-2+ (MiSTer, HBMAME and FBNeo) it adds the complete Ultra endings.",
+    "USA (English) and Japan versions. The USA version is built on the Hyper Street Fighter II English Restoration."
+   ],
+   "date": "2026-12-12",
+   "description": [
+    "Hyper Street Fighter II EX is the definitive edition of Hyper Street Fighter II. Choose which Street Fighter II to play in Arcade, from The World Warrior to Super Street Fighter II Turbo and Ultra Street Fighter II, and each one comes with its own opponents, stages and endings.",
+    "Evil Ryu and Violent Ken from Ultra Street Fighter II join the roster with their moves, voices and endings. The other fighters can also be played as they are in Ultra, and Akuma comes in his Shin and Ten forms. Every stage is there in each game's version, plus the Ultra stages.",
+    "Console mode adds Versus, Training, a Gallery where you can watch every ending again, and Options, with pause during fights. On the character grid you can pick any fighter as they were in any game and change their color, then press Start to fight.",
+    "It plays on real CPS-2 boards through Darksoft and in MAME. On CPS-2+, with the included CPS+ core on MiSTer or in HBMAME and FBNeo builds that include the Hyper Street Fighter II EX sets, it adds the complete Ultra endings. The USA version is in English, built on the Hyper Street Fighter II English Restoration; the Japan version keeps its original Japanese text and voices.",
+    "This is a release candidate."
+   ],
+   "game": "Hyper Street Fighter II: The Anniversary Edition",
+   "hardware": "Capcom CPS-2 (CPS-2+ for the complete Ultra endings)",
+   "mister_hbmame": true,
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Hyper Street Fighter II EX (USA).mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Hyper Street Fighter II EX (USA)",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "hsf2ex",
+    "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+   },
+   "related": [
+    {
+     "label": "Hyper Street Fighter II (English restoration)",
+     "note": "the English version the USA edition builds on",
+     "url": "../hsf2-restoration/"
+    },
+    {
+     "label": "Ultra Street Fighter II",
+     "note": "the Switch edition as a CPS-2 game",
+     "url": "../usf2-backport/"
+    },
+    {
+     "label": "CPS-2+ specification",
+     "note": "hardware reference for the CPS+ core used on MiSTer",
+     "url": "../cps2-plus/"
+    }
+   ],
+   "release_history": [
+    {
+     "date": "2026-12-12",
+     "items": [
+      "First release candidate: every Street Fighter II in one, with Evil Ryu and Violent Ken, every stage and a full console mode, in USA and Japan versions."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "requirements": {
+    "link": {
+     "label": "About CPS-2+ hardware",
+     "url": "../cps2-plus/"
+    },
+    "text": "Reconstruction requires your own Hyper Street Fighter II (Japan 040202) arcade ROMs and your own copy of Ultra Street Fighter II for Switch with its prod.keys. MiSTer play requires the included CPS+ core and 128 MB SDRAM. Real CPS-2 boards and stock MAME show shorter Ultra endings."
+   },
+   "section": "enhanced",
+   "set": "hsf2ex / hsf2exj",
+   "slug": "hsf2-ex",
+   "sort_title": "Hyper Street Fighter II EX",
+   "status": "release-candidate",
+   "subtitle": "Enhanced version",
+   "summary": "Every Street Fighter II in one: play the arcade mode of each game from The World Warrior to Ultra, with Evil Ryu and Violent Ken, every stage and a full console mode. USA and Japan versions.",
+   "title": "Hyper Street Fighter II EX",
    "version": "rc1"
   }
  ],

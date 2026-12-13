@@ -6,7 +6,16 @@
 <description>Cores and arcade games newly added to the public MiSTer databases. See feed.xml for updates too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-new.xml"/>
-<lastBuildDate>Sat, 12 Dec 2026 23:52:10 +0000</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 04:28:42 +0000</lastBuildDate>
+<item>
+<title>[New] Bronx (Rodimus Cores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bronx-rodimus-cores</link>
+<guid isPermaLink="false">rodimus:_Arcade/Bronx.mra:2026-12-13T04:28:42+00:00</guid>
+<pubDate>Sun, 13 Dec 2026 04:28:42 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bronx.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Light gun / 1986 / bootleg&lt;/p&gt;&lt;p&gt;Core: TaitoZ80_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-13 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoZ80_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] Ground Effects (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#groundfx</link>
@@ -897,15 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/riotcity.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1991 / Sega / Westone&lt;/p&gt;&lt;p&gt;Core: SegaSystem16_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-SegaSystem16_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Rolling Thunder (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#rolling-thunder-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Rolling Thunder.mra:2026-12-11T22:51:36+00:00</guid>
-<pubDate>Fri, 11 Dec 2026 22:51:36 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/rthunder.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1986 / Namco&lt;/p&gt;&lt;p&gt;Core: NamcoSystem1_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-11 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NamcoSystem1_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

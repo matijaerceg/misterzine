@@ -6,7 +6,25 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 06:10:59 +0000</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 17:44:17 +0000</lastBuildDate>
+<item>
+<title>[New] NGage (Console core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#NGage</link>
+<guid isPermaLink="false">distribution_mister:_Console/NGage_20261214.rbf:2026-12-15T17:44:17+00:00</guid>
+<pubDate>Tue, 15 Dec 2026 17:44:17 +0000</pubDate>
+<category>new</category>
+<category>Console core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-15 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/NGage_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] NaomiDV1 (Arcade core, 25 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#cspike</link>
+<guid isPermaLink="false">decoryah:_Arcade/cores/NaomiDV1_20261214.rbf:2026-12-15T14:15:02+00:00</guid>
+<pubDate>Tue, 15 Dec 2026 14:15:02 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Cannon Spike, Capcom Vs. SNK: Millennium Fight 2000, Cosmic Smash, Dead or Alive 2 Millennium, Giant Gram: All Japan Pro Wrestling 2, Giga Wing 2, Guilty Gear X, Heavy Metal: Geomatrix, Kasei Channel Mars TV, Marvel Vs. Capcom 2: New Age of Heroes, Mobile Suit Gundam: Federation Vs. Zeon, Nittere Shiki! Mirai Yosou Studio, Power Stone, Power Stone 2, Project Justice, Puyo Puyo Da!, Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition, Slashout, Spawn: In the Demon's Hand, Toy Fighter, Virtua NBA, Virtua Striker 2 Ver. 2000, Virtua Tennis, WWF Royal Rumble, Zero Gunner 2.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-15 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] SegaG80 (Arcade core, 6 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#005</link>
@@ -888,24 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ninjemak.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1986 / Nichibutsu&lt;/p&gt;&lt;p&gt;Core: jtnnjema&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-13 (source: asturur).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/asturur/Mister-cores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Space Position (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#spcpostn</link>
-<guid isPermaLink="false">asturur:_Arcade/Space Position (Japan).mra:2026-12-13T17:47:15+00:00</guid>
-<pubDate>Sun, 13 Dec 2026 17:47:15 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/space-position.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1986 / Sega / Nasco&lt;/p&gt;&lt;p&gt;Core: jtangelk&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-13 (source: asturur).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/asturur/Mister-cores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Super Burger Time (asturur) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#super-burger-time-asturur</link>
-<guid isPermaLink="false">asturur:_Arcade/Super Burger Time (World, set 1).mra:2026-12-13T17:47:15+00:00</guid>
-<pubDate>Sun, 13 Dec 2026 17:47:15 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/supbtime.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1990 / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: jttmblpp&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-13 (source: asturur).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/asturur/Mister-cores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

@@ -280,6 +280,177 @@
    "subtitle": "Hardware interface and ROM profiles",
    "summary": "The CPS-2+ specification defines the program ROM, graphics and sound extensions to stock Capcom CPS-2.",
    "title": "CPS-2+ specification"
+  },
+  {
+   "intro": [
+    "Wolf Unit Plus is a MiSTer core for the Midway Wolf Unit, the arcade board behind Mortal Kombat 3 and Ultimate Mortal Kombat 3. It is a fork of blahm1d's Wolf Unit core with room for games larger than the original board could hold: twice the program and more graphics. It is for anyone playing Mortal Kombat Trilogy on MiSTer, and it comes with that kit.",
+    "Each extension stays off unless a game's launcher (MRA) asks for it. A stock Wolf Unit game loads and runs exactly as it does on the original core. Values prefixed with 0x are hexadecimal, and MiB means 1,048,576 bytes."
+   ],
+   "related": [
+    {
+     "label": "Wolf Unit Plus source",
+     "note": "the GPL-3.0 fork of blahm1d's Wolf Unit core, with the main, wide and gfx64 branches",
+     "url": "https://github.com/strygo/wolfunit-mkt"
+    },
+    {
+     "label": "Wolf Unit MiSTer core",
+     "note": "blahm1d's original core and its releases",
+     "url": "https://github.com/blahm1d/MiSTer-cores"
+    },
+    {
+     "label": "Mortal Kombat Trilogy",
+     "note": "the arcade backport that runs on Wolf Unit Plus",
+     "url": "../mk-trilogy/"
+    },
+    {
+     "label": "CPS-2+ specification",
+     "note": "the same kind of extension for Capcom CPS-2",
+     "url": "../cps2-plus/"
+    }
+   ],
+   "section": "hardware",
+   "sections": [
+    {
+     "heading": "Why it exists",
+     "paragraphs": [
+      "Mortal Kombat Trilogy runs on Ultimate Mortal Kombat 3's arcade engine but carries the PlayStation game's whole roster and stages. That takes 2 MiB of program instead of 1, and 32 graphics ROMs instead of 20. The original core holds 1 MiB of program and places at most 20 graphics ROMs. No ROM layout or launcher can get past that: the core never answers at the extra program addresses and has nowhere to put the extra graphics. The core itself has to grow."
+     ]
+    },
+    {
+     "after": [
+      "Nothing else changes: the processor, video timing, the sound board, the security chip and saved settings all work as they do on the original core."
+     ],
+     "heading": "What it adds",
+     "table": {
+      "columns": [
+       "Part",
+       "Wolf Unit core",
+       "Wolf Unit Plus"
+      ],
+      "rows": [
+       [
+        "Program ROM",
+        "1 MiB",
+        "2 MiB"
+       ],
+       [
+        "Graphics ROMs",
+        "20 ROMs of 1 MiB in five fixed groups, within 32 MiB",
+        "32 ROMs filling 32 MiB, or up to 64 ROMs filling 64 MiB"
+       ],
+       [
+        "Sound ROMs",
+        "eight of 1 MiB",
+        "eight of 1 MiB (unchanged)"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "2 MiB program window",
+     "paragraphs": [
+      "A stock Wolf Unit board answers program reads at 0xff800000 – 0xffffffff, 1 MiB. With the wide flag set, Wolf Unit Plus also answers at 0xff000000 – 0xff7fffff, so a 2 MiB program fills 0xff000000 – 0xffffffff. The upper MiB stays exactly where a stock board's program answers, and the core keeps it in the same place in memory as before. The launcher sends the two program ROMs as 1 MiB each instead of 512 KiB each."
+     ]
+    },
+    {
+     "heading": "32-ROM graphics loader",
+     "paragraphs": [
+      "The original core's graphics store already holds 32 MiB, and the blitter and the processor's graphics window reach all of it. Its loader is the limit: it places 20 ROMs in five groups of four, at 0, 4, 8, 12 and 20 MiB, and a sixth group would land on top of the first. With the wide flag set, the loader places group n at n × 4 MiB, so a launcher lists 32 ROMs in address order and fills all eight groups."
+     ]
+    },
+    {
+     "heading": "64 MiB graphics",
+     "paragraphs": [
+      "A second flag bit adds one more graphics address bit. With it set, the blitter draws pictures anywhere below 64 MiB instead of stopping at 32 MiB, and the loader places groups 8 to 15 at 32 to 64 MiB. The lower 32 MiB stays where stock games keep it in the MiSTer's memory. The upper 32 MiB gets its own area, clear of everything else the core and the MiSTer use.",
+      "The processor's own graphics window stays at 32 MiB, so the added space holds pictures the blitter draws, not data the program reads. With the bit clear, the core behaves as the 32 MiB core. Mortal Kombat Trilogy fits in 32 MiB and leaves this bit off."
+     ]
+    },
+    {
+     "after": [
+      "The 64 MiB bit is used together with the wide bit. Mortal Kombat Trilogy's launcher sends 0x03 0x01: profile 3 with the wide flag."
+     ],
+     "heading": "Turning the extensions on",
+     "paragraphs": [
+      "A Wolf Unit launcher sends one profile byte that picks the game's controls and security answers. Ultimate Mortal Kombat 3 is profile 3. Wolf Unit Plus reads an optional second byte as flags. Stock launchers send only the first byte, and every first byte clears the flags, so a stock game started after an extended one runs stock."
+     ],
+     "table": {
+      "columns": [
+       "Second byte",
+       "Program",
+       "Graphics"
+      ],
+      "rows": [
+       [
+        "none (stock launchers)",
+        "1 MiB",
+        "20 ROMs, as the original core"
+       ],
+       [
+        "0x01 (wide)",
+        "2 MiB",
+        "32 ROMs, 32 MiB"
+       ],
+       [
+        "0x03 (wide and 64 MiB)",
+        "2 MiB",
+        "32 to 64 ROMs in whole groups of four, up to 64 MiB"
+       ]
+      ]
+     }
+    },
+    {
+     "heading": "Games",
+     "paragraphs": [
+      "Mortal Kombat Trilogy uses the 2 MiB program window and the 32-ROM graphics loader, with eight sound ROMs."
+     ]
+    },
+    {
+     "heading": "Wolf Unit games",
+     "paragraphs": [
+      "The original core runs seven games: Mortal Kombat 3, Ultimate Mortal Kombat 3, NBA Hangtime, NBA Maximum Hangtime, Open Ice, Rampage World Tour and WWF WrestleMania. Their launchers never set the flags, so Wolf Unit Plus loads and places everything those games use exactly as the original core does.",
+      "Wolf Unit Plus is its own core file. Installing it doesn't replace the original core or change the launchers that use it."
+     ]
+    },
+    {
+     "heading": "Getting it",
+     "paragraphs": [
+      "Wolf Unit Plus comes with the Mortal Kombat Trilogy kit. The kit's mister folder holds the core in _Arcade/cores and the game's launcher under _Arcade/_Arcade Patches/_Backports. Copy the folder's contents to the root of the MiSTer's SD card. There is no separate download."
+     ]
+    },
+    {
+     "heading": "Source and license",
+     "paragraphs": [
+      "The Wolf Unit core is the work of blahm1d. Wolf Unit Plus is a fork of it and is free software under the same GPL-3.0 license. Its complete source is at github.com/strygo/wolfunit-mkt. The main branch holds blahm1d's October 5, 2026 release source unchanged, wide adds the program window and the 32-ROM loader, and gfx64 adds 64 MiB graphics.",
+      "The Mortal Kombat Trilogy launcher is written on blahm1d's Ultimate Mortal Kombat 3 launcher and keeps its GPLv2 license."
+     ]
+    },
+    {
+     "heading": "Version history",
+     "table": {
+      "columns": [
+       "Date",
+       "Branch",
+       "Changes"
+      ],
+      "rows": [
+       [
+        "December 14, 2026",
+        "gfx64",
+        "Added 64 MiB graphics, turned on by bit 1 of the second profile byte."
+       ],
+       [
+        "December 1, 2026",
+        "wide",
+        "First version: the 2 MiB program window and the 32-ROM graphics loader, turned on by bit 0 of the second profile byte."
+       ]
+      ]
+     }
+    }
+   ],
+   "slug": "wolfunit-plus",
+   "subtitle": "MiSTer core and ROM profiles",
+   "summary": "Wolf Unit Plus extends blahm1d's Midway Wolf Unit MiSTer core with a 2 MiB program window and 32 or 64 MiB of graphics, for games too big for the original board.",
+   "title": "Wolf Unit Plus"
   }
  ],
  "patches": [
@@ -516,7 +687,7 @@
     "Watch Anita's own ending after clearing Arcade as Anita."
    ],
    "collection_api": 1,
-   "date": "2026-11-29",
+   "date": "2026-12-14",
    "description": [
     "Marvel Super Heroes EX adds a free-play Console mode alongside the original Arcade mode. Choose from 13 fighters in both editions. The USA edition includes the full English Restoration."
    ],
@@ -527,6 +698,18 @@
     "On MiSTer, find the USA edition under Arcade Patches / Enhanced Versions and the Japan edition in its Japan subfolder."
    ],
    "release_history": [
+    {
+     "date": "2026-12-14",
+     "items": [
+      "Anita now has her own portrait on the Arcade victory screen, where she used to show Thanos's. Her final win quote also appears now; it was in the game but never shown.",
+      "Shuma-Gorath keeps his Heavy Punch and Heavy Kick colors while running, blocking, throwing and using Chaos Dimension. Before, he turned purple.",
+      "MAXIMUM SPIDER is now shown on two lines, so the whole title stays on screen.",
+      "Doctor Doom's Heavy Kick portraits now show navy cloth and silver armor instead of a lavender tint. Based on a design by Chudouija.",
+      "The USA edition now says AIR COMBO, as in the original USA arcade game. Its win quotes and tips now show the USA game's Punch and Kick button icons.",
+      "The service menu's Memory Check no longer reports a sound RAM error by mistake."
+     ],
+     "version": "rc3"
+    },
     {
      "date": "2026-11-29",
      "items": [
@@ -562,7 +745,7 @@
    "subtitle": "Enhanced version",
    "summary": "Choose from 13 fighters and play Arcade, Versus or Training in Japan and USA editions.",
    "title": "Marvel Super Heroes EX",
-   "version": "rc2"
+   "version": "rc3"
   },
   {
    "artifact": {
@@ -639,7 +822,8 @@
        "filename": "X-Men Vs. Street Fighter EX (Japan).mra",
        "name": "X-Men Vs. Street Fighter EX (Japan)",
        "region": "Japan",
-       "setname": "xmvsfexj"
+       "setname": "xmvsfexj",
+       "subdir": "_Japan"
       }
      }
     ]
@@ -648,16 +832,16 @@
     "Fully playable Apocalypse with his six native commands, a solo Arcade route with Magneto and M. Bison as the final opponents, and his own ending; visible Akuma and Apocalypse select spaces",
     "Console mode with Arcade, Versus, Training and Options; MiSTer starts in Console mode",
     "Updated stage select in Versus and Training, with previews and inline handicap",
-    "Two extra Saturn colors for the ordinary fighters, with matching portraits and effects, and correct colors in mirror matches; select with HP or HK",
+    "Two extra Saturn colors for the ordinary fighters, with matching portraits and effects, and correct colors in mirror matches; select with HP or HK. Storm and Rogue also have Saturn's Kick color on MK",
     "Full English Restoration content in the USA build: win quotes translated from the Japanese, restored Apocalypse conversations, complete endings and speaker labels",
     "Pause with Coin or a Start hold, immediate Quit to the title, and Options settings that persist",
     "Japan build with the original Japanese text, a Japanese Apocalypse conversation and ending, and Japanese service menus",
     "Hold Start on Chun-Li for about two seconds to preview her alternate outfit; eight Turbo levels plus Normal"
    ],
-   "date": "2026-11-29",
+   "date": "2026-12-14",
    "description": [
     "X-Men vs. Street Fighter EX keeps the arcade tag-team game and adds a home-style Console mode. Start opens a title menu with Arcade, Versus, Training and Options. Versus supports a friend or the computer, with handicap and stage choices and win totals that carry through rematches. Training offers dummy, guard, gauge, speed and stage controls.",
-    "Apocalypse is fully playable: he fights alone in his own arena with his six native commands, has a seven-fight Arcade route with Magneto and M. Bison as the final opponents, and gets his own ending. Akuma and Apocalypse have visible places on character select. The other fighters get the Saturn version's two extra colors, carried through portraits and effects, and mirror matches keep both sides' colors distinct. Holding Start on Chun-Li previews her alternate outfit.",
+    "Apocalypse is fully playable: he fights alone in his own arena with his six native commands, has a seven-fight Arcade route with Magneto and M. Bison as the final opponents, and gets his own ending. Akuma and Apocalypse have visible places on character select. The other fighters get the Saturn version's two extra colors, carried through portraits and effects (Storm and Rogue also get Saturn's Kick color), and mirror matches keep both sides' colors distinct. Holding Start on Chun-Li previews her alternate outfit.",
     "The USA build includes the English Restoration: win quotes translated from the Japanese, restored Apocalypse conversations and complete endings. The Japan build keeps the original Japanese text and adds Japanese for Apocalypse's final conversation, his ending and the service menus. Both builds share the Japanese release's default settings, eight Turbo levels and the original Normal speed. Console mode needs no credits; the service menu also retains ordinary Arcade operation.",
     "This is a release candidate."
    ],
@@ -677,6 +861,21 @@
    "patch_kind": "EX edition patch",
    "patch_noun": "patch",
    "release_history": [
+    {
+     "date": "2026-12-14",
+     "items": [
+      "On the two-player select screen, the grid frame and Apocalypse's small select space keep their colors while players choose partners.",
+      "Two-player VS screens show the fire background again instead of a black backdrop.",
+      "Every fighter's HP and HK portraits now use the Saturn version's own colors on the select, VS and win screens, replacing our approximations. Gambit's and M. Bison's HP and HK special-move colors match Saturn too.",
+      "Storm and Rogue have a fifth color, Saturn's version of their Kick color: press Medium Kick on Player Select. Suggested by Chudouija.",
+      "Long VS-screen names such as Sabretooth, Juggernaut and Apocalypse now fit on screen, with every name centered.",
+      "Names on the health bars now sit evenly beside the portraits; Gambit's no longer slips under his portrait.",
+      "Fight messages such as First Attack and Danger now stay fully on screen.",
+      "USA: English win quotes, endings, Apocalypse's dialogue and tips use proportional letter spacing, so lines read more evenly.",
+      "In endings, the caption box border now rises around each speaker's name, and the Console title calls out the game's name."
+     ],
+     "version": "rc3"
+    },
     {
      "date": "2026-11-29",
      "items": [
@@ -708,7 +907,7 @@
    "subtitle": "Enhanced version",
    "summary": "The tag-team arcade game with fully playable Apocalypse, extra colors, home-style modes and the Japanese stories in English. USA and Japan builds.",
    "title": "X-Men vs. Street Fighter EX",
-   "version": "rc2"
+   "version": "rc3"
   },
   {
    "artifact": {},
@@ -1938,18 +2137,18 @@
       "hbmame": {
        "pr_url": "https://github.com/Robbbert/hbmame/pull/56",
        "renames": {
-        "mvs.01": "mvs.01",
-        "mvs.05h": "mvs.05h",
-        "mvs.06a": "mvs.06a",
-        "mvs.07b": "mvs.07b",
-        "mvs.09b": "mvs.09b",
-        "mvs.10b": "mvs.10b",
-        "mvs.13m": "mvs.13m",
-        "mvs.15m": "mvs.15m",
-        "mvs.17m": "mvs.17m",
-        "mvs.19m": "mvs.19m",
-        "mvsj.03i": "mvsj.03i",
-        "mvsj.04i": "mvsj.04i"
+        "mvs.01": "mvsex.01",
+        "mvs.05h": "mvsex.05h",
+        "mvs.06a": "mvsex.06a",
+        "mvs.07b": "mvsex.07b",
+        "mvs.09b": "mvsex.09b",
+        "mvs.10b": "mvsex.10b",
+        "mvs.13m": "mvsex.13m",
+        "mvs.15m": "mvsex.15m",
+        "mvs.17m": "mvsex.17m",
+        "mvs.19m": "mvsex.19m",
+        "mvsj.03i": "mvsex.03i",
+        "mvsj.04i": "mvsex.04i"
        },
        "setname": "mshvsfex"
       },
@@ -1966,20 +2165,20 @@
       "hbmame": {
        "pr_url": "https://github.com/Robbbert/hbmame/pull/56",
        "renames": {
-        "mvs.01": "mvs.01",
-        "mvs.05h": "mvs.05h",
-        "mvs.06a": "mvs.06a",
-        "mvs.07b": "mvs.07b",
-        "mvs.09b": "mvs.09b",
-        "mvs.10b": "mvs.10b",
-        "mvs.13m": "mvs.13m",
-        "mvs.15m": "mvs.15m",
-        "mvs.17m": "mvs.17m",
-        "mvs.19m": "mvs.19m",
-        "mvsj.03i": "mvsj.03i",
-        "mvsj.04i": "mvsj.04i"
+        "mvs.01": "mvsex.01",
+        "mvs.05h": "mvsexj.05h",
+        "mvs.06a": "mvsex.06a",
+        "mvs.07b": "mvsexj.07b",
+        "mvs.09b": "mvsex.09b",
+        "mvs.10b": "mvsexj.10b",
+        "mvs.13m": "mvsexj.13m",
+        "mvs.15m": "mvsexj.15m",
+        "mvs.17m": "mvsexj.17m",
+        "mvs.19m": "mvsexj.19m",
+        "mvsj.03i": "mvsexj.03i",
+        "mvsj.04i": "mvsexj.04i"
        },
-       "setname": "mshvsfej"
+       "setname": "mshvsfexj"
       },
       "key": "japan",
       "label": "Japan",
@@ -1987,7 +2186,7 @@
        "filename": "Marvel Super Heroes Vs. Street Fighter EX (Japan).mra",
        "name": "Marvel Super Heroes Vs. Street Fighter EX (Japan)",
        "region": "Japan",
-       "setname": "mshvsfej",
+       "setname": "mshvsfexj",
        "subdir": "_Japan"
       }
      }
@@ -2015,7 +2214,7 @@
     "The other fighters retain their original moves, damage, hitboxes and computer behavior"
    ],
    "collection_api": 1,
-   "date": "2026-11-14",
+   "date": "2026-12-14",
    "description": [
     "Marvel Super Heroes vs. Street Fighter kept a lot from you. Outside Japan there was no Norimaro. Nowhere could you play as Cyber-Akuma or Apocalypse, or put the same fighter on a team twice. The console ports later added extra colors and more speeds, but only at home.",
     "EX gives the arcade game all of it. Norimaro is on the select screen in both builds, with his own ending and restored nosebleed attack and victory animation. Hold Start on any fighter for two seconds and their hidden version appears, no codes needed, though the old codes still work. Any two fighters make a team. Cyber-Akuma and Apocalypse are playable too, each with a spot on the select screen. Every fighter gets the Saturn version's two extra colors, on the HP and HK buttons, and the service menu goes from three speeds to eight.",
@@ -2062,6 +2261,18 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-14",
+     "items": [
+      "Fixes the service menu's Game Configuration page, which filled with blue blocks and broken text as you moved through its settings.",
+      "Hidden fighters show their own names on the Console Versus select screen, and Mech-Zangief and Dark Sakura get their own names in the victory banner.",
+      "The DANGER warning now fits on screen instead of running past the right edge.",
+      "Corrected extra colors: the HP and HK close-ups of Hulk, Wolverine and Armored Spider-Man now match the Saturn version, along with Shuma-Gorath's standing HP and Cyber-Akuma's figure when Stage 1 begins.",
+      "English win quotes and endings use evenly spaced lettering, and the ending box's border now rises around the speaker's name instead of running through it.",
+      "Light Kick on the Console title returns to the demo, the GAME MODE service setting shows its colors like the other settings and DEFAULT restores Arcade mode, and the Random stage preview cycles faster."
+     ],
+     "version": "rc8"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -2134,7 +2345,7 @@
    "subtitle": "Enhanced version",
    "summary": "The arcade game with everything it held back: Norimaro in the US game, Cyber-Akuma and Apocalypse on your side, extra colors and eight speeds. USA and Japan builds.",
    "title": "Marvel Super Heroes vs. Street Fighter EX",
-   "version": "rc7"
+   "version": "rc8"
   },
   {
    "artifact": {},
@@ -3391,12 +3602,12 @@
     "An optional Japanese edition with original Japanese text and names, Zero branding and Z-ISM, and the same ending corrections"
    ],
    "collection_api": 1,
-   "date": "2026-11-28",
+   "date": "2026-12-14",
    "description": [
     "Street Fighter Alpha 3's US arcade version cut each character's win quotes down to eight generic lines. The Japanese game also has a quote for each opponent. This restoration brings back all 625 opponent-specific quotes, with all 825 of the Japanese game's win quotes in English.",
     "Detailed stage locations return in English, in the original stage panels. Biographies, rival dialogue and endings follow the Japanese script in natural English that fits each character. Capcom's English stays where it was accurate, and Alpha 3 MAX's official wording is used where it fits.",
     "The game uses the Japanese 980904 revision's gameplay and secret-character access, with its original difficulty and Turbo 1 defaults. Regulation starts OFF, restoring red hit blood and the full defeat and ending effects; the operator can still switch it ON. The arcade ending sequences are retained, with corrected backgrounds and colors.",
-    "Alpha branding in the animated intro, character selection, player introductions and win screens, English A/X/V-ISM labels, descriptions and score rankings, Western names in the intro and fights, title and entry announcements, and English operator menus retain the USA presentation. It runs in MAME and HBMAME and on MiSTer with the jtcps2 core. Supply your own original Japanese sfz3j romset; split sets also need their sfa3 parent and QSound firmware.",
+    "Alpha branding in the animated intro, character selection, player introductions and win screens, English A/X/V-ISM labels, descriptions and score rankings, Western names in the intro and fights, title and entry announcements, and English operator menus retain the USA presentation. It runs in MAME, HBMAME and FBNeo, and on MiSTer with the jtcps2 core. Supply your own original Japanese sfz3j romset. Split sets also need their sfa3 parent and QSound firmware.",
     "The optional Japanese edition keeps the original Japanese text and names, Zero branding and Z-ISM, with the same ending and portrait color corrections.",
     "This is a release candidate."
    ],
@@ -3429,6 +3640,13 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-14",
+     "items": [
+      "Guy's stage now shows the original US Mega Man sign in the English edition. The Japanese edition keeps Rockman."
+     ],
+     "version": "rc8"
+    },
     {
      "date": "2026-11-28",
      "items": [
@@ -3497,7 +3715,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese arcade game in English, with all 625 opponent-specific win quotes restored, detailed stage locations and the original Regulation setting.",
    "title": "Street Fighter Alpha 3",
-   "version": "rc7"
+   "version": "rc8"
   },
   {
    "artifact": {
@@ -4297,7 +4515,7 @@
     "Added stages, arcade endings, voices and QSound music",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "description": [
     "Street Fighter Alpha 3 Upper comes to CPS-2 with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma. The boxer, Juli and Juni have their own cells on the select screen.",
     "Guile, Fei Long, Dee Jay and T. Hawk bring their stages, music and arcade endings. The USA build includes the Street Fighter Alpha 3 English restoration; the Japan build keeps Japanese text and names.",
@@ -4332,6 +4550,18 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-14",
+     "items": [
+      "Busy fights slow down less often, especially when both players fill the screen with projectiles.",
+      "Fixed Fei Long’s throw direction and the boxer’s ground and air throws.",
+      "Fixed life bars on the Las Vegas stage and a patch of wrong colors on the right fighter’s portrait before a fight.",
+      "Scores now appear in blue with a dark outline. The GUARD labels are lighter, and HIT matches the orange combo count.",
+      "The score and win rankings now keep the costume color you chose. Fixed the place number when entering initials near the bottom of the rankings.",
+      "Guy’s stage now shows the Mega Man sign in the USA version."
+     ],
+     "version": "rc6"
+    },
     {
      "date": "2026-12-10",
      "items": [
@@ -4434,20 +4664,22 @@
    "subtitle": "Arcade backport",
    "summary": "Upper on CPS-2, with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 Upper (CPS-2)",
-   "version": "rc5"
+   "version": "rc6"
   },
   {
    "artifact": null,
    "changes": [
     "Eagle, Maki, Yun and Ingrid join the playable roster, with their own moves, win quotes, story scenes and arcade endings",
     "Includes everything in Street Fighter Alpha 3 Upper (CPS-2)",
+    "Optional Mode Select for Normal, Mazi, Saikyo and Classic",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "description": [
     "Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper’s roster with their own select cells, story scenes, endings and attract appearances.",
     "The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.",
     "This version includes Arcade mode and its two-player challenge. World Tour and the other console modes are not included.",
+    "To choose a mode after picking a fighter, open Configuration, then Game in the service menu. Turn on MODE SELECT below GAME SPEED and save your settings. It defaults to off. The original Start button shortcuts still work when unlocked.",
     "On MiSTer, it requires the included CPS+ core and 128 MB SDRAM. Computer play requires an HBMAME or FBNeo build that includes the MAX and Double Upper sets. This is a release candidate."
    ],
    "game": "Street Fighter Alpha 3 MAX / Zero 3 Double Upper",
@@ -4472,6 +4704,19 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-14",
+     "items": [
+      "Added an optional Mode Select screen with separate choices for each player. Moving the cursor, confirming a choice and letting time run out all play a sound.",
+      "Updated to Upper RC6. Busy fights slow down less often. Fixed throw directions, the life bars in Las Vegas and the portrait glitch before Akuma fights Adon.",
+      "Scores are blue with a dark outline, GUARD is lighter and HIT matches the orange combo count. The USA version shows the Mega Man sign on Guy’s stage.",
+      "Rankings keep your costume color and show the correct place when you enter your initials. The map stays clear until the winner appears.",
+      "Restored missing sounds for Maki’s attacks and Blanka’s watermelon bounce in his intro with Ingrid.",
+      "Shin M. Bison has a gold life bar and no ISM label on the versus screen. Ingrid’s attacks in the demo match their colors in a fight.",
+      "Fixed the ending when Evil Ryu loses the final fight to Shin Akuma."
+     ],
+     "version": "rc3"
+    },
     {
      "date": "2026-12-10",
      "items": [
@@ -4509,7 +4754,7 @@
    "subtitle": "Arcade backport",
    "summary": "Alpha 3 MAX on CPS-2: Eagle, Maki, Yun and Ingrid join the Upper roster, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 MAX (CPS-2)",
-   "version": "rc2"
+   "version": "rc3"
   },
   {
    "artifact": {
@@ -4633,6 +4878,141 @@
    "summary": "The Japanese Anniversary Edition in English, with its original balance, Western fighter names and the full stories and win quotes.",
    "title": "Hyper Street Fighter II: The Anniversary Edition",
    "version": "rc3"
+  },
+  {
+   "artifact": {
+    "auxiliary_stock_members": [
+     {
+      "name": "dl-1425.bin",
+      "sha256": "524a25bcd153be24594d37c0dbd334fe4f384f77da73c2058dc60fc1f581cf18",
+      "size": 24576
+     }
+    ],
+    "parents": [
+     "xmcota"
+    ],
+    "variants": [
+     {
+      "hbmame": {
+       "complete": true,
+       "renames": {
+        "xmcotaj.key": "xmcotaj.key",
+        "xmn.01a": "xmn.01a",
+        "xmn.02a": "xmn.02a",
+        "xmn.05a": "xmnre.05a",
+        "xmn.06a": "xmn.06a",
+        "xmn.07a": "xmn.07a",
+        "xmn.08a": "xmn.08a",
+        "xmn.09a": "xmn.09a",
+        "xmn.10a": "xmnre.10a",
+        "xmn.11m": "xmn.11m",
+        "xmn.12m": "xmn.12m",
+        "xmn.13m": "xmnre.13m",
+        "xmn.14m": "xmn.14m",
+        "xmn.15m": "xmnre.15m",
+        "xmn.16m": "xmn.16m",
+        "xmn.17m": "xmnre.17m",
+        "xmn.18m": "xmn.18m",
+        "xmn.19m": "xmnre.19m",
+        "xmn.20m": "xmn.20m",
+        "xmnj.03e": "xmnre.03e",
+        "xmnj.04e": "xmnre.04e"
+       },
+       "setname": "xmcotare"
+      },
+      "key": "usa",
+      "label": "USA (English)",
+      "mra": {
+       "filename": "X-Men Children of the Atom (USA) [English Restoration].mra",
+       "name": "X-Men Children of the Atom (USA) [English Restoration]",
+       "region": "USA",
+       "setname": "xmcotare"
+      }
+     },
+     {
+      "hbmame": {
+       "complete": true,
+       "renames": {
+        "xmcotaj.key": "xmcotaj.key",
+        "xmn.01a": "xmn.01a",
+        "xmn.02a": "xmn.02a",
+        "xmn.05a": "xmnrej.05a",
+        "xmn.06a": "xmn.06a",
+        "xmn.07a": "xmn.07a",
+        "xmn.08a": "xmn.08a",
+        "xmn.09a": "xmn.09a",
+        "xmn.10a": "xmnre.10a",
+        "xmn.11m": "xmn.11m",
+        "xmn.12m": "xmn.12m",
+        "xmn.13m": "xmnrej.13m",
+        "xmn.14m": "xmn.14m",
+        "xmn.15m": "xmnrej.15m",
+        "xmn.16m": "xmn.16m",
+        "xmn.17m": "xmnrej.17m",
+        "xmn.18m": "xmn.18m",
+        "xmn.19m": "xmnrej.19m",
+        "xmn.20m": "xmn.20m",
+        "xmnj.03e": "xmnrej.03e",
+        "xmnj.04e": "xmnrej.04e"
+       },
+       "setname": "xmcotarej"
+      },
+      "key": "japan",
+      "label": "Japan (Japanese)",
+      "mra": {
+       "filename": "X-Men Children of the Atom (Japan) [Restoration].mra",
+       "name": "X-Men Children of the Atom (Japan) [Restoration]",
+       "region": "Japan",
+       "setname": "xmcotarej",
+       "subdir": "_Japan"
+      }
+     }
+    ]
+   },
+   "changes": [
+    "The English edition translates win quotes, dialogue, endings and Continue tips and includes English operator menus.",
+    "A defeated Akuma player can rejoin without causing the arcade run to skip Magneto.",
+    "Both editions keep speaker names clear of the dialogue border and center each line of Continue advice.",
+    "The English edition restores the opening silhouette and translates the scrolling Automode message in the demo fights."
+   ],
+   "date": "2026-12-14",
+   "description": [
+    "Read the full victory quotes, story scenes, endings and Continue tips in English, or keep the original Japanese dialogue. Both editions use the Japanese fighting rules and operator defaults.",
+    "The kit includes outputs for MAME, HBMAME, FBNeo, MiSTer and Darksoft CPS-2.",
+    "This is a release candidate."
+   ],
+   "feedback": true,
+   "game": "X-Men: Children of the Atom (Japan 950105)",
+   "hardware": "Capcom CPS-2",
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "mraauthor": "jotego,strygo",
+    "platform": "CPS-2",
+    "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+   },
+   "notes": [
+    "Use your own Japan 950105 set (xmcotaj), its xmcota parent for split sets and QSound firmware."
+   ],
+   "patch_kind": "Restoration patch",
+   "patch_noun": "restoration",
+   "release_history": [
+    {
+     "date": "2026-12-14",
+     "items": [
+      "Play through the Japanese arcade story in English or Japanese. Both editions fix a challenger sequence that could skip the final battle with Magneto."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "section": "restorations",
+   "set": "xmcotaj",
+   "slug": "xmcota-restoration",
+   "status": "release-candidate",
+   "subtitle": "English and Japanese restorations",
+   "summary": "Play the Japanese arcade game in English or Japanese and face Magneto even after a late challenger joins.",
+   "title": "X-Men: Children of the Atom",
+   "version": "rc1"
   },
   {
    "artifact": {
@@ -5138,6 +5518,60 @@
    "subtitle": "Enhanced version",
    "summary": "The definitive Darkstalkers game: all five arcade games in one, each played through with its own stages, music and endings, and every fighter from every era playable in any mode. Built on CPS-2+. USA and Japan versions.",
    "title": "Darkstalkers Chronicle EX",
+   "version": "rc1"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "Every fighter from the PlayStation game, with their moves, finishing moves and endings: Ultimate Mortal Kombat 3's cast plus Rayden, Baraka, Johnny Cage, Rain, Noob Saibot, Chameleon, and the classic Kano, Rayden, Jax and Kung Lao.",
+    "Goro, Kintaro, Motaro and Shao Kahn are playable.",
+    "Khameleon from the Nintendo 64 version appears the way Chameleon does, from Kitana, Jade or Mileena, and both are drawn see-through.",
+    "Brutalities, the PlayStation game's finishing combos.",
+    "The PlayStation game's selection screen, its stages and its Aggressor meter.",
+    "Arcade art wherever the fighter or stage exists in an arcade Mortal Kombat; the arcade games' sound effects, voices and music.",
+    "The arcade game's coinage, attract mode, operator settings, two-on-two and eight-player tournament."
+   ],
+   "date": "2026-12-15",
+   "description": [
+    "Mortal Kombat Trilogy brings the PlayStation game's roster and content to the arcade. It runs on Ultimate Mortal Kombat 3's arcade engine, at the arcade game's speed and timing, as a new game for the Midway Wolf Unit.",
+    "Every PlayStation fighter is here with their moves, finishing moves, Brutalities and endings, along with the PlayStation game's selection screen, stages and Aggressor meter. Goro, Kintaro, Motaro and Shao Kahn are playable, and Khameleon from the Nintendo 64 version joins Chameleon. Fighters and stages that first appeared in an arcade Mortal Kombat use their arcade art and sound.",
+    "The arcade game's coinage, attract mode, operator settings, two-on-two and eight-player tournament are kept. The game runs on MiSTer with the included Wolf Unit Plus core, and in HBMAME and FBNeo builds that include the mk3trlgy set. This is a release candidate."
+   ],
+   "game": "Mortal Kombat Trilogy",
+   "hardware": "Midway Wolf Unit with the Wolf Unit Plus core",
+   "mister_hbmame": true,
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Mortal Kombat Trilogy (USA) [Backport].mra",
+    "mraauthor": "blahm1d,strygo",
+    "name": "Mortal Kombat Trilogy (USA) [Backport]",
+    "platform": "Midway Wolf Unit",
+    "region": "USA",
+    "setname": "mk3trlgy",
+    "zip_dir": "_Arcade/_Arcade Patches/_Backports"
+   },
+   "related": [],
+   "release_history": [
+    {
+     "date": "2026-12-15",
+     "items": [
+      "First release candidate: the PlayStation game's full roster, finishing moves, Brutalities and stages on Ultimate Mortal Kombat 3's arcade engine, for MiSTer, HBMAME and FBNeo."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "requirements": {
+    "text": "Reconstruction requires your own Mortal Kombat, Mortal Kombat II, Mortal Kombat 3 and Ultimate Mortal Kombat 3 arcade ROMs and the Mortal Kombat Trilogy (USA) (Rev 1) PlayStation disc. MiSTer play requires the included Wolf Unit Plus core."
+   },
+   "section": "restorations",
+   "set": "mk3trlgy",
+   "slug": "mk-trilogy",
+   "sort_title": "Mortal Kombat Trilogy",
+   "status": "release-candidate",
+   "subtitle": "Arcade backport",
+   "summary": "The PlayStation Mortal Kombat Trilogy as an arcade game: every fighter, finishing move, Brutality and stage on Ultimate Mortal Kombat 3's arcade engine, for MiSTer, HBMAME and FBNeo.",
+   "title": "Mortal Kombat Trilogy",
    "version": "rc1"
   },
   {

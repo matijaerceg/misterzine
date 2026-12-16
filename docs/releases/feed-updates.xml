@@ -6,7 +6,16 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Tue, 15 Dec 2026 14:15:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 04:06:17 +0000</lastBuildDate>
+<item>
+<title>[Updated] KillerInstinct (Arcade core, 2 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#killer-instinct-v1-5d</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/KillerInstinct_20261211.rbf:2026-12-16T04:06:17+00:00</guid>
+<pubDate>Wed, 16 Dec 2026 04:06:17 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Killer Instinct (v1.5d), Killer Instinct 2.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-16 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-KillerInstinct_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] NaomiDV1 (Arcade core, 25 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#cspike</link>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mini-vaders.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1990 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-13 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Pit &amp; Run - F-1 Race (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#pitnrun</link>
-<guid isPermaLink="false">rodimus:_Arcade/Pit &amp; Run - F-1 Race.mra:2026-12-13T07:43:57+00:00</guid>
-<pubDate>Sun, 13 Dec 2026 07:43:57 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pit-run-f-1-race.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Racing / 1984 / Taito&lt;/p&gt;&lt;p&gt;Core: TaitoSJ_TestBuild&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-13 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-TaitoSJ_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

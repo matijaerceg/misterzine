@@ -1630,7 +1630,6 @@ CORE_REPO_OVERRIDES = {
     "MacIIcx": "MacSE30",      # IIcx and SE/30 cores build from one source tree
     "XL1200": "Symbolics-XL1200",  # rbf is XL1200, repo is Symbolics-XL1200_MiSTer
     "IBMRS6K7248_90MHz": "IBMRS6K7248",  # Distribution ships only the 90 MHz build; repo public since 2026-11-02
-    "MacPPC7300_OC": "MacPPC7300",       # Distribution ships only the 100 MHz (OC) build; repo public since 2026-10-22
 }
 
 # Hand-verified MiSTer debut dates for cores the repo crawl can't reach via the
@@ -1691,6 +1690,27 @@ def core_name(title):
 
 SPARCSTATION = "SunSparcStation20"
 SPARC_BUILD = re.compile(r"SunSparcStation20(?:_(\d+)mhz)?", re.I)
+MACPPC7300 = "MacPPC7300"
+MACPPC7300_BUILD = re.compile(r"MacPPC7300(_?OC)?", re.I)  # the 100 MHz file was _OC until 2026-12-20, then OC
+
+# One machine shipped as several rbf builds: the site and RSS show it once,
+# with a build picker. machine -> (rbf pattern, repo, build label, the core
+# whose arrival was the machine's debut; later builds announce as updates).
+BUILD_FAMILIES = {
+    SPARCSTATION: (SPARC_BUILD, "MiSTer-devel/SunSparcStation20_MiSTer",
+                   lambda m: f"{m[1]} MHz" if m[1] else "Standard", SPARCSTATION),
+    MACPPC7300: (MACPPC7300_BUILD, "MiSTer-devel/MacPPC7300_MiSTer",
+                 lambda m: "100 MHz" if m[1] else "70 MHz", "MacPPC7300_OC"),
+}
+
+
+def build_family(core):
+    """(machine, repo, build label) when `core` is one build of a BUILD_FAMILIES machine."""
+    for machine, (pattern, repo, label, _first) in BUILD_FAMILIES.items():
+        m = pattern.fullmatch(core or "")
+        if m:
+            return machine, repo, label(m)
+    return None
 
 
 def core_repo_base(title, source_id=None):
@@ -1701,8 +1721,8 @@ def core_repo_base(title, source_id=None):
     per-core repo `MiSTer-devel/<core>_MiSTer`.
     """
     core = core_name(title)
-    if source_id == "distribution_mister" and SPARC_BUILD.fullmatch(core):
-        return SPARCSTATION
+    if source_id == "distribution_mister" and build_family(core):
+        return build_family(core)[0]
     return CORE_REPO_OVERRIDES.get(core, core)
 
 
@@ -5178,7 +5198,7 @@ COMPUTER_MANUFACTURER = {
     "C64": "Commodore", "C128": "Commodore", "C16": "Commodore", "VIC20": "Commodore",
     "PET2001": "Commodore", "Minimig": "Commodore",
     "Apple-I": "Apple", "Apple-II": "Apple", "Apple-III": "Apple", "Apple-IIgs": "Apple", "Apple-Lisa": "Apple", "NeXT": "NeXT", "NeXT-Color": "NeXT", "MacPlus": "Apple",
-    "MacLC": "Apple", "MacSE30": "Apple", "MacQuadra800": "Apple", "MacIIcx": "Apple", "MacIIci": "Apple", "MacPPC7300_OC": "Apple", "BandaiPippin": "Apple / Bandai",
+    "MacLC": "Apple", "MacSE30": "Apple", "MacQuadra800": "Apple", "MacIIcx": "Apple", "MacIIci": "Apple", "MacPPC7300": "Apple", "BandaiPippin": "Apple / Bandai",
     "ZX-Spectrum": "Sinclair", "ZX81": "Sinclair", "QL": "Sinclair",
     "ZXNext": "SpecNext", "SAMCoupe": "MGT", "TSConf": "TS-Labs",
     "AcornAtom": "Acorn", "AcornElectron": "Acorn", "BBCMicro": "Acorn", "Archie": "Acorn",
@@ -5255,7 +5275,7 @@ CORE_YEAR = {
     "rmFmTownsIIMX": "1993",  # FM Towns II MX, autumn 1993 (with the MA and ME)
     "C64": "1982", "C128": "1985", "C16": "1984", "VIC20": "1980", "PET2001": "1977",
     "Minimig": "1985", "Apple-I": "1976", "Apple-II": "1977", "Apple-III": "1980", "Apple-IIgs": "1986",
-    "Apple-Lisa": "1983", "NeXT": "1988", "NeXT-Color": "1992", "MacPlus": "1986", "MacLC": "1990", "MacSE30": "1989", "MacQuadra800": "1993", "MacIIcx": "1989", "MacIIci": "1989", "MacPPC7300_OC": "1997", "BandaiPippin": "1996",
+    "Apple-Lisa": "1983", "NeXT": "1988", "NeXT-Color": "1992", "MacPlus": "1986", "MacLC": "1990", "MacSE30": "1989", "MacQuadra800": "1993", "MacIIcx": "1989", "MacIIci": "1989", "MacPPC7300": "1997", "BandaiPippin": "1996",
     "SGIIndy": "1993",  # SGI Indy announced 1993-07-12
     "XL1200": "1990",  # launched May 1990 (Computer Business Review, 1990-05-17)
     "Osborne": "1981",  # Osborne 1, April 1981
@@ -5391,7 +5411,7 @@ SYSTEM_TITLES = {
     "MacPlus": "Macintosh Plus",
     "MacSE30": "Macintosh SE/30",
     "MacQuadra800": "Macintosh Quadra 800",
-    "MacPPC7300_OC": "Power Macintosh 7300 (100 MHz)",
+    "MacPPC7300": "Power Macintosh 7300",
     "BandaiPippin": "Bandai Pippin",
     "MacIIcx": "Macintosh IIcx",
     "MacIIci": "Macintosh IIci",
@@ -6556,14 +6576,15 @@ def _web_row(r, arcade_titles=None, arcade_meta=None, arcade_cats=None, arcade_s
     if system != "arcade" and r["source_id"] == "distribution_mister" and r["path"]:
         directory, _, filename = r["path"].rpartition("/")
         shipped_core = core_name(title_from_path(filename))
-        clock = SPARC_BUILD.fullmatch(shipped_core)
-        if directory == "_Computer" and clock and repo == "MiSTer-devel/SunSparcStation20_MiSTer":
-            row.update(sys=SPARCSTATION, year=CORE_YEAR[SPARCSTATION],
-                       manufacturer=COMPUTER_MANUFACTURER[SPARCSTATION], rbf_path=r["path"],
-                       build_label=f"{clock[1]} MHz" if clock[1] else "Standard")
-            row["title"] = SYSTEM_TITLES[SPARCSTATION]
-            if clock[1]:
-                row["title"] += f" ({row['build_label']})"
+        family = build_family(shipped_core)
+        if directory == "_Computer" and family and repo == family[1]:
+            machine, _, label = family
+            row.update(sys=machine, year=CORE_YEAR[machine],
+                       manufacturer=COMPUTER_MANUFACTURER[machine], rbf_path=r["path"],
+                       build_label=label)
+            row["title"] = SYSTEM_TITLES[machine]
+            if label != "Standard":
+                row["title"] += f" ({label})"
         if (directory, shipped_core) in SHARED_CORE_PROJECTS:
             row["rbf_path"] = r["path"]  # a system-name launch cannot distinguish these builds
             if shipped_core != core:
@@ -7056,9 +7077,11 @@ def cmd_export_web(args):
     # fork parentage for _core_label: who really authored a MiSTer-devel fork
     fork_info = {r["repo"].lower(): r for r in con.execute(
         "SELECT repo, is_fork, parent_owner FROM arcade_repos")}
-    sparc_keys = [r["k"] for r in con.execute(
-        "SELECT k,path FROM row_keys WHERE source_id='distribution_mister' AND path GLOB '_Computer/SunSparcStation20*.rbf'")
-        if SPARC_BUILD.fullmatch(core_name(title_from_path(r["path"])))]
+    family_keys = {machine: [r["k"] for r in con.execute(
+        "SELECT k,path FROM row_keys WHERE source_id='distribution_mister' AND path GLOB ?",
+        (f"_Computer/{machine}*.rbf",))
+        if pattern.fullmatch(core_name(title_from_path(r["path"])))]
+        for machine, (pattern, *_rest) in BUILD_FAMILIES.items()}
     con.close()
     rows = [r for r in rows if _source_row_visible(r, shipped_rbfs)]
     # Drop arcade region/revision/bootleg variants (MiSTer files them under
@@ -7174,7 +7197,8 @@ def cmd_export_web(args):
     _check_key_stability(outdir / "data.json", data)  # hard gate: keys never move
     _flush_row_keys(pending_keys)
     _assign_update_batches(data)  # 'b': which refresh first shipped this row's Last Updated
-    attach_sparc_builds(data, sparc_keys)
+    for machine, keys in family_keys.items():
+        attach_family_builds(data, machine, keys)
     (outdir / "data.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
     # NOTE: outdir/index.html is a hand-maintained static page and the single
     # source of truth. export-web deliberately does NOT regenerate it — it used
@@ -7249,19 +7273,19 @@ def _rfc822(iso):
         dt.datetime.fromisoformat((iso or "").replace("Z", "+00:00")))
 
 
-def attach_sparc_builds(data, historical_keys):
+def attach_family_builds(data, machine, historical_keys):
     """Keep physical rows for SD-card clients. The site and RSS show the machine once."""
-    builds = sorted((r for r in data if r.get("sys") == SPARCSTATION and r.get("build_label")),
+    builds = sorted((r for r in data if r.get("sys") == machine and r.get("build_label")),
                     key=lambda r: (r.get("bd", ""), r["rbf_path"]), reverse=True)
     if not builds:
         return
     lead = builds[0]
-    lead["build_title"] = SYSTEM_TITLES[SPARCSTATION]
+    lead["build_title"] = SYSTEM_TITLES[machine]
     lead["builds"] = [{key: r[key] for key in ("k", "core", "build_label", "rbf_path", "bd", "ft") if key in r}
                       for r in builds]
-    lead["build_aliases"] = sorted((set(historical_keys) | {r["k"] for r in builds}) - {SPARCSTATION})
+    lead["build_aliases"] = sorted((set(historical_keys) | {r["k"] for r in builds}) - {machine})
     for r in builds[1:]:
-        r["build_parent"] = SPARCSTATION
+        r["build_parent"] = machine
 
 
 def _assign_row_keys(data, outdir=None):
@@ -7534,10 +7558,10 @@ def _write_feeds(outdir):
     by_title = {}   # arcade rows: (source, raw MRA title (mt when humanized) / display title)
     by_core = {}    # non-arcade rows: core token
     by_rbf = {}     # arcade rows grouped by core rbf token (core-rebuild events)
-    sparc = None
+    families = {}   # machine -> its one site row (BUILD_FAMILIES)
     for d in data:
-        if d.get("builds") and d.get("sys") == SPARCSTATION:
-            sparc = dict(d, k=SPARCSTATION, title=SYSTEM_TITLES[SPARCSTATION])
+        if d.get("builds") and d.get("sys") in BUILD_FAMILIES:
+            families[d["sys"]] = dict(d, k=d["sys"], title=SYSTEM_TITLES[d["sys"]])
         if d.get("base") == "Arcade":
             if d.get("src") and d.get("mra"):
                 by_path[(d["src"], d["mra"])] = d
@@ -7559,14 +7583,20 @@ def _write_feeds(outdir):
     if not events:
         return
     renamed = set()
-    sparc_updates = {}
+    family_updates = {}
+
+    def family_of(e):
+        fam = e["system"] == "computer" and build_family(core_name(e["title"]))
+        row = fam and families.get(fam[0])
+        return row if row and e["source_id"] == row["src"] else None
     for e in events:
         if e["event_type"] == "removed" and classify(e["path"])[1] == "core":
             renamed.add((e["ts"], e["source_id"], e["system"], core_name(e["title"])))
-        if (sparc and e["source_id"] == sparc["src"] and e["system"] == "computer"
-                and SPARC_BUILD.fullmatch(core_name(e["title"])) and e["event_type"] != "removed"):
+        fam = family_of(e)
+        if fam and e["event_type"] != "removed":
             build = (core_build_date(e["title"]) or "", e["path"])
-            sparc_updates[e["ts"]] = max(build, sparc_updates.get(e["ts"], build))
+            fkey = (fam["k"], e["ts"])
+            family_updates[fkey] = max(build, family_updates.get(fkey, build))
     cutoff = (dt.datetime.fromisoformat(events[0]["ts"]) - dt.timedelta(days=30)).isoformat()
     core_rebuilds = set()   # (source_id, date, rbf token) with a core-rebuild event
     for e in events:
@@ -7619,12 +7649,13 @@ def _write_feeds(outdir):
         else:
             core = core_name(e["title"])
             row = by_core.get(core.lower())
-            if sparc and e["source_id"] == sparc["src"] and e["system"] == "computer" and SPARC_BUILD.fullmatch(core):
+            fam = family_of(e)
+            if fam:
                 # One announcement per shipment. Select by the build date at
                 # the time, so a later release cannot rewrite an older guid.
-                if sparc_updates[e["ts"]][1] != e["path"]:
+                if family_updates[(fam["k"], e["ts"])][1] != e["path"]:
                     continue
-                row = sparc
+                row = fam
             rows = [row] if row else []
         # Patreon-beta rows are on the site (labeled) but never in the feeds:
         # most readers can't download them. Snapshot already logs no events
@@ -7639,7 +7670,8 @@ def _write_feeds(outdir):
         if not rows:
             continue
         etype = e["event_type"]
-        if rows[0] is sparc and etype == "new" and core_name(e["title"]) != SPARCSTATION:
+        if (etype == "new" and rows[0] is families.get(rows[0].get("k"))
+                and core_name(e["title"]) != BUILD_FAMILIES[rows[0]["k"]][3]):
             etype = "updated"
         if etype == "new" and (e["ts"], e["source_id"], e["system"], core_name(e["title"])) in renamed:
             etype = "updated"

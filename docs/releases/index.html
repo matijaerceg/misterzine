@@ -2558,7 +2558,7 @@ const SYSTEM_IMGS = new Set([
   'FlappyBird', 'GameOfLife', 'SlugCross',
   'GBA', 'GBA2P', 'GBMidi', 'Galaksija', 'Gamate', 'GameCom', 'GameGear2P', 'GameKing', 'Gameboy', 'Gameboy2P', 'GenMidi',
   'GameAndWatch', 'Genesis', 'GnW', 'Homelab', 'IBMRS6K7248_90MHz', 'IQ151', 'Intellivision', 'Interact', 'JR100', 'Jaguar', 'Jupiter',
-  'Laser310', 'Laser500', 'Loopy', 'Lynx48', 'MSX', 'MSX1', 'MTX512', 'MacIIci', 'MacIIcx', 'MacLC', 'MacPPC7300_OC', 'MacPlus', 'MacQuadra800', 'MacSE30', 'Marty', 'MegaCD', 'MegaDrive', 'Minimig', 'MultiComp', 'MyVision',
+  'Laser310', 'Laser500', 'Loopy', 'Lynx48', 'MSX', 'MSX1', 'MTX512', 'MacIIci', 'MacIIcx', 'MacLC', 'MacPPC7300', 'MacPlus', 'MacQuadra800', 'MacSE30', 'Marty', 'MegaCD', 'MegaDrive', 'Minimig', 'MultiComp', 'MyVision',
   'N64', 'NES', 'NGage', 'NGPC', 'Neon', 'NeoGeo', 'NeoGeoPocket', 'NeoGeoPocket-Color', 'ORAO', 'Odyssey2', 'Ondra_SPO186', 'Oric', 'Osborne',
   'P2000T', 'PC6001', 'PC8001', 'PC88', 'PCAT-286', 'PCFX', 'PCXT', 'PCXT-EGA', 'PCjr', 'PDP1', 'PET2001', 'PMD85', 'PSX', 'Pasopia7', 'PocketStation', 'PokemonMini',
   'QL', 'RX78', 'S32X', 'SAMCoupe', 'SC3000', 'SCV', 'SGB', 'SMS', 'SNES', 'Saturn',
@@ -5898,7 +5898,7 @@ function detailHTML(d, buildKey) {
   const selected = d.builds && (d.builds.find(b => b.k === buildKey) || d.builds[0]);
   if (selected) {
     const options = d.builds.map((b, i) => '<option value="' + escA(b.k) + '"' +
-      (b === selected ? ' selected' : '') + '>' + esc(b.build_label + (i ? ' (older build)' : ' (current)')) + '</option>');
+      (b === selected ? ' selected' : '') + '>' + esc(b.build_label + (b.bd < d.builds[0].bd ? ' (older build)' : d.builds.some(x => x.bd < b.bd) ? ' (current)' : '')) + '</option>');
     const file = 'https://raw.githubusercontent.com/MiSTer-devel/Distribution_MiSTer/main/' +
       selected.rbf_path.split('/').map(encodeURIComponent).join('/');
     rows.push(['Download', '<select aria-label="Build to download" id="core-build">' + options.join('') +

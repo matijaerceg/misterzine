@@ -5,6 +5,7 @@ User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 ## 2026-12-20
 
 - The new N-Gage and PC/AT (286) cores are listed with their year, maker and a hardware photo.
+- The Power Macintosh 7300 is one listing again now that it ships as two files: pick the 70 MHz or 100 MHz build in its panel. It also has a new photo.
 
 ## 2026-12-09
 

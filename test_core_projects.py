@@ -130,7 +130,7 @@ class CatalogueProjectTests(unittest.TestCase):
             for r in rows:
                 r["k"] = r["core"]
             retired = core + "_65mhz"
-            mz.attach_sparc_builds(rows, [retired, core])
+            mz.attach_family_builds(rows, core, [retired, core])
             lead = next(r for r in rows if "builds" in r)
             self.assertEqual((lead["build_title"], lead["date"], lead["updated"], lead["year"],
                               lead["manufacturer"]), ("SPARCstation 20", "2026-10-19", "2026-11-19",
@@ -144,6 +144,46 @@ class CatalogueProjectTests(unittest.TestCase):
             self.assertTrue(updates[0].findtext("link").endswith("#" + core))
             self.assertIn("60mhz", updates[0].findtext("guid"))
             self.assertEqual(ET.parse(self.cache / "feed-new.xml").findall(".//item"), [])
+
+    def test_mac7300_speed_builds_are_one_listing_and_the_rename_is_an_update(self):
+        sid, core = "distribution_mister", mz.MACPPC7300
+        repo = "MiSTer-devel/MacPPC7300_MiSTer"
+        with patch.object(mz, "DATA", self.cache), patch.object(mz, "DBPATH", self.cache / "test.sqlite"):
+            con = mz.connect()
+            con.execute("INSERT INTO core_repos(repo,core,first_commit) VALUES(?,?,?)",
+                        (repo, core, "2026-10-23"))
+            old = "MacPPC7300_OC_20261113"
+            con.execute("INSERT INTO events(ts,source_id,path,title,system,event_type) VALUES(?,?,?,?,?,?)",
+                        ("2026-12-09T02:00:00+00:00", sid, f"_Computer/{old}.rbf", old, "computer", "new"))
+            con.execute("INSERT INTO events(ts,source_id,path,title,system,event_type) VALUES(?,?,?,?,?,?)",
+                        ("2026-12-21T02:00:00+00:00", sid, f"_Computer/{old}.rbf", old, "computer", "removed"))
+            for name in ("MacPPC7300", "MacPPC7300OC"):
+                title = f"{name}_20261220"
+                path = f"_Computer/{title}.rbf"
+                mz.upsert_catalog(con, sid, {path: {"hash": name}}, "2026-12-21", False)
+                con.execute("INSERT INTO events(ts,source_id,path,title,system,event_type) VALUES(?,?,?,?,?,?)",
+                            ("2026-12-21T02:00:00+00:00", sid, path, title, "computer", "new"))
+            mz.join_core_repos_to_catalog(con)
+            rows = [mz._web_row(r) for r in con.execute("SELECT * FROM catalog")]
+            con.commit()
+            con.close()
+            for r in rows:
+                r["k"] = r["core"]
+            mz.attach_family_builds(rows, core, ["MacPPC7300_OC"])
+            lead = next(r for r in rows if "builds" in r)
+            self.assertEqual((lead["build_title"], lead["date"], lead["year"], lead["manufacturer"]),
+                             ("Power Macintosh 7300", "2026-10-23", "1997", "Apple"))
+            self.assertEqual([b["build_label"] for b in lead["builds"]], ["70 MHz", "100 MHz"])
+            self.assertEqual(lead["build_aliases"], ["MacPPC7300OC", "MacPPC7300_OC"])
+            self.assertEqual([r.get("build_parent") for r in rows if r is not lead], [core])
+            (self.cache / "data.json").write_text(json.dumps(rows))
+            mz._write_feeds(self.cache)
+            new = ET.parse(self.cache / "feed-new.xml").findall(".//item")
+            updates = ET.parse(self.cache / "feed-updates.xml").findall(".//item")
+            self.assertEqual([i.findtext("guid").split(":")[1] for i in new], [f"_Computer/{old}.rbf"])
+            self.assertEqual(len(updates), 1)
+            for item in new + updates:
+                self.assertTrue(item.findtext("link").endswith("#" + core))
 
     def test_shared_msx_filename_preserves_both_projects_across_refreshes(self):
         sid = "distribution_mister"

@@ -1678,6 +1678,7 @@ CORE_FROZEN_DATES = {
     "XL1200":        "2026-12-06",  # repo carries dev history from 2026-10-29; went public 2026-11-26, in Distribution 2026-12-06
     "P2000T":        "2026-12-03",  # repo carries dev history from 2026-11-24; went public 2026-12-02, in Distribution 2026-12-03
     "EXL100":        "2026-12-03",  # repo carries dev history from 2026-11-18; went public 2026-12-02, in Distribution 2026-12-03
+    "PCAT-286":      "2026-12-19",  # repo carries dev history from 2026-09-09; MiSTer-devel repo created 2026-10-18, in Distribution 2026-12-19
     "PCFX":          "2026-12-03",  # repo carries dev history from 2025-11-22; MiSTer-devel repo created 2026-10-18, in Distribution 2026-12-03
     "Laser500":      "2026-11-24",  # new core; repo (created 2026-11-24) carries the MiST core's history from 2022
 }
@@ -5139,6 +5140,7 @@ CONSOLE_MANUFACTURER = {
     "NeoGeo": "SNK", "NeoGeoPocket": "SNK", "NeoGeoPocket-Color": "SNK", "NGPC": "SNK",
     "TurboGrafx16": "NEC",
     "PCFX": "NEC",
+    "NGage": "Nokia",
     "Studio-II": "RCA",
     "PSX": "Sony",
     "3DO": "Panasonic",  # licensed standard (The 3DO Company); reference unit = Panasonic REAL FZ-1
@@ -5184,7 +5186,7 @@ COMPUTER_MANUFACTURER = {
     "Atari800": "Atari", "AtariST": "Atari",
     "CoCo2": "Tandy", "CoCo3": "Tandy", "TRS-80": "Tandy", "Tandy1000": "Tandy",
     "AliceMC10": "Tandy / Matra",
-    "PCXT": "IBM", "PCXT-EGA": "IBM", "PCjr": "IBM", "IBMRS6K7248_90MHz": "IBM",
+    "PCXT": "IBM", "PCXT-EGA": "IBM", "PCAT-286": "IBM", "PCjr": "IBM", "IBMRS6K7248_90MHz": "IBM",
     "PDP1": "DEC", "VT52": "DEC", "DECAlphaStation200": "DEC",
     "HP9K385": "Hewlett-Packard", "HP9K715": "Hewlett-Packard",
     "SharpMZ": "Sharp", "SharpMZ2500": "Sharp", "SharpX1": "Sharp", "X68000": "Sharp",
@@ -5236,7 +5238,7 @@ CORE_YEAR = {
     "S32X": "1994", "Saturn": "1994",
     "Atari5200": "1982", "Atari7800": "1986", "AtariLynx": "1989", "Jaguar": "1993",
     "NeoGeo": "1990", "NeoGeoPocket": "1998", "NeoGeoPocket-Color": "1999", "NGPC": "1999",
-    "TurboGrafx16": "1987", "PCFX": "1994", "PSX": "1994", "Studio-II": "1977",
+    "TurboGrafx16": "1987", "PCFX": "1994", "NGage": "2003", "PSX": "1994", "Studio-II": "1977",
     "3DO": "1993",  # Panasonic REAL FZ-1, Oct 1993
     "CDi": "1991", "Intellivision": "1979", "ColecoVision": "1982", "Odyssey2": "1978",
     "ChannelF": "1976", "Astrocade": "1978", "Arcadia": "1982", "Vectrex": "1982",
@@ -5273,7 +5275,7 @@ CORE_YEAR = {
     "AcornAtom": "1980", "AcornElectron": "1983", "BBCMicro": "1981", "Archie": "1987",
     "Amstrad": "1984", "Amstrad-PCW": "1985", "Atari800": "1979", "AtariST": "1985",
     "CoCo2": "1983", "CoCo3": "1986", "TRS-80": "1977", "Tandy1000": "1984", "AliceMC10": "1983",
-    "PCXT": "1983", "PCXT-EGA": "1984", "PCjr": "1984", "PDP1": "1959", "VT52": "1975", "SharpMZ": "1978",
+    "PCXT": "1983", "PCXT-EGA": "1984", "PCAT-286": "1984", "PCjr": "1984", "PDP1": "1959", "VT52": "1975", "SharpMZ": "1978",
     "SharpMZ2500": "1985", "SharpX1": "1982", "SonySMC777": "1983", "Pasopia7": "1983",
     "X68000": "1987", "PC88": "1981", "PC6001": "1981", "PC8001": "1979", "FM-7": "1982", "Ti994a": "1981", "ColecoAdam": "1983", "Aquarius": "1983",
     "TomyTutor": "1982", "Casio_PV-2000": "1983", "SC3000": "1983", "SordM5": "1982", "Svi328": "1983",
@@ -5348,6 +5350,7 @@ SYSTEM_TITLES = {
     "SuperVision": "Supervision",
     "TurboGrafx16": "TurboGrafx-16",
     "PCFX": "PC-FX",
+    "NGage": "N-Gage",
     "VC4000": "VC 4000",
     "VirtualBoy": "Virtual Boy",
     # computers
@@ -5408,6 +5411,7 @@ SYSTEM_TITLES = {
     "PC8001": "PC-8001",
     "PCXT": "PC/XT",
     "PCXT-EGA": "PC/XT (EGA)",
+    "PCAT-286": "PC/AT (286)",
     "PDP1": "PDP-1",
     "PET2001": "PET 2001",
     "PMD85": "PMD 85",

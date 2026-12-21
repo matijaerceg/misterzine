@@ -2,6 +2,10 @@
 
 User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
+## 2026-12-20
+
+- The new N-Gage and PC/AT (286) cores are listed with their year, maker and a hardware photo.
+
 ## 2026-12-09
 
 - The new RS/6000 43P 7248, Power Macintosh 7300, AlphaStation 200 and Bandai Pippin cores are listed with their year, maker and a hardware photo.

@@ -4665,7 +4665,7 @@
     "Added stages, arcade endings, voices and QSound music",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-12-14",
+   "date": "2026-12-20",
    "description": [
     "Street Fighter Alpha 3 Upper comes to CPS-2 with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma. The boxer, Juli and Juni have their own cells on the select screen.",
     "Guile, Fei Long, Dee Jay and T. Hawk bring their stages, music and arcade endings. The USA build includes the Street Fighter Alpha 3 English restoration; the Japan build keeps Japanese text and names.",
@@ -4700,6 +4700,21 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-20",
+     "items": [
+      "Fixed T. Hawk, Guile, Fei Long and Dee Jay showing a jump animation instead of turning around after jumping over an opponent.",
+      "The Survival counter in the USA version shows English ordinals at every stage (1st, 2nd, 3rd … 21st, 22nd, 23rd) instead of Japanese text.",
+      "In the USA version, a Custom Combo KO shows CUSTOM COMBO FINISH, as in the original USA release.",
+      "Shin M. Bison now plays his special intro against Rose, as in the NAOMI original: she throws her Soul Spark and he knocks it away.",
+      "Life bars for Shin M. Bison, boss Balrog, Juli and Juni now use the NAOMI version’s orange Shadaloo colors. Both bars show their ISM colors during the Juli and Juni intro instead of plain yellow.",
+      "Fixed Evil Ryu’s colors in the ending after he loses the final fight to Shin Akuma. He now wears his own dark gi.",
+      "Shin M. Bison picked with Start no longer shows an A-ISM label on the versus screen.",
+      "The see-through checkered panel behind first place in the rankings is a lighter gray, closer to the NAOMI version.",
+      "One of Balrog’s win poses holds as long as in the NAOMI version instead of cutting short."
+     ],
+     "version": "rc7"
+    },
     {
      "date": "2026-12-14",
      "items": [
@@ -4814,7 +4829,7 @@
    "subtitle": "Arcade backport",
    "summary": "Upper on CPS-2, with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 Upper (CPS-2)",
-   "version": "rc6"
+   "version": "rc7"
   },
   {
    "artifact": null,
@@ -4824,7 +4839,7 @@
     "Optional Mode Select for Normal, Mazi, Saikyo and Classic",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-12-14",
+   "date": "2026-12-20",
    "description": [
     "Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper’s roster with their own select cells, story scenes, endings and attract appearances.",
     "The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.",
@@ -4854,6 +4869,25 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-20",
+     "items": [
+      "When the CPU wins a round, its whole win pose and quote now play before the next round starts, as on the PSP.",
+      "Fixed T. Hawk, Guile, Fei Long and Dee Jay showing a jump animation instead of turning around after jumping over an opponent.",
+      "The ending staff roll opens with MAX’s own title: ALPHA3 MAX STAFF in the USA version, ZERO3 DOUBLE UPPER STAFF in the Japan version.",
+      "The Survival counter in the USA version shows English ordinals at every stage (1st, 2nd, 3rd … 21st, 22nd, 23rd) instead of Japanese text.",
+      "In the USA version, a Custom Combo KO shows CUSTOM COMBO FINISH, as in the original USA release.",
+      "Shin M. Bison now plays his special intro against Rose: she throws her Soul Spark and he knocks it away.",
+      "Boss Balrog, Juli and Juni now have the orange Shadaloo life bar, like Shin M. Bison. Both bars show their ISM colors during the Juli and Juni intro instead of plain yellow.",
+      "When Evil Ryu loses the final fight to Shin Akuma, the ending now tells M. Bison’s own story, as on the PSP, and Evil Ryu wears his dark gi.",
+      "Maki’s slide kick shows its hit spark and plays its hit and guard sounds again.",
+      "Ingrid’s special-move effects keep their colors in the attract demo and in the final fight against M. Bison.",
+      "The see-through panel behind first place in the rankings is back, in a lighter gray, as on the PSP. The Normal and Turbo speed tabs stay white after a continue.",
+      "Removed the UPPER CONFIGURATION page from the service menu. Configuration has the original four items.",
+      "One of Balrog’s win poses holds as long as in the NAOMI version instead of cutting short."
+     ],
+     "version": "rc4"
+    },
     {
      "date": "2026-12-14",
      "items": [
@@ -4904,7 +4938,7 @@
    "subtitle": "Arcade backport",
    "summary": "Alpha 3 MAX on CPS-2: Eagle, Maki, Yun and Ingrid join the Upper roster, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 MAX (CPS-2)",
-   "version": "rc3"
+   "version": "rc4"
   },
   {
    "artifact": {
@@ -5675,16 +5709,16 @@
    "changes": [
     "Every fighter from the PlayStation game, with their moves, finishing moves and endings: Ultimate Mortal Kombat 3's cast plus Rayden, Baraka, Johnny Cage, Rain, Noob Saibot, Chameleon, and the classic Kano, Rayden, Jax and Kung Lao.",
     "Goro, Kintaro, Motaro and Shao Kahn are playable.",
-    "Khameleon from the Nintendo 64 version appears the way Chameleon does, from Kitana, Jade or Mileena, and both are drawn see-through.",
+    "Khameleon and Ninja Sub-Zero from the Nintendo 64 version, with its added finishing moves. Khameleon appears the way Chameleon does, from Kitana, Jade or Mileena, and both are drawn see-through.",
     "Brutalities, the PlayStation game's finishing combos.",
     "The PlayStation game's selection screen, its stages and its Aggressor meter.",
     "Arcade art wherever the fighter or stage exists in an arcade Mortal Kombat; the arcade games' sound effects, voices and music.",
     "The arcade game's coinage, attract mode, operator settings, two-on-two and eight-player tournament."
    ],
-   "date": "2026-12-15",
+   "date": "2026-12-20",
    "description": [
     "Mortal Kombat Trilogy brings the PlayStation game's roster and content to the arcade. It runs on Ultimate Mortal Kombat 3's arcade engine, at the arcade game's speed and timing, as a new game for the Midway Wolf Unit.",
-    "Every PlayStation fighter is here with their moves, finishing moves, Brutalities and endings, along with the PlayStation game's selection screen, stages and Aggressor meter. Goro, Kintaro, Motaro and Shao Kahn are playable, and Khameleon from the Nintendo 64 version joins Chameleon. Fighters and stages that first appeared in an arcade Mortal Kombat use their arcade art and sound.",
+    "Every PlayStation fighter is here with their moves, finishing moves, Brutalities and endings, along with the PlayStation game's selection screen, stages and Aggressor meter. Goro, Kintaro, Motaro and Shao Kahn are playable, and Khameleon and Ninja Sub-Zero from the Nintendo 64 version join the roster. Fighters and stages that first appeared in an arcade Mortal Kombat use their arcade art and sound.",
     "The arcade game's coinage, attract mode, operator settings, two-on-two and eight-player tournament are kept. The game runs on MiSTer with the included Wolf Unit+ core, and in HBMAME and FBNeo builds that include the mk3trlgy set. This is a release candidate."
    ],
    "game": "Mortal Kombat Trilogy",
@@ -5704,6 +5738,26 @@
    "related": [],
    "release_history": [
     {
+     "date": "2026-12-20",
+     "items": [
+      "Ninja Sub-Zero from the Nintendo 64 version joins the roster: press Start on Sub-Zero's box. The Nintendo 64's other additions come with him: Classic Sub-Zero's polar bear Animality, Shang Tsung's morph into Human Smoke, Motaro's head-grab Fatality, Shao Kahn's hammer Fatality, Johnny Cage's torso-kick Fatality and triple-head decapitation, Nightwolf's axe-juggling Friendship (Run, Run, Run, Down; his arcade Friendship stays on Up), and uppercuts that send the loser up from Goro's Lair to the Armory and on to the Kombat Tomb. As in the arcade, every uppercut into the stage above plays that stage's music, the Bank's into the Rooftop included.",
+      "Scorpion has the PlayStation's fire-hand Fatality (forward, forward, back, low punch).",
+      "Crashes fixed: the attract-mode demo no longer resets the game; the computer's Goro and Kintaro no longer turn into a pale Sheeva, which could reset the game; Scorpion's Fatality on the Subway no longer resets it (a bug from Ultimate Mortal Kombat 3); and the end credits no longer risk freezing the picture on MiSTer.",
+      "The Living Forest no longer flickers on MiSTer: the fighters and health bars stay steady through heavy moments such as Sub-Zero's Ice Clone or robot Smoke's uppercut into his harpoon, and the continue screen's words no longer vanish for a moment when a coin goes in.",
+      "The announcer names Goro at the pick and when he wins, and Shao Kahn's \"Well done\" and \"Superb\" no longer drown out the winner's name.",
+      "Khameleon has her own icon on the tower and no longer shows a broken ending. Human Smoke's Fatality works from close by, as on the PlayStation.",
+      "Red trails as on the PlayStation: Liu Kang's bicycle kick, Nightwolf's shoulder charge, and Nightwolf's axe, bow and arrow at the end of his high punch, high punch, low punch chain.",
+      "Rain and Noob Saibot fight as on the PlayStation. Rain has his own combos, roundhouse, lightning, colors and victory pose, and his orb works every time. Noob's shadow bursts when blocked, his slam's trail and his shadow's throw match the PlayStation, and he wears his dark grays, frozen or not.",
+      "The MK2 fighters stand at the PlayStation's size and shout with their own MK2 voices. MK2 Rayden, Jax, Kung Lao and Baraka wear the PlayStation's colors, and all the added fighters walk at the PlayStation's speeds.",
+      "A new operator setting, AGGRESSOR BAR, turns the Aggressor meter off. It is on by default.",
+      "Moves closer to the PlayStation: Scorpion's teleport and teleport punch no longer block each other; Shang Tsung can morph into Mileena, Ermac and Classic Sub-Zero from the start and turns back from Rain cleanly; MK1 Kano's knife spin no longer freezes his opponent; MK2 Kung Lao and Jax stay crouched while blocking and their low kicks hit as on the PlayStation; the added fighters' strikes reach as on the PlayStation; back breakers and Baraka's impale show the victim in the right pose; Motaro stands level with his opponent.",
+      "Screens and stages closer to the PlayStation: the selection screen's opening, now with the Nintendo 64's gong and zoom-in sounds, the burst and shake when you switch a fighter's version, at the same height for every fighter, the larger CHANGE ZONE box (high punch closes it with a chime), which stays steady while you change zones and goes straight on once you pick, and a straight cut to Choose Your Destiny. When the selection timer runs out, the announcer says each fighter's whole name, a pick made just before then is announced once, and 8-player Kombat goes on to the fights. The stage select works, Aggressor trails take each fighter's colors and the bar clears completely, Motaro stands level with the others beside the boxes, MK1's Pit has no floating shadows and its spikes stand in front, Kahn's Arena's pedestals have clean tops, Shao Kahn's throne in the Courtyard stays centered on its stone as the stage scrolls, music no longer carries into the next round, ending pictures slide in whole and Shao Kahn's charge trail is green.",
+      "Sound: both Raydens' lightning plays MK2's sounds, and Baraka's spin its swipe.",
+      "The test menu names the game, and its audits count every added fighter. Settings, audits and high scores saved by RC1 are kept."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-12-15",
      "items": [
       "First release candidate: the PlayStation game's full roster, finishing moves, Brutalities and stages on Ultimate Mortal Kombat 3's arcade engine, for MiSTer, HBMAME and FBNeo."
@@ -5722,7 +5776,7 @@
    "subtitle": "Arcade backport",
    "summary": "The PlayStation Mortal Kombat Trilogy as an arcade game: every fighter, finishing move, Brutality and stage on Ultimate Mortal Kombat 3's arcade engine, for MiSTer, HBMAME and FBNeo.",
    "title": "Mortal Kombat Trilogy",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": null,

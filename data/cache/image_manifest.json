@@ -21323,10 +21323,10 @@
  },
  {
   "title": "PlayChoice-10",
-  "setname": "playch10",
-  "source": "adb",
-  "title_img": "titles/playch10.png",
-  "snap_img": "ingames/playch10.png",
+  "setname": "pc10choice",
+  "source": "libretro",
+  "title_img": "Named_Titles/PlayChoice-10 - 1942.png",
+  "snap_img": "Named_Snaps/PlayChoice-10 - 1942.png",
   "third_img": null,
   "third_pack": null
  },
@@ -34863,6 +34863,438 @@
   "source": "libretro",
   "title_img": "Named_Titles/Twin Falcons.png",
   "snap_img": "Named_Snaps/Twin Falcons.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Bionic Commando (Euro)",
+  "setname": "bionicc",
+  "source": "psnaps",
+  "title_img": "titles/bionicc.png",
+  "snap_img": "snap/bionicc.png",
+  "third_img": "gameover/bionicc.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Ghosts'n Goblins (World set 1)",
+  "setname": "gng",
+  "source": "psnaps",
+  "title_img": "titles/gng.png",
+  "snap_img": "snap/gng.png",
+  "third_img": "gameover/gng.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Tiger Road (US)",
+  "setname": "tigeroad",
+  "source": "psnaps",
+  "title_img": "titles/tigeroad.png",
+  "snap_img": "snap/tigeroad.png",
+  "third_img": "gameover/tigeroad.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Street Fighter (US, set 1)",
+  "setname": "sf",
+  "source": "psnaps",
+  "title_img": "titles/sf.png",
+  "snap_img": "snap/sf.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "The Speed Rumbler (set 1)",
+  "setname": "srumbler",
+  "source": "psnaps",
+  "title_img": "titles/srumbler.png",
+  "snap_img": "snap/srumbler.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Baseball Stars- Be a Champ! (PlayChoice-10)",
+  "setname": "pc_bstar",
+  "source": "adb",
+  "title_img": "titles/pc_bstar.png",
+  "snap_img": "ingames/pc_bstar.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Chip'n Dale- Rescue Rangers (PlayChoice-10)",
+  "setname": "pc_rrngr",
+  "source": "adb",
+  "title_img": "titles/pc_rrngr.png",
+  "snap_img": "ingames/pc_rrngr.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Ninja Gaiden Episode II- The Dark Sword of Chaos (PlayChoice-10)",
+  "setname": "pc_ngai2",
+  "source": "adb",
+  "title_img": "titles/pc_ngai2.png",
+  "snap_img": "ingames/pc_ngai2.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Ninja Gaiden Episode III- The Ancient Ship of Doom (PlayChoice-10)",
+  "setname": "pc_ngai3",
+  "source": "adb",
+  "title_img": "titles/pc_ngai3.png",
+  "snap_img": "ingames/pc_ngai3.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "PlayChoice-10 (three channels)",
+  "setname": "playch10",
+  "source": "adb",
+  "title_img": "titles/playch10.png",
+  "snap_img": "ingames/playch10.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Teenage Mutant Ninja Turtles II- The Arcade Game (PlayChoice-10)",
+  "setname": "pc_tmnt2",
+  "source": "adb",
+  "title_img": "titles/pc_tmnt2.png",
+  "snap_img": "ingames/pc_tmnt2.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Uncle Fester's Quest- The Addams Family (PlayChoice-10)",
+  "setname": "pc_ftqst",
+  "source": "adb",
+  "title_img": "titles/pc_ftqst.png",
+  "snap_img": "ingames/pc_ftqst.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Baseball Stars - Be a Champ! (PlayChoice-10)",
+  "setname": "pc_bstar",
+  "source": "adb",
+  "title_img": "titles/pc_bstar.png",
+  "snap_img": "ingames/pc_bstar.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Chip'n Dale - Rescue Rangers (PlayChoice-10)",
+  "setname": "pc_rrngr",
+  "source": "adb",
+  "title_img": "titles/pc_rrngr.png",
+  "snap_img": "ingames/pc_rrngr.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Ninja Gaiden Episode II - The Dark Sword of Chaos (PlayChoice-10)",
+  "setname": "pc_ngai2",
+  "source": "adb",
+  "title_img": "titles/pc_ngai2.png",
+  "snap_img": "ingames/pc_ngai2.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Ninja Gaiden Episode III - The Ancient Ship of Doom (PlayChoice-10)",
+  "setname": "pc_ngai3",
+  "source": "adb",
+  "title_img": "titles/pc_ngai3.png",
+  "snap_img": "ingames/pc_ngai3.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Teenage Mutant Ninja Turtles II - The Arcade Game (PlayChoice-10)",
+  "setname": "pc_tmnt2",
+  "source": "adb",
+  "title_img": "titles/pc_tmnt2.png",
+  "snap_img": "ingames/pc_tmnt2.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Uncle Fester's Quest - The Addams Family (PlayChoice-10)",
+  "setname": "pc_ftqst",
+  "source": "adb",
+  "title_img": "titles/pc_ftqst.png",
+  "snap_img": "ingames/pc_ftqst.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Baseball Stars- Be A Champ! (PlayChoice-10)",
+  "setname": "pc_bstar",
+  "source": "adb",
+  "title_img": "titles/pc_bstar.png",
+  "snap_img": "ingames/pc_bstar.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Bases Loaded (PlayChoice-10)",
+  "setname": "pc_bload",
+  "source": "adb",
+  "title_img": "titles/pc_bload.png",
+  "snap_img": "ingames/pc_bload.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Ninja Gaiden Episode II- The Dark Sword Of Chaos (PlayChoice-10)",
+  "setname": "pc_ngai2",
+  "source": "adb",
+  "title_img": "titles/pc_ngai2.png",
+  "snap_img": "ingames/pc_ngai2.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Ninja Gaiden Episode III- The Ancient Ship Of Doom (PlayChoice-10)",
+  "setname": "pc_ngai3",
+  "source": "adb",
+  "title_img": "titles/pc_ngai3.png",
+  "snap_img": "ingames/pc_ngai3.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Tiny Toon Adventures (PlayChoice-10)",
+  "setname": "pc_ttoon",
+  "source": "adb",
+  "title_img": "titles/pc_ttoon.png",
+  "snap_img": "ingames/pc_ttoon.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Ice Climber",
+  "setname": "iceclimb",
+  "source": "libretro",
+  "title_img": "Named_Titles/Vs. Ice Climber (Japan).png",
+  "snap_img": "Named_Snaps/Vs. Ice Climber (Japan).png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Raid On Bungeling Bay",
+  "setname": "bnglngby",
+  "source": "adb",
+  "title_img": "titles/bnglngby.png",
+  "snap_img": "ingames/bnglngby.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Last Duel (US New Ver.)",
+  "setname": "lastduel",
+  "source": "adb",
+  "title_img": "titles/lastduel.png",
+  "snap_img": "ingames/lastduel.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Led Storm Rally 2011 (World)",
+  "setname": "leds2011",
+  "source": "adb",
+  "title_img": "titles/leds2011.png",
+  "snap_img": "ingames/leds2011.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Mad Gear (US)",
+  "setname": "madgear",
+  "source": "adb",
+  "title_img": "titles/madgear.png",
+  "snap_img": "ingames/madgear.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Atari R.B.I. Baseball (set 1)",
+  "setname": "rbibb",
+  "source": "adb",
+  "title_img": "titles/rbibb.png",
+  "snap_img": "ingames/rbibb.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Balloon Fight (set BF4 A-3)",
+  "setname": "balonfgt",
+  "source": "adb",
+  "title_img": "titles/balonfgt.png",
+  "snap_img": "ingames/balonfgt.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Baseball (US, set BA E-1)",
+  "setname": "vsbball",
+  "source": "adb",
+  "title_img": "titles/vsbball.png",
+  "snap_img": "ingames/vsbball.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Duck Hunt (set DH3 E)",
+  "setname": "duckhunt",
+  "source": "adb",
+  "title_img": "titles/duckhunt.png",
+  "snap_img": "ingames/duckhunt.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Excitebike (set EB4-3 E)",
+  "setname": "excitebk",
+  "source": "adb",
+  "title_img": "titles/excitebk.png",
+  "snap_img": "ingames/excitebk.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Gradius (US, set GR E)",
+  "setname": "vsgradus",
+  "source": "adb",
+  "title_img": "titles/vsgradus.png",
+  "snap_img": "ingames/vsgradus.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Gumshoe (set GM5)",
+  "setname": "vsgshoe",
+  "source": "adb",
+  "title_img": "titles/vsgshoe.png",
+  "snap_img": "ingames/vsgshoe.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Hogan's Alley (set HA4-1 E-1)",
+  "setname": "hogalley",
+  "source": "adb",
+  "title_img": "titles/hogalley.png",
+  "snap_img": "ingames/hogalley.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Ice Climber Dual (set IC4-4 A-1)",
+  "setname": "iceclmrd",
+  "source": "adb",
+  "title_img": "titles/iceclmrd.png",
+  "snap_img": "ingames/iceclmrd.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Mach Rider (Endurance Course Version)",
+  "setname": "nvs_machrider",
+  "source": "adb",
+  "title_img": "titles/nvs_machrider.png",
+  "snap_img": "ingames/nvs_machrider.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Mahjong (Japan)",
+  "setname": "vsmahjng",
+  "source": "adb",
+  "title_img": "titles/vsmahjng.png",
+  "snap_img": "ingames/vsmahjng.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Mighty Bomb Jack (Japan)",
+  "setname": "nvs_mightybj",
+  "source": "adb",
+  "title_img": "titles/nvs_mightybj.png",
+  "snap_img": "ingames/nvs_mightybj.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Ninja Jajamaru Kun (Japan)",
+  "setname": "jajamaru",
+  "source": "adb",
+  "title_img": "titles/jajamaru.png",
+  "snap_img": "ingames/jajamaru.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Pinball (US, set PN4 E-1)",
+  "setname": "vspinbal",
+  "source": "adb",
+  "title_img": "titles/vspinbal.png",
+  "snap_img": "ingames/vspinbal.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Raid on Bungeling Bay (RD4-2 B)",
+  "setname": "bnglngby",
+  "source": "adb",
+  "title_img": "titles/bnglngby.png",
+  "snap_img": "ingames/bnglngby.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Soccer (set SC4-2 A)",
+  "setname": "vssoccer",
+  "source": "adb",
+  "title_img": "titles/vssoccer.png",
+  "snap_img": "ingames/vssoccer.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Stroke & Match Golf (Men Version, set GF4-2 F)",
+  "setname": "smgolf",
+  "source": "adb",
+  "title_img": "titles/smgolf.png",
+  "snap_img": "ingames/smgolf.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Super Mario Bros. (set SM4-4 E)",
+  "setname": "suprmrio",
+  "source": "adb",
+  "title_img": "titles/suprmrio.png",
+  "snap_img": "ingames/suprmrio.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. Tennis (Japan-USA, set TE A-3)",
+  "setname": "vstennis",
+  "source": "adb",
+  "title_img": "titles/vstennis.png",
+  "snap_img": "ingames/vstennis.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Vs. The Goonies (set E)",
+  "setname": "goonies",
+  "source": "adb",
+  "title_img": "titles/goonies.png",
+  "snap_img": "ingames/goonies.png",
   "third_img": null,
   "third_pack": null
  }

@@ -27,6 +27,11 @@
      "url": "https://github.com/finalburnneo/FBNeo/blob/8e35427654642e3fb870d39e4359b23ce4f2fa56/src/burn/drv/capcom/d_cps2_custom.cpp"
     },
     {
+     "label": "CPS+ Audio specification",
+     "note": "sound commands, recording format and 68000 registers",
+     "url": "../cps-plus-audio/"
+    },
+    {
      "label": "CPS+ arranged soundtracks",
      "note": "the separate music playback feature on MiSTer",
      "url": "../cps-plus/"
@@ -248,9 +253,10 @@
      ]
     },
     {
-     "heading": "CPS+ music playback on MiSTer",
+     "heading": "CPS+ Audio",
      "paragraphs": [
-      "CPS+ arranged soundtracks are an optional MiSTer feature. The November 2026 CPS+ core can load a separate CPK pack with up to 2,048 tracks. The pack maps selected sound commands to external playback and can suppress delivery to the Z80 by gating the shared-RAM handshake write. Unmapped commands continue to reach the native sound hardware."
+      "CPS+ Audio handles soundtrack playback independently of the CPS-2+ ROM profile. A game can use either extension on its own. On CPS-2 the player watches QSound commands in shared RAM. When a recording replaces a song, the player withholds the write that would start the native song. The Z80 continues to process the other commands.",
+      "The CPS+ Audio specification covers the launcher, streaming format and optional 68000 control port shared by CPS-1, CPS-1.5 and CPS-2."
      ]
     },
     {
@@ -280,6 +286,849 @@
    "subtitle": "Hardware interface and ROM profiles",
    "summary": "The CPS-2+ specification defines the program ROM, graphics and sound extensions to stock Capcom CPS-2.",
    "title": "CPS-2+ specification"
+  },
+  {
+   "intro": [
+    "CPS+ Audio adds a streaming player to CPS-1, CPS-1.5 and CPS-2. The game still decides when a song starts, changes or fades. For each command the host decides whether to play an external recording and whether the native sound CPU should receive the command. The native mixer remains active.",
+    "This specification covers the CPS+ 2.0 launcher and recording format. The optional 68000 control port reports version 0x0101. A game can use the host’s soundtrack menu without probing the port or changing its sound driver. CPS-2+ ROM expansion is independent of this interface.",
+    "This is the playback interface for an existing CPS machine. A MiSTer implementation starts with the launcher descriptor. A desktop implementation first derives the equivalent slot list from the recording headers. Both use the same admission checks, command rules and decoder. The conformance tests below use synthetic data and need no game ROMs."
+   ],
+   "related": [
+    {
+     "label": "CPS+ 2.0 kit",
+     "note": "the recording builder, MiSTer cores and launchers",
+     "url": "../cps-plus/"
+    },
+    {
+     "label": "CPS-2+ specification",
+     "note": "ROM maps, banks and image profiles",
+     "url": "../cps2-plus/"
+    }
+   ],
+   "section": "hardware",
+   "sections": [
+    {
+     "after": [
+      "A host must preserve the order of game writes, sound CPU writes, frame boundaries and audio samples. An emulator renders through the previous sample before applying a bus event. A core must know whether to forward the commit on that bus cycle. Cache the row action ahead of the handshake. Fetching audio from storage can take longer.",
+      "For QSound, map a Z80 byte at address Z in 0xC000–0xCFFF to the odd 68000 address B + 2 × (Z − 0xC000) + 1, where B is the family default base. Subtract the configured mailbox base only after this conversion. For example, Z80 0xC00F is 68000 0x61801F on CPS-2. With a relocated mailbox at 0x619C20, offset 0x17 corresponds to Z80 0xCE1B. Observe the low lane of 68000 word writes as well as byte writes."
+     ],
+     "anchor": "bus",
+     "heading": "Host interface",
+     "paragraphs": [
+      "Key 0 means Original, which leaves music to the native sound hardware. A nonzero key selects a slot. A slot holds one recording, identified by a stable recording ID. A command indexes a row within that recording. Keep these three numbers distinct when saving a preference or replaying a cue.",
+      "Addresses below are 68000 byte addresses. The mailbox base must be even. CPS-1 uses the low byte of the latch word. QSound uses a 32-byte window starting at the configured base."
+     ],
+     "table": {
+      "columns": [
+       "Family",
+       "Command source"
+      ],
+      "rows": [
+       [
+        "1 · CPS-1",
+        "Word at 0x800180. A change at 0x800181 to a non-idle byte issues a command."
+       ],
+       [
+        "2 · CPS-1.5",
+        "QSound. Default 0xF18000, last legal base 0xF19FE0."
+       ],
+       [
+        "3 · CPS-2",
+        "QSound. Default 0x618000, last legal base 0x619FE0."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "Zero all unused fields and flags. An invalid descriptor leaves native audio in control. A missing individual file leaves its slot empty without renumbering the others. Count through the highest occupied slot, including holes. Empty slots have a zero flag byte. Check the descriptor family against the running board. On MiSTer, only a valid descriptor bound to its image can enable the port or suppress sound writes.",
+      "Example from Hyper Street Fighter II (USA), 3DO & FM Towns. The first twelve bytes are 43 50 53 4D 20 03 02 00 24 00 29 00. The family is CPS-2. Menu keys 1 and 2 select recording IDs 0x24 and 0x29. If only FM Towns is installed, it remains key 2."
+     ],
+     "anchor": "launcher",
+     "heading": "Launcher",
+     "paragraphs": [
+      "MiSTer loads the assembled game at ROM index 0 and a 64-byte descriptor at ROM index 6. File index n mounts a .cpk file from games/soundtracks/ in slot n. A new image or descriptor invalidates the old binding until both have been checked.",
+      "Descriptor and pack integers are unsigned little-endian unless specified. Offsets and lengths are in bytes. Ranges in tables include both endpoints. CRC32 uses the reflected polynomial 0xEDB88320, initial value 0xFFFFFFFF and final XOR 0xFFFFFFFF."
+     ],
+     "table": {
+      "columns": [
+       "Offset",
+       "CPSM descriptor"
+      ],
+      "rows": [
+       [
+        "0x00",
+        "Four ASCII bytes CPSM, then version byte 0x20."
+       ],
+       [
+        "0x05",
+        "Family, slot count (0–6) and flags, one byte each. Flag bit 0 selects automatic playback. Bit 1 enables the control port."
+       ],
+       [
+        "0x08",
+        "Six 16-bit recording IDs. Zero marks an empty slot. Nonzero IDs must be unique. The last counted slot must be occupied."
+       ],
+       [
+        "0x14",
+        "Six flag bytes. Bit 0 marks a companion. A companion occupies slot 1 alone and starts automatically. Set the automatic flag only for that configuration."
+       ],
+       [
+        "0x1A",
+        "16-bit profile ID. Set flag bit 1 exactly when this value is nonzero."
+       ],
+       [
+        "0x1C",
+        "32-bit mailbox base. Zero selects the family default."
+       ],
+       [
+        "0x20",
+        "32-bit assembled image length followed by its CRC32 at 0x24. Check both against the bytes delivered at index 0."
+       ],
+       [
+        "0x28",
+        "16-byte ASCII set name, one to sixteen lowercase letters, digits or underscores, padded with zeros."
+       ],
+       [
+        "0x38",
+        "Four zero bytes. At 0x3C store the CRC32 of bytes 0x00–0x3B."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "Pages are 16,384 bytes numbered from zero at the start of the file. I is the data offset rounded up to a page boundary and divided by 16,384. Require I ≥ 1, 1 ≤ A − I ≤ 8 and at least one byte of audio. R is 1–4608, at most the trigger count and at most 256 on CPS-1.",
+      "The index begins at I × 16,384. Store R consecutive 16-byte rows followed by a 32-bit CRC for each audio page from A onward. Zero-pad to the start of page A. Validate the index CRCs before accepting any row. Check audio pages when read, using only the actual bytes of the last page. For F file bytes there are ceil((F − A × 16384) / 16384) audio pages. Reject if 16 × R plus four bytes per audio page exceeds (A − I) × 16384, or if any index padding byte is nonzero. Audio CRC number j covers file page A + j, starting with j = 0.",
+      "For example, an index at page 1 with 512 rows uses 8192 bytes for rows. The first audio CRC is at file offset 0x6000. It covers page A, even if that page is shorter than 16 KiB.",
+      "Use the binary directory for binding. JSON supplies optional desktop ordering. Fields outside the listed header ranges belong to the authoring format and may contain nonzero data. Playback does not depend on the authoring tables or their checksums."
+     ],
+     "anchor": "file",
+     "heading": "Recording file",
+     "paragraphs": [
+      "A .cpk file starts with a 4 KiB CP2A header. Use the compact index for playback. The builder also writes trigger and track tables for authoring. A player can skip those tables and read only the header, index and requested audio pages."
+     ],
+     "table": {
+      "columns": [
+       "Offset",
+       "Header fields"
+      ],
+      "rows": [
+       [
+        "0x000",
+        "ASCII CP2A, 16-bit format 1 or 2, 16-bit header length 4096."
+       ],
+       [
+        "0x060",
+        "32-bit trigger count. At 0x06C read the 64-bit data offset and at 0x07C the 64-bit file size."
+       ],
+       [
+        "0x08C",
+        "32-bit mailbox address. The protocol fields and control map follow."
+       ],
+       [
+        "0x128",
+        "16-bit crossfade window, 0 or 7200 source samples per channel. Format 2 has a dialect byte at 0x12A, 0 for QSound or 1 for the CPS-1 latch."
+       ],
+       [
+        "0x150",
+        "ASCII CPS3, then four bytes giving recording ID, companion flag, first index page I and first audio page A."
+       ],
+       [
+        "0x158",
+        "32-bit row count R followed by 32-bit file size. Both size fields must equal the actual length, below 256 MiB."
+       ],
+       [
+        "0x160",
+        "Up to eight CRC32 values, one per index page. Zero through 0x187 after the last entry. Stream type at 0x180 must be zero."
+       ],
+       [
+        "0x188",
+        "CRC32 of bytes 0x000–0x187."
+       ],
+       [
+        "0x200",
+        "ASCII CPMD, 16-bit version 3, 16-bit JSON length (1–1524), then CRC32 of bytes 0x20C–0xFFF."
+       ],
+       [
+        "0x20C",
+        "UTF-8 discovery JSON followed by zero padding to 0x800. The binary directory occupies the rest of the header."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "Check family, mailbox, recording ID, companion flag, set, profile and slot assignment. Validate the entire raw row table before applying any target rules. Reject the file on any failed check, even for a row the running game never uses.",
+      "Use mode 1 only with QSound and mode 2 only with a byte latch. QSound requires zero latch codes. On CPS-1 the native stop must fit in one byte and differ from idle.",
+      "Admit in ascending slot order. The first accepted file supplies the shared command offsets, handshake values, dialect, control boundary, fade law and constants, latch idle and block bytes, presentation length, hold address and suppression policy. Reject later slots whose record layout, handshake values, dialect, idle, hold or suppression policy differ. Keep row actions, control verbs, replay mode and native stop per slot. A failed file never renumbers surviving slots."
+     ],
+     "anchor": "directory",
+     "heading": "Target directory",
+     "paragraphs": [
+      "One recording can serve several sets. Find the exact running set in the sorted set table and follow its zero-based target index. Apply that target’s exceptions before interpreting a row. Unused entries and reserved bytes must be zero."
+     ],
+     "table": {
+      "columns": [
+       "Offset",
+       "Directory layout"
+      ],
+      "rows": [
+       [
+        "0x800",
+        "Four bytes giving directory version 1, target count (1–16), set count (1–48) and rule count (0–32)."
+       ],
+       [
+        "0x804",
+        "Low nibble selects replay mode. 0 disables replay, 1 replays a QSound record, 2 presents a latch byte. The high nibble gives the presentation length in frames (1–15 for mode 2, otherwise zero)."
+       ],
+       [
+        "0x805",
+        "Latch idle and blocked values, one byte each. For CPS-1 both must be at or above the control boundary."
+       ],
+       [
+        "0x807",
+        "Bit 0 gives the native driver ownership of suppression. In this mode the host forwards all writes. Reject blocking rows, replay and native stop."
+       ],
+       [
+        "0x808",
+        "16-bit native stop command, then a 16-bit hold offset at 0x80A. Zero disables each independently. The next four bytes are reserved."
+       ],
+       [
+        "0x810",
+        "16 target entries of 8 bytes. Each contains a key (1–6), a zero byte, a 16-bit profile and four zero bytes. Every used target must have a set."
+       ],
+       [
+        "0x890",
+        "32 rules of 8 bytes. Each contains 16-bit first and last row numbers, an action byte (1 leave, 2 release), a target byte and two zero bytes. Ranges are inclusive, ordered, disjoint per target and inside the table."
+       ],
+       [
+        "0x990",
+        "48 entries of 20 bytes. Each contains the 16-byte set name in launcher format, a target byte and three zero bytes. Names are unique and strictly increasing. Zero-fill from 0xD50 to 0xFFF."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "For CPS-1 the largest command is 0xFF. The same limit applies to QSound when the command high byte is absent. Otherwise it is 0xFFFF. The first control command must fit that range. Leave the two latch codes at zero on QSound. For format 1 infer the dialect from the board. For format 2 require the matching dialect. A zero native stop disables injection.",
+      "Example with a QSound mailbox at 0x618000, offsets 1, 3 and 31, pending 0 and ready 0xFF. The game writes 0x00 to 0x618001, 0x23 to 0x618003, then 0x00 to 0x61801F. For a replacement at command 0x0023 the first two writes land. The last write starts the recording and leaves 0x61801F ready. A following sound effect on a leave row commits normally. If the next command is forwarded, the Z80 acknowledges it by writing 0xFF at 0xC00F. This makes the mailbox ready without adding a byte to the next game record."
+     ],
+     "anchor": "commands",
+     "heading": "Command capture",
+     "paragraphs": [
+      "Maintain a 32-byte QSound shadow initialized to zero with the handshake set to ready. Separately keep a list of game writes since the previous commit. For each game write except the handshake, update the shadow, remove any older entry at that offset and append the new offset and byte. Sound CPU writes and host injections change shared RAM and the shadow only. A non-pending game handshake write updates RAM and the shadow without committing.",
+      "A game write of pending to the handshake commits. Read the command from the high and low bytes of the shadow, using zero for an absent high byte. Save the ordered list for this command and clear the list even if delivery is suppressed. Forward a permitted handshake to RAM and the shadow. Suppression withholds only that write. All earlier bytes still reach the sound CPU.",
+      "For CPS-1, track the last byte written by the game separately from the value seen by the Z80. Repeated writes of that byte do nothing. A change to the idle value ends a presentation without issuing a command. When a command is blocked, expose the block byte immediately. The Z80 must never see the suppressed value, even for one cycle. Initialize the latch to idle. A changed game value cancels an injected presentation before processing the new byte."
+     ],
+     "table": {
+      "columns": [
+       "Offset",
+       "Protocol fields in CP2A"
+      ],
+      "rows": [
+       [
+        "0x090",
+        "Six byte offsets in order. Command high, command low, argument high, argument low, argument byte, handshake. QSound requires command low and handshake. Every present offset is distinct, odd and below 32. Zero means absent. CPS-1 sets only command low to 1."
+       ],
+       [
+        "0x096",
+        "Pending and ready bytes. These must differ on QSound."
+       ],
+       [
+        "0x098",
+        "Fade law byte and default control verb byte (zero). At 0x09A a 16-bit value sets the first control command."
+       ],
+       [
+        "0x09C",
+        "Two 32-bit fade constants c1 and c2."
+       ],
+       [
+        "0x0A4",
+        "32-bit count, at most 32. At 0x0A8 each four-byte entry contains a 16-bit control command, a verb byte and a zero byte. Commands are strictly increasing and in the control range. Zero-fill to 0x128."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "A song command is one that at least one healthy slot maps to replace, overlay or release after target rules. Test this across the entire admitted menu, including host-only entries. Original behaves as leave for ordinary commands. Dispatch controls before row lookup."
+     ],
+     "anchor": "rows",
+     "heading": "Command rows",
+     "paragraphs": [
+      "For command C below the control boundary and below R, read 16 bytes at I × 16,384 + C × 16. Commands below the boundary but outside the table act as leave. Rows in the control range must be empty. A target rule can override a row with leave or release.",
+      "Read four little-endian 32-bit words. The top byte of word 3 contains flags. Bit 0 suppresses the native command and bit 1 stops the recording. A row without audio must be zero apart from those two bits. A row with audio must clear bit 1."
+     ],
+     "table": {
+      "columns": [
+       "Action",
+       "Audio",
+       "Bits",
+       "On commit"
+      ],
+      "rows": [
+       [
+        "Leave",
+        "No",
+        "00",
+        "Forward. Keep playing."
+       ],
+       [
+        "Block",
+        "No",
+        "01",
+        "Withhold. Keep playing."
+       ],
+       [
+        "Release",
+        "No",
+        "10",
+        "Forward and stop."
+       ],
+       [
+        "Stop",
+        "No",
+        "11",
+        "Withhold and stop."
+       ],
+       [
+        "Overlay",
+        "Yes",
+        "00",
+        "Forward and start the recording."
+       ],
+       [
+        "Replace",
+        "Yes",
+        "01",
+        "Withhold and start the recording."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "Example using the supplied testqa files. On Original, commit 0x0001 and wait for ready. Selecting slot 1 injects 0xFF00 and starts song 1. Repeat from reset but let the game commit 0xFF00 and receive ready before selecting 1. The selection now changes in silence, with no injection."
+     ],
+     "anchor": "cue",
+     "heading": "Remembering the current song",
+     "paragraphs": [
+      "Track the selected key, applied key, playing recording and live cue separately. The cue holds the song command, the ordered game writes for that command and whether the native commit was suppressed. Begin without a cue. Cancel any outstanding replay or native stop before dispatching each new game command."
+     ],
+     "table": {
+      "columns": [
+       "Event",
+       "Effect on the cue"
+      ],
+      "rows": [
+       [
+        "Replace or overlay",
+        "Save the new song and mark it suppressed only for replace. Start at sample zero, clear hold and any previous fade, and set both levels to unity."
+       ],
+       [
+        "Repeated playing row",
+        "For the same slot and absolute audio offset, keep position and the original cue if playback has not ended, no fade is running and the frame level is 32. Still apply the new row’s delivery bit."
+       ],
+       [
+        "Leave or block",
+        "Only a song replaces the cue. Save its actual suppression bit. A sound effect leaves the cue alone."
+       ],
+       [
+        "Release",
+        "Stop the recording and remember this command as a live native song."
+       ],
+       [
+        "Stop row or stop verb",
+        "Stop the recording and forget the cue."
+       ],
+       [
+        "One-shot or finite stream ends",
+        "Retire the cue if it still names that song. A switch cannot restart it."
+       ],
+       [
+        "Fade out or master fade",
+        "Retire the cue at silence. Fade and keep looping retains the cue even at zero."
+       ],
+       [
+        "Original playing native audio alone",
+        "If any healthy slot maps a game control to stop, fade out or master fade, retire the native cue immediately. Forward the control."
+       ],
+       [
+        "Host injection",
+        "Never dispatch it as a game command. Replay marks the cue native. A native stop followed by a replacement marks it suppressed."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "A zero start and end mean play once, with zero wraps. Otherwise require start < end ≤ length. A wrap count of zero loops indefinitely. Counts 1–3 specify that many wraps before playing through to the end. Length and loop positions must be multiples of 18 for mono or 36 for stereo.",
+      "Worked row for command 0x0023. With I = 1 and A = 2, read 00 80 00 00 24 00 00 7F 00 00 00 7F 00 00 00 01 at file offset 0x4230. This replaces the native song with one 36-byte stereo block at 0x8000, at 48000 Hz and unity gain. Changing the last byte to 03 sets stop on a play row and must reject the file."
+     ],
+     "anchor": "extent",
+     "heading": "Audio extent and flags",
+     "paragraphs": [
+      "All lengths and loop positions count encoded bytes. Test the end address with a wide sum. Reject an out-of-range extent before using it for a read."
+     ],
+     "table": {
+      "columns": [
+       "Word",
+       "Bit layout for a row with audio"
+      ],
+      "rows": [
+       [
+        "0",
+        "Bits 0–27 give the absolute file offset, aligned to 64 bytes and at or beyond the first audio page. Bits 28–31 are zero."
+       ],
+       [
+        "1",
+        "Bits 0–23 give the nonzero stream length. Bits 24–30 give track gain. Bit 31 is zero."
+       ],
+       [
+        "2",
+        "Bits 0–23 give the loop start relative to the stream. Bits 24–30 give row gain. Bit 31 is zero."
+       ],
+       [
+        "3",
+        "Bits 0–23 give the exclusive loop end. Bits 24 and 25 are suppress and stop. Bits 26–27 select the rate, bit 28 enables crossfade, bit 29 selects mono, bits 30–31 count wraps."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "Decoder check. With rate code 0 and fresh history, the bytes 00 10 1F give scale 16 and residuals +1 and −1. The first two output samples are 16 and 12."
+     ],
+     "anchor": "decoder",
+     "heading": "ADX decoder",
+     "paragraphs": [
+      "Each block produces 32 samples per channel. Stereo stores an 18-byte left block followed by an 18-byte right block. Mono duplicates one decoded channel. In each block the first two bytes are an unsigned big-endian scale. Use the scale as stored. Encoders must keep its high bit clear. The next 16 bytes hold signed four-bit residuals, high nibble first.",
+      "Start each channel with h1 = h2 = 0. For residual d, form p = (a × h1 + b × h2) >> 12 with a signed arithmetic shift. The output y is p + d × scale clipped to −32768…32767. Then set h2 to the old h1 and h1 to y. Use independent histories for left and right."
+     ],
+     "table": {
+      "columns": [
+       "Rate code",
+       "Hz",
+       "a",
+       "b"
+      ],
+      "rows": [
+       [
+        "0",
+        "48000",
+        "7400",
+        "−3343"
+       ],
+       [
+        "1",
+        "44100",
+        "7334",
+        "−3283"
+       ],
+       [
+        "2",
+        "32000",
+        "7034",
+        "−3020"
+       ],
+       [
+        "3",
+        "37800",
+        "7200",
+        "−3164"
+       ]
+      ]
+     }
+    },
+    {
+     "anchor": "mix",
+     "heading": "Looping and mixing",
+     "paragraphs": [
+      "Save both predictor histories immediately before the first sample at loop start. Restore them on each wrap. A crossfade requires stereo and a header window of 7200 source samples per channel. With start, end and length in encoded bytes, require end − start > 8100 and length − end ≥ 8100. The window occupies 225 stereo blocks of 36 bytes each. A longer outro is legal.",
+      "At a wrap, decode the continuation with the end history and the loop head with the saved start history. For k from 0 to N − 1, with N = 7200, let θ = (k + 0.5) × π / (2N). Use at least 16 unsigned bits for each weight. Round 32768 × cos θ and 32768 × sin θ to the nearest integers. Multiply tail and head by those weights respectively. Add 16384, shift the sum right by 15 and clip to signed 16 bits. Continue at loop start + N samples with the head decoder’s history. This preserves the loop period. Blend only on a wrap. Once the requested number of wraps has occurred, decode through the exclusive loop end without wrapping or blending and play the entire outro to length. For example, start = 36, end = 8208, length = 16380 and one wrap produce (16380 + 8208 − 36) / 36 × 32 = 21824 stereo sample pairs.",
+      "For a sample comparison, take the signed stereo decoder output after loop blending, before rate conversion or gain. The FPGA consumes it at the source rate. The desktop reference converts to output rate O. Initialize phase, previous and current to zero. For each output pair add the source rate to phase. While phase ≥ O, subtract O, copy current to previous and decode the next pair into current. Stop if this asks for a sample past the stream. At equal rates use current. Otherwise compute (previous × (O − phase) + current × phase) / O per channel, truncating the final quotient toward zero.",
+      "Use wide signed intermediates. All right shifts are arithmetic and round down. Let G = floor(track × row × 16384 / 16129). Both gains at 127 give unity. After rate conversion, form x = (sample × G) >> 14, then y = (x × applied level) >> 15. For volume steps 0–3 multiply y by 256, 320, 384 or 192 respectively and shift right 8. This is 100%, 125%, 150% or 75%. At 125%, −1 gives −2. Clip the recording to signed 16 bits, add the unmodified native sample and clip again."
+     ]
+    },
+    {
+     "after": [
+      "The frame level runs from 0 to 32. Fade out and master fade stop playback at silence. Verb 4 holds the final level, taking the separate argument byte clamped to 32 for law 1 and zero otherwise. Restore takes eight frames. For elapsed frame t of T, use start + floor((target − start) × t / T). A zero duration takes effect immediately. A new fade or restore replaces any running ramp and starts from the current frame level. A stop resets the frame level to 32.",
+      "Before multiplying each output sample, move the applied level toward frame level × 1024 by at most 32. A fresh start sets the applied level to 32768 immediately. Stop cuts output immediately. Host pause and game hold both silence the recording and freeze the sample position and applied level. Pause suspends the frame fade. Hold lets the frame fade advance, including a stop at silence. On resume glide toward the current target."
+     ],
+     "anchor": "controls",
+     "heading": "Controls and fades",
+     "paragraphs": [
+      "At or above the control boundary, forward the command and apply its verb to the playing recording. Verbs are 0 no action, 2 stop, 3 fade out, 4 fade and keep looping, 5 restore, 6 master fade, 7 resume and 15 hold. Unlisted controls pass through. Use the applied slot’s map unless a previous slot is still playing through a deferred switch. In that case keep using the playing slot’s map, even after selecting Original. Hold and resume set and clear the same state as the hold byte.",
+      "Take arguments only from this command’s saved game writes. An absent or unwritten byte contributes zero. When the argument low offset exists, D = max(1, 256 × high + low). Otherwise D = 1. Use the separate argument byte only for the target level. Division in the table rounds down."
+     ],
+     "table": {
+      "columns": [
+       "Law",
+       "Duration in video frames"
+      ],
+      "rows": [
+       [
+        "0",
+        "No timed fade. Required for CPS-1."
+       ],
+       [
+        "1",
+        "c1 / D"
+       ],
+       [
+        "2",
+        "max(1, c1 / D) × c2"
+       ],
+       [
+        "3",
+        "c2 + c1 / D"
+       ],
+       [
+        "4",
+        "c1, which must be nonzero."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "If an index or audio read fails during play, never undo a suppression decision. For example, the first page of a replacement may fail after the game handshake has been blocked. Remove that slot, stop its stream and replay the blocked record once at idle if replay is enabled. Other healthy slots remain available. A failure during initial admission simply leaves a hole."
+     ],
+     "anchor": "switching",
+     "heading": "Live switching",
+     "paragraphs": [
+      "Queue a selection for the next frame. The selected key is the accepted request. The applied key follows it immediately unless paused or held. The effective key is the applied key if healthy, otherwise Original. An unchanged effective key does nothing. With no live cue, stop the recording and wait for the next song.",
+      "For a live cue, look up the same command in the new slot. A playable row starts from the beginning, including for a one-shot. Switching from a native cue to replace first requires the destination’s native stop. Stop the old recording and wait for an idle interface. With no stop defined, wait for the next song. An overlay needs no native stop. Switching to Original or a nonplaying row stops the recording. Replay a suppressed cue using the departing slot’s replay mode, if enabled.",
+      "For a native stop on QSound, write only command high if present, command low and then pending. For the latch, present the stop byte. Start the replacement as soon as the stop is posted. Keep injected writes visible to the sound CPU. Do not add them to the game record. Retry a waiting injection when the mailbox becomes idle, on resume and at frame boundaries."
+     ],
+     "table": {
+      "columns": [
+       "Event",
+       "Required behavior"
+      ],
+      "rows": [
+       [
+        "QSound replay",
+        "Wait for ready and no partially written game record. Restore only offsets written by the game, including counters, in order of last write. Write pending to the handshake last. Update shared RAM so the sound CPU sees the writes."
+       ],
+       [
+        "Latch replay",
+        "Idle means the game latch holds its idle value and no presentation is active. Present the injected byte for the configured number of frame ticks, using one tick for a native stop if the length is zero. A changed game write ends presentation immediately. An unchanged rewrite leaves it intact."
+       ],
+       [
+        "New command",
+        "Cancel any pending replay or native stop before dispatching the new command."
+       ],
+       [
+        "Pause or hold",
+        "Defer switches and injections until both pause and hold are clear. A QSound hold byte is an odd offset below 0x2000 from the family default base, outside the record. Forward the game write. Nonzero holds, zero resumes. Apply the waiting switch after handling the resume write."
+       ],
+       [
+        "Fade in progress",
+        "Change selection but let the previous recording continue through a fade or a held level. Its control map stays in effect. The next song stops it before using the new choice."
+       ],
+       [
+        "Read failure",
+        "Remove the failed slot until reset or relaunch. If selected, fall back to Original. Even on the first read, preserve the original commit decision and use normal replay rules."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "Read SEQ before and after the status words. Use the snapshot only when both reads give the same nonzero even value. Each changed snapshot advances SEQ by two, wrapping past zero to 2. A new snapshot invalidates the query result.",
+      "Latch the last SELECT before the next video tick. A host menu request wins over all game requests in that interval. Check game keys against the published AVAILABLE mask. An invalid request leaves the choice unchanged and sets STATUS bit 2 until the next accepted selection. QUERY latches QUERY_CUE immediately and never starts playback. Return RESULT 0 if a request is queued or selected differs from applied, even when the published PENDING still says idle. Otherwise return 3 for replace or overlay on the effective slot and 2 for all other cases.",
+      "Example with slots 1 and 3 installed. AVAILABLE reads 0x0000 then 0x000B. Selecting key 2 fails and leaves ACTIVE unchanged. Selecting key 3 succeeds. If all device files are missing on a configured launcher, the port remains present, with AVAILABLE = 1 and STATUS = 0x0011 when ready."
+     ],
+     "anchor": "registers",
+     "heading": "68000 control port",
+     "paragraphs": [
+      "A nonzero launcher profile enables discovery once per reset. Use aligned 16-bit data cycles (function code 1 or 5) at 0xFF0000. Preserve the work RAM word before probing and restore it afterwards. Write 0x4350, write 0x2B3F, read 0x4155, then read 0x4421. A mismatched access to that word interrupts the sequence. The detector disarms after one successful exchange until reset. Only the complete response opens the port. On a machine without the device the reads return ordinary RAM. Both probe writes still reach work RAM. The two successful reads override the RAM data. A new 0x4350 word write can start a fresh sequence until discovery completes.",
+      "The port occupies 0x680000–0x68001F. Before discovery, word reads return 0xFFFF and writes have no effect. Byte reads return 0xFF and byte writes have no effect. The table gives hexadecimal byte offsets from the port base. After discovery, unassigned reads return zero."
+     ],
+     "table": {
+      "columns": [
+       "Offset",
+       "Register",
+       "Word access"
+      ],
+      "rows": [
+       [
+        "00",
+        "ID",
+        "Read 0x4350."
+       ],
+       [
+        "02",
+        "VERSION",
+        "Read 0x0101."
+       ],
+       [
+        "04",
+        "CAPS",
+        "Bits 0–2 are set when the launcher defines slots. They indicate selection, live switching and cue queries. Bit 3 indicates a healthy companion."
+       ],
+       [
+        "06",
+        "PROFILE",
+        "Read the launcher profile. Check this before interpreting keys."
+       ],
+       [
+        "08",
+        "SEQ",
+        "Read the publication sequence. Zero means no snapshot yet."
+       ],
+       [
+        "0A, 0C",
+        "AVAILABLE",
+        "Read a 32-bit mask, high word first. Bit 0 is Original. Each other set bit identifies a healthy device slot."
+       ],
+       [
+        "0E",
+        "ACTIVE",
+        "Read the applied key."
+       ],
+       [
+        "10",
+        "PENDING",
+        "Read the requested key or 0xFFFF when idle."
+       ],
+       [
+        "12",
+        "STATUS",
+        "Read bit 0 ready, bit 1 busy, bit 2 last selection failed, bit 3 media lost since reset, bit 4 no healthy device slot."
+       ],
+       [
+        "14",
+        "SELECT",
+        "Write a key from 0 to 31. The requested bit must be set in AVAILABLE."
+       ],
+       [
+        "16",
+        "QUERY",
+        "Write a 16-bit command to test against the applied slot."
+       ],
+       [
+        "18",
+        "QUERY_CUE",
+        "Read the last command queried."
+       ],
+       [
+        "1A",
+        "RESULT",
+        "Read 0 for pending or stale, 2 for no playable row or 3 for replace or overlay."
+       ]
+      ]
+     }
+    },
+    {
+     "anchor": "frames",
+     "heading": "Frame order and register reads",
+     "paragraphs": [
+      "Publish an initial snapshot when ready. At the start of vertical blank (falling LVBL on the reference cores), process the queued selection first. Record any media loss and decrement the latch presentation count, ending it at zero. Unless paused, advance the frame fade, retire an ended stream when unheld and retry waiting injections. Publish the resulting status last. A tick decrements even a latch presentation posted during that tick’s selection step.",
+      "Publish CAPS, AVAILABLE, ACTIVE, PENDING and STATUS together only if they change. ACTIVE reports the effective key. PENDING reports an accepted but deferred selection, otherwise a queued key or 0xFFFF. Busy follows PENDING. A publication clears RESULT to zero. QUERY itself never advances SEQ. Read QUERY_CUE and RESULT between matching SEQ reads and retry after a frame on result zero. Start SEQ at 2 for the first published snapshot, with QUERY_CUE and RESULT zero. SELECT alone does not clear the last query. Read a new result only after issuing QUERY.",
+      "Example in hexadecimal with the two testqa device files and a fresh desktop session. Probe the port, then write QUERY 1 just before each of the first three reads. The last three rows read without querying again."
+     ],
+     "table": {
+      "columns": [
+       "Read point",
+       "SEQ",
+       "ACTIVE",
+       "PENDING",
+       "STATUS",
+       "RESULT"
+      ],
+      "rows": [
+       [
+        "Original",
+        "2",
+        "0",
+        "FFFF",
+        "1",
+        "2"
+       ],
+       [
+        "SELECT 1, before tick",
+        "2",
+        "0",
+        "FFFF",
+        "1",
+        "0"
+       ],
+       [
+        "After tick",
+        "4",
+        "1",
+        "FFFF",
+        "1",
+        "3"
+       ],
+       [
+        "Play 1, set hold, SELECT 2, tick",
+        "6",
+        "1",
+        "2",
+        "3",
+        "0"
+       ],
+       [
+        "Clear hold before tick",
+        "6",
+        "1",
+        "2",
+        "3",
+        "0"
+       ],
+       [
+        "Next tick",
+        "8",
+        "2",
+        "FFFF",
+        "1",
+        "0"
+       ]
+      ]
+     }
+    },
+    {
+     "anchor": "hosts",
+     "heading": "MiSTer boot and media timing",
+     "paragraphs": [
+      "After a valid descriptor and image bind, hold game execution until native hardware is ready and slot admission finishes. Allow requested disks to mount. Start admission when all requested slots have appeared or the mount wait expires. Always try the lowest mounted, requested slot still untested. Check its header and index before accepting its actions. Include arrivals while admitting other slots. Close the list when no eligible slot remains. Ignore later mounts until relaunch. Release the game even with no admitted slots.",
+      "Enable interception only after admission. Before the first video tick a normal launcher uses Original. Queue the starting key for that tick. A healthy automatic companion uses key 1 immediately and ignores the saved choice on launch. If it is absent use Original. A first command follows the key effective at its commit, even during a storage delay. Gate on the commit cycle, allow the replacement channel to remain silent during prefill, then start at sample zero. Never stall native audio for prefill.",
+      "MiSTer uses the slot numbers in the MRA. For a normal launcher at the first frame, select a saved Original or a saved healthy slot. Otherwise select the lowest healthy slot, falling back to Original. Status bits 73–71 store the key. Bit 74 marks a saved choice, including Original. Accept an earlier nonzero saved key even with bit 74 clear. Only the host menu writes these bits.",
+      "The reference MiSTer design allows 192,000,000 clocks for mounts after native readiness and 768,000,000 clocks for an outstanding disk read (2 and 8 seconds at 96 MHz). A delayed reply still belongs to the current request. A timeout on this shared untagged transport invalidates all slots. During boot start with no media. During play fall back to Original and report media loss. Drain any late reply before reusing the channel. Independent transports can isolate a failed slot."
+     ],
+     "table": {
+      "columns": [
+       "Two requested slots, saved key 2",
+       "At admission close",
+       "After the first tick"
+      ],
+      "rows": [
+       [
+        "Only slot 2 mounts at 1.5 s",
+        "Wait until 2 s, validate slot 2 and release. Original is active.",
+        "AVAILABLE = 0x0005, ACTIVE = 2. A replace row now blocks its commit."
+       ],
+       [
+        "Neither mounts",
+        "Release after the mount wait. Keep the configured port.",
+        "AVAILABLE = 1, ACTIVE = 0, STATUS = 0x0011. Forward all sound writes."
+       ],
+       [
+        "Slot 2 appears after the list closes empty",
+        "Leave the slot absent.",
+        "Remain on Original until relaunch."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "An empty directory gives testqa no device. A valid 4096-byte header from qs1.cpk with the rest of the file missing establishes profile 0x5401. Size validation then fails, so the port is present with AVAILABLE = 1 and STATUS = 0x0011.",
+      "Default to Original and persist choices by recording ID. A healthy automatic companion starts at key 1. Key 0 turns it off. For example, with the complete catalog hsf2ex uses profile 0x4801, three device slots and nine host choices. AVAILABLE is 0x000F and Ultra is key 2. For hsf2 the desktop catalog places Ultra at key 3."
+     ],
+     "anchor": "desktop",
+     "heading": "Desktop discovery and admission",
+     "paragraphs": [
+      "Scan loose .cpk files in soundtracks/ for the exact running set. Derive one launcher from headers before admitting any file. File names and directory order have no priority. Preserve assigned positions through admission.",
+      "Profile-zero recordings can span several MiSTer menus. On desktop, list them by the top-level JSON integer order (1–65535), then recording ID. The order field must occur exactly once and contain decimal digits in a valid UTF-8 JSON object, with at most 64 levels of nesting. Entries without a valid order follow by key, then ID. Invalid JSON or an invalid order field removes the sort hint only. Binary directory and CRC checks still apply."
+     ],
+     "table": {
+      "columns": [
+       "Step",
+       "Desktop rule"
+      ],
+      "rows": [
+       [
+        "1. Collect claims",
+        "Read exactly the first 4096 bytes. Require CP2A magic, CPS3 magic and locator CRC, a valid CPMD prefix and binary directory, and a matching set. Take the recording ID, companion flag and mailbox from the header and the key and profile from that set’s target."
+       ],
+       [
+        "2. Resolve device slots",
+        "If any claim has a nonzero profile, reserve profile-zero claims for step 4. Group device claims by key and discard every claimant to a repeated key. Use the lowest surviving key’s profile and mailbox. Discard conflicts. Keep holes through the highest surviving key. With no survivor, expose no launcher."
+       ],
+       [
+        "3. Catalog only",
+        "If all claims have profile zero, discard all copies of duplicate recording IDs, sort as above and keep only claims matching the first mailbox. Assign slots 1–31 in that order, ignoring the original target keys. There is no control port."
+       ],
+       [
+        "4. Append host choices",
+        "With device claims, sort the remaining profile-zero claims as above. Reject all copies of repeated extra IDs, recordings already claimed by a device slot, mailbox mismatches, companions and any extra beside an automatic launcher. Append after the highest device key through slot 31. Never fill holes. Exclude extras from AVAILABLE and report 0xFFFE for ACTIVE or PENDING when it denotes an extra."
+       ],
+       [
+        "5. Bind the board",
+        "Infer family from the chosen mailbox range. If it does not match the machine, discard the launcher. Without a launcher, leave the probe word as normal work RAM."
+       ],
+       [
+        "6. Admit files",
+        "Run the full header, binding and index checks for each assigned slot. Match the device key only on device slots. Catalog-only and appended entries must have profile zero. Rejected files leave holes. Keep a derived nonzero profile even if all files fail admission."
+       ]
+      ]
+     }
+    },
+    {
+     "anchor": "reset",
+     "heading": "Reset and save states",
+     "paragraphs": [
+      "A machine reset clears media loss, restores previously admitted slots, closes the port and rearms discovery. Retain the selection when valid. A new launch rereads the files and checks them again. Initialize command capture, cue, playback and status as on launch. Reapply a retained choice on the first tick. If it is unavailable, use the normal start rule.",
+      "A save state should restore the command bytes and write order, pending injection, live cue, selected and playing slots, device snapshot, fade, stream position, predictor histories and sample phase. Include both histories during a crossfade. A save after a start and before the first audio callback must still start at the first sample on restore. If the installed recordings differ, discard the old stream state. Match recordings by identity and content before resuming. If they differ, initialize playback from the installed set and wait for the next song."
+     ]
+    },
+    {
+     "anchor": "conformance",
+     "attachment": {
+      "label": "CPS+ Audio 2.0 conformance suite · 19 cases",
+      "sha256": "6f7d76c557a62c0179e77a52393e90df94e86498cf31874e0af932e28bc2960a",
+      "size": 116145,
+      "zipname": "cps-plus-audio-2.0-tests.zip"
+     },
+     "heading": "Conformance tests",
+     "paragraphs": [
+      "Use the synthetic recordings, launcher bytes and ordered traces to test a new implementation. Start with the two Original-to-pack cases, then try the latch, register, mount and read-failure cases. Compare the complete finite-loop output before rate conversion. The desktop test also checks interpolation and signed volume rounding.",
+      "Extract the archive and run python3 check.py to verify its contents. Drive your implementation with tests.json, then run python3 check.py --actual captures to compare your output with the expected traces and signed stereo PCM. README.txt defines the event format and how to run a single case. The comparator uses only the Python standard library.",
+      "The archive has 16 event traces and three audio comparisons. For the first-tick test, mount both files and save slot 1. Before the first tick, issue song 1 and acknowledge it. The game commit reaches the native driver. The first tick then posts the native stop and starts slot 1."
+     ]
+    },
+    {
+     "anchor": "source",
+     "heading": "Reference implementation",
+     "links": [
+      {
+       "label": "Launcher and image checks",
+       "url": "https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_launch20.sv"
+      },
+      {
+       "label": "Pack validation",
+       "url": "https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_pack_admit.sv"
+      },
+      {
+       "label": "Command sequencing and replay",
+       "url": "https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_contract.sv"
+      },
+      {
+       "label": "68000 control port",
+       "url": "https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_audio1x.sv"
+      },
+      {
+       "label": "ADX playback and loop handling",
+       "url": "https://github.com/strygo/jtcores/blob/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl/cps_slot_player.sv"
+      },
+      {
+       "label": "Complete CPS+ hardware implementation",
+       "url": "https://github.com/strygo/jtcores/tree/42da1f4a03d992aa04be1db4ae55b786546330b7/modules/cpsplus/hdl"
+      }
+     ],
+     "paragraphs": [
+      "The MiSTer sources below are pinned to the CPS+ 2.0 core revision 42da1f4a. The command sequencer and the bus interface can be read independently of the audio decoder. For a software reader, the kit includes the Python launcher and pack checks in builder/pack/contract.py and the CP2A field definitions in builder/pack/format.py."
+     ]
+    }
+   ],
+   "slug": "cps-plus-audio",
+   "subtitle": "Soundtrack playback specification for CPS+ 2.0",
+   "summary": "How an emulator or FPGA core reads a recording, follows the game’s sound commands and switches music while the native sound hardware keeps running.",
+   "title": "CPS+ Audio"
   },
   {
    "intro": [
@@ -5925,12 +6774,12 @@
  "projects": [
   {
    "changes": [
-    "Arranged music pauses and resumes from the same position in Alpha/Zero EX, Alpha/Zero 2 EX and Super Street Fighter II EX.",
-    "Music stops at the credit screen in the Super Street Fighter II family, and when leaving attract mode with Start in Alpha/Zero 2 EX Console mode. Super Street Fighter II EX uses the ST select theme in Training and Versus and stops it at the VS screen.",
-    "Adds the PC Engine CD soundtrack for the original arcade Strider. The PlayStation soundtrack now stops when the arcade Time Over cue begins.",
-    "Adds the 3DO and FM Towns soundtracks throughout the Super Street Fighter II family.",
-    "Adds Final Fight EX CPS2 soundtracks for USA, Japan and the English restoration, including voiced scenes and the Time Attack theme.",
-    "Updates the companion launchers for Alpha/Zero EX, Alpha/Zero 2 EX, Super Street Fighter II EX, Alpha 2 Gold/Dash and Grand Master Challenge."
+    "Switch between the soundtracks you built and the original arcade music without reloading. Most games have one MRA. Super Street Fighter II, Turbo and Hyper each have three to fit all twelve soundtracks.",
+    "Convert most 1.8 packs directly from games/CPS+ with python3 apply.py --from-packs. Rebuild the corrected Super Street Fighter II 3DO and FM Towns soundtracks from their discs.",
+    "Soundtracks are leveled to the arcade music's own loudness, and a new Pack Volume setting (75, 100, 125 or 150 percent) adjusts them per game.",
+    "Play Super Street Fighter II, Turbo and Hyper with the new Arrange (Ultra) recording. Build it from the Switch game. The 1.8 USF2 Remix pack cannot supply it.",
+    "The new CPS-1, CPS-1.5 and CPS-2 cores require MiSTer Main 20261203 or later for soundtrack playback. Older versions of Main start the games without the soundtracks.",
+    "Keep the 1.8 MRAs and packs for Alpha/Zero EX, Alpha/Zero 2 EX, Alpha 2 Gold/Dash, Grand Master Challenge, Super Street Fighter II EX and Final Fight EX. They work on the 2.0 cores until those games get their own updated kits."
    ],
    "coverage": [
     {
@@ -5967,17 +6816,7 @@
        "soundtrack": "Double Impact remix"
       }
      ],
-     "sets": "ffightu, ffightj, ffightus01, ffightjs01"
-    },
-    {
-     "game": "Final Fight EX CPS2",
-     "packs": [
-      {
-       "disc": "Final Fight CD",
-       "soundtrack": "Sega CD arrange with voiced scenes and Time Attack (USA, Japan and English restoration)"
-      }
-     ],
-     "sets": "ffex2u, ffex2j, ffex2r"
+     "sets": "ffightu, ffightj"
     },
     {
      "also": "a CPS2 conversion of Final Fight, distributed by Arcade Offset",
@@ -6053,7 +6892,7 @@
       },
       {
        "disc": "Ultra Street Fighter II: The Final Challengers",
-       "soundtrack": "Ultra Street Fighter II remix"
+       "soundtrack": "Ultra Street Fighter II arrange"
       },
       {
        "disc": "Super Street Fighter II Turbo (3DO)",
@@ -6108,7 +6947,7 @@
        "soundtrack": "Saturn arrange"
       }
      ],
-     "sets": "sfau, sfzj, sfza, sfaexu, sfzexj, sfzexa"
+     "sets": "sfau, sfzj, sfza"
     },
     {
      "also": "Street Fighter Zero 2 in Japan and Asia",
@@ -6123,18 +6962,17 @@
        "soundtrack": "SNES soundtrack"
       }
      ],
-     "sets": "sfa2u, sfz2j, sfz2a, sfa2ex, sfz2ex"
+     "sets": "sfa2u, sfz2j, sfz2a"
     },
     {
-     "also": "Zero 2 Alpha and Zero 2 Dash",
-     "game": "Street Fighter Alpha 2 Gold",
+     "game": "Street Fighter Zero 2 Alpha",
      "packs": [
       {
        "disc": "Street Fighter Zero 2′ or SF Collection Disc 2",
        "soundtrack": "Saturn extended arrange"
       }
      ],
-     "sets": "sfa2g, sfz2al, sfz2alj, sfz2d, sfz2da, sfa2d"
+     "sets": "sfz2al, sfz2alj"
     },
     {
      "game": "Street Fighter II': Champion Edition",
@@ -6245,7 +7083,7 @@
       },
       {
        "disc": "Ultra Street Fighter II: The Final Challengers",
-       "soundtrack": "Ultra Street Fighter II remix"
+       "soundtrack": "Ultra Street Fighter II arrange"
       },
       {
        "disc": "Super Street Fighter II Turbo (3DO)",
@@ -6300,7 +7138,7 @@
       },
       {
        "disc": "Ultra Street Fighter II: The Final Challengers",
-       "soundtrack": "Ultra Street Fighter II remix"
+       "soundtrack": "Ultra Street Fighter II arrange"
       },
       {
        "disc": "Super Street Fighter II Turbo (3DO)",
@@ -6311,7 +7149,7 @@
        "soundtrack": "FM Towns soundtrack"
       }
      ],
-     "sets": "ssf2tu, ssf2ta, ssf2xj, ssf2tgmc, ssf2tuc, ssf2xuc"
+     "sets": "ssf2tu, ssf2ta, ssf2xj"
     },
     {
      "also": "Area 88 in Japan",
@@ -6325,25 +7163,26 @@
      "sets": "unsquad, area88"
     }
    ],
-   "coverage_intro": "Every soundtrack is built from one disc, one set of disks, or one album you own. Where a disc came out in several regions, the ones listed below all produce the same pack.",
-   "date": "2026-11-06",
+   "coverage_intro": "Every soundtrack is built from one disc, one set of disks, or one album you own. The list below identifies supported regional releases. Some regions produce different verified recordings.",
+   "date": "2026-12-20",
    "description": [
-    "From Final Fight CD onward, Capcom kept sending its arcade soundtracks back to the studio. Every CD-based home port got a full re-recording of the music, the 'arrange' versions, produced by the original composers' teams. For thirty years those recordings stayed locked to the home versions. CPS+ puts them where they always belonged, under the arcade games themselves.",
-    "On a MiSTer, the real CPS-1 or CPS-2 hardware logic runs the game while the CD-era soundtrack plays the music, started, looped and faded by the game itself, exactly the way Capcom's own console releases timed it. Hit sounds, voices and the announcer stay pure arcade. It sounds like the arcade machine grew a CD drive.",
-    "Super Street Fighter II, Super Street Fighter II Turbo and Hyper Street Fighter II each have twelve soundtracks, including the Anniversary Edition arrange, Ultra Street Fighter II remix, 3DO, FM Towns, X68000 and MS-DOS scores."
+    "CPS+ lets you play the arcade games with music from their home releases. Try Final Fight with the Sega CD score, listen to Strider on PlayStation or PC Engine, or switch back to the original arcade music while you play.",
+    "The game still cues the music on MiSTer. Punches, voices and the announcer come from the arcade sound hardware.",
+    "Super Street Fighter II, Super Street Fighter II Turbo and Hyper Street Fighter II each have twelve soundtracks across three MRAs, including the Anniversary Edition arrange, the Ultra Street Fighter II score, 3DO, FM Towns, X68000 and MS-DOS scores."
    ],
    "download_notes": [
-    "The download is tools: the MRAs, the three CPS+ cores with their GPL-3.0 source, and the pack builder. It makes the packs on your machine from discs, disks and albums you own, naming anything it skips for want of a disc. It also assembles out/mister/ for you, holding the cores, your packs, and only the MRAs those packs can load, so nothing on the card fails to start.",
-    "Companion MRAs add CPS+ music to Alpha/Zero EX, Alpha/Zero 2 EX, Alpha 2 Gold/Dash, Grand Master Challenge, Super Street Fighter II EX and both Final Fight EX versions. Build the arcade sets with their own game kits first. Final Fight 30th Anniversary CPS2 Edition uses the conversion distributed by Arcade Offset.",
+    "The download includes the MRAs, the three CPS+ cores, a link to their GPL-3.0 source and the soundtrack builder. It makes the soundtracks on your machine from discs, disks and albums you own, naming anything it skips for want of a disc. It writes out/mister/ for you, holding the cores, your soundtracks and the MRAs of the games they serve.",
+    "The EX, Gold/Dash and Grand Master Challenge updates will come separately. Keep their 1.8 MRAs and packs for now.",
+    "Final Fight 30th Anniversary CPS2 Edition uses the conversion distributed by Arcade Offset, as its own ffightae_cps2 set.",
     "The Captain Commando MRAs change one instruction in the game, so the Stage 3 boss fight keeps its music when Yamato splits apart. Nothing else in the game differs."
    ],
    "faq": [
     {
      "a": [
-      "For guided builds, use Python 3.12 on an Apple Silicon Mac or x64 Python 3.13 on Windows. Run apply.py; required numerical packages, FFmpeg and supported prebuilt helpers are prepared privately. Those helper paths need no compiler. Some recording paths still need MAME and your own BIOS files, as described below. The readme retains advanced command-line examples and manual setup options.",
+      "For guided builds, use Python 3.12 on an Apple Silicon Mac or x64 Python 3.13 on Windows. Run apply.py; the numerical packages, FFmpeg and supported prebuilt helpers are prepared privately, and those helper paths need no compiler. Elsewhere, Python 3.11 or newer with numpy (and SciPy for Strider PC Engine and Super Street Fighter II MS-DOS FM) works from the command line. Some recording paths still need MAME and your own BIOS files, as described below.",
       "Nothing is installed on the MiSTer itself. The kit is plain files copied to the SD card, and a stock MiSTer runs them as-is."
      ],
-     "q": "What do I need installed to build the packs?"
+     "q": "What do I need installed to build the soundtracks?"
     },
     {
      "a": [
@@ -6354,38 +7193,38 @@
     },
     {
      "a": [
-      "It almost always means the disc isn't one of the supported releases listed above, or the rip is damaged. Check which release you have, re-rip if in doubt, and run make_packs.py again. A nonstandard ffmpeg build can also encode slightly differently; the stock Homebrew or distro ffmpeg matches the published hashes.",
-      "The builder won't stage a pack that fails, so a bad rip can't reach your SD card. There's a --no-verify flag if you want one anyway."
+      "It almost always means the disc isn't one of the supported releases listed above, or the rip is damaged. Check which release you have, re-rip if in doubt, and run the builder again; --check-inputs shows which tracks of an album or CD rip differ. A nonstandard ffmpeg build can also encode slightly differently; the stock Homebrew or distro ffmpeg matches.",
+      "The builder installs only a soundtrack that matches the accepted one, so a bad rip can't reach your SD card."
      ],
-     "q": "A pack failed hash verification. What now?"
+     "q": "A soundtrack failed verification. What now?"
     },
     {
      "a": [
       "The X68000 ports of Ghouls'n Ghosts, Street Fighter II' Champion Edition and Super Street Fighter II shipped their music as MIDI, meant for a Roland SC-55 on the desk next to the computer. There is no recording to copy, so the kit renders one on your machine, the same way the published packs were made: your disk images, your SC-55 ROM set, and a cycle-accurate SC-55 emulator built from source at a pinned revision.",
-      "The supported prebuilt renderers are downloaded and verified privately, so no compiler is needed for those paths. Rendering can take ten minutes to an hour per game. The finished pack is checked against its published hash. The kit's X68000.md covers the required disk images, instrument firmware and advanced source-build options.",
-      "If a renderer produces different audio, the builder stops at the pack hash check rather than staging it.",
-      "The Super Street Fighter II FM soundtrack is the other half of that port's music: what the X68000's own FM chip played. The kit records it by booting your disk images in MAME, opening the game's music test and playing each of its songs. It needs the same disk images, MAME, and MAME's x68000 BIOS set (x68000.zip), but no SC-55 ROMs. A few GB of disk and under an hour; the result is hash-checked like the rest. The kit's X68000.md has the details."
+      "The supported prebuilt renderers are downloaded and verified privately, so no compiler is needed for those paths. Rendering can take ten minutes to an hour per game. The finished soundtrack is checked against the accepted one. The kit's X68000.md covers the required disk images, instrument firmware and advanced source-build options.",
+      "If a renderer produces different audio, the builder stops at that check rather than installing it.",
+      "The Super Street Fighter II FM soundtrack is the other half of that port's music: what the X68000's own FM chip played. The kit records it by booting your disk images in MAME, opening the game's music test and playing each of its songs. It needs the same disk images, MAME, and MAME's x68000 BIOS set (x68000.zip), but no SC-55 ROMs. Allow several GB of free space. Recording time depends on your computer. The kit's X68000.md has the details."
      ],
      "q": "What do the X68000 soundtracks need, and why are they different?"
     },
     {
      "a": [
-      "The PlayStation port's Sound Remix music is sequenced and played by the game's own sound driver through the console's sound chip, so there is no recording on the disc to copy. The kit makes one: MAME boots your disc, walks into the game's sound test, plays the ten performances and records the console's output. The builder then cuts the reviewed performances from that recording and checks each against its published hash.",
+      "The PlayStation port's Sound Remix music is sequenced and played by the game's own sound driver through the console's sound chip, so there is no recording on the disc to copy. The kit makes one: MAME boots your disc, walks into the game's sound test, plays the ten performances and records the console's output. The builder then cuts the reviewed performances from that recording and checks each one.",
       "That means MAME installed (brew install mame on a Mac, your package manager on Linux, the official build on Windows), your Strider (USA) disc as .chd or .cue, and MAME's PlayStation ROM sets, psu.zip and psx_cd.zip, in a folder you point discs.toml at. The recording takes about five minutes. The kit's PSX.md walks through it.",
-      "The pack was verified with MAME 0.288 from Homebrew on a Mac and with the official Windows build. Those two record a few samples a tiny, inaudible step apart, so the kit accepts both and checks each against its own hashes. If your MAME build renders differently, the builder stops at the hash check rather than staging different audio."
+      "Use MAME 0.288 from Homebrew on Apple Silicon or the official x64 Windows release. They record slightly different samples. The builder checks your recording against the verified versions before installing it."
      ],
-     "q": "What does the Strider pack need, and why is it different?"
+     "q": "What does the Strider PlayStation soundtrack need, and why is it different?"
     },
     {
      "a": [
       "Your USA base copy of Ultra Street Fighter II: The Final Challengers for Nintendo Switch, as a supported NSP or XCI, plus your own prod.keys. Updates and other Program content are rejected. The complete required Program is authenticated independently of the outer container. Verified extraction and decoding helpers are prepared privately; the supported prebuilt paths need no compiler.",
-      "The decoder works in fixed point, so every computer, Mac, Windows or Linux, produces the same pack and the builder can check it against one published hash. Plan on about 4 GB of free space while it runs. The kit's SWITCH.md has the details."
+      "The decoder works in fixed point, so every computer, Mac, Windows or Linux, produces the same soundtrack and the builder can check it. Plan on about 4 GB of free space while it runs. The kit's SWITCH.md has the details."
      ],
-     "q": "What does the USF2 Remix pack need?"
+     "q": "What does the Ultra soundtrack need?"
     },
     {
      "a": [
-      "No. The CPS+ cores have their own names and the MRAs live in their own folder, so your existing cores, MRAs and ROMs are untouched. To remove it, delete the _Arcade Patches folder, the three cores and games/CPS+."
+      "No. The CPS+ cores have their own names and the MRAs live in their own folder, so your existing cores, MRAs and ROMs are untouched. To remove it, delete the _Arcade Patches/_Arrangements/_CPS+ folder, the three CPS+ cores, games/soundtracks and games/CPS+."
      ],
      "q": "Will this touch my existing MiSTer setup?"
     },
@@ -6397,82 +7236,51 @@
     },
     {
      "a": [
-      "No. CPS+ is a MiSTer feature: the streaming player lives in the FPGA cores and the pack loads into the MiSTer's DDR memory. Everywhere else the games just play their stock music.",
+      "No. CPS+ is a MiSTer feature: the streaming player lives in the FPGA cores. Everywhere else the games play their stock music.",
       "The companion projects do cover other targets: SFA2 Gold, Final Fight EX, Grand Master Challenge and Super Street Fighter II EX all ship HBMAME sets. See their pages, linked below."
      ],
-     "q": "Do the packs work in MAME or on original arcade hardware?"
+     "q": "Do the soundtracks work in emulators or on original arcade hardware?"
     },
     {
      "a": [
-      "Five packs changed. The four MS-DOS packs (ssf2_dos_cd, ssf2_dos_fm, ssf2_dos_sc55 and ssf2_dos_mt32) keep their names and get corrected music cues, and the Final Fight 30th Anniversary CPS2 Edition pack now stops its music when you insert a coin in the attract mode. Drop the 1.6 kit over your old one and run make_packs.py again. It rebuilds those five, adds the Super Street Fighter II FM pack if discs.toml names the disk images, MAME and the BIOS folder, and every other pack comes out identical, hash for hash.",
-      "On the card, replace the four ssf2_dos_*.zip files and ffightae_cps2_arrange.zip in games/CPS+/, copy the new MRAs, and replace the CPS-2 core with the one in the kit; the CPS-1 and CPS-1.5 cores are unchanged.",
-      "If you use the Super Street Fighter II EX, Alpha 2 Gold or Final Fight EX MRAs, rebuild those sets with their projects' latest kits (EX rc8, Gold rc7, Final Fight EX rc3): the MRAs now expect the new sets."
+      "Not for most soundtracks. Run python3 apply.py --from-packs and point it at the folder holding your 1.8 packs (games/CPS+ on your SD card). It makes each 2.0 soundtrack from its pack and checks it, exactly as a disc build would. The exceptions are new or corrected recordings: build the Ultra soundtrack from the Switch game, and the Super Street Fighter II 3DO and FM Towns soundtracks from their discs.",
+      "The 2.0 MRAs have new names, so they sit beside your 1.8 MRAs, which keep working on the 2.0 cores. Copy out/mister/ to your card. Once you have your 2.0 soundtracks you may delete the 1.8 MRAs of the games this kit covers; keep games/CPS+ and the EX, Gold, Grand Master Challenge and Final Fight EX MRAs until those games' own kits give you 2.0 versions."
      ],
-     "q": "I built the 1.5 packs. Do I need to rebuild them for 1.6?"
-    },
-    {
-     "a": [
-      "Only the four MS-DOS packs: ssf2_dos_cd, ssf2_dos_fm, ssf2_dos_sc55 and ssf2_dos_mt32 keep their names and get corrected music cues. Drop the 1.5 kit over your old one and run make_packs.py again. It rebuilds those four, adds the USF2 Remix pack if discs.toml names the Switch game, and every other pack comes out identical, hash for hash. The three cores are unchanged.",
-      "On the card, replace the four ssf2_dos_*.zip files in games/CPS+/ and copy the new MRAs.",
-      "If you use the Super Street Fighter II EX or Alpha 2 Gold MRAs, rebuild those sets with their projects' latest kits (EX rc3, Gold rc5): the MRAs now expect the new sets."
-     ],
-     "q": "I built the 1.4 packs. Do I need to rebuild them for 1.5?"
-    },
-    {
-     "a": [
-      "Some of them. The Street Fighter II family now shares one pack per soundtrack across all its games: ssf2_arrange replaces ssf2t_arrange and hsf2_arrange, ssf2_cps1 replaces hsf2_cps1, and ssf2_hdremix is HD Remix under its new name. ssf2_x68k_midi changed too. Drop the 1.4 kit over your old one, add any new sources to discs.toml, and run make_packs.py again. It rebuilds those, adds whatever new packs your sources allow, and every other pack comes out identical, hash for hash. The three cores are unchanged.",
-      "On the card, delete the old hsf2_arrange, hsf2_cps1, ssf2t_arrange and ssf2t_hdremix packs from games/CPS+/, and the old MRAs named ‘Hyper Street Fighter II (World)’ and ‘Super Street Fighter II EX The Ultimate Championship’. The new ones replace them.",
-      "If you use the Super Street Fighter II EX or Alpha 2 Gold MRAs, rebuild those sets with their projects' latest kits (EX rc2, Gold rc4): the MRAs now expect the new sets."
-     ],
-     "q": "I built the 1.3b packs. Do I need to rebuild them for 1.4?"
-    },
-    {
-     "a": [
-      "No. Every pack you built with 1.2 still works with 1.3. Three packs (the two Double Impact remixes and HD Remix) have new reference hashes, because they now build to the same bytes on every computer, but the difference is inaudible and the files are the same size. Copy the new MRAs to your card.",
-      "If you use the Gold, Final Fight EX or Grand Master Challenge MRAs, rebuild those sets with their projects' latest kits: the MRAs now expect the new sets."
-     ],
-     "q": "I built the 1.2 packs. Do I need to rebuild them for 1.3?"
-    },
-    {
-     "a": [
-      "Six packs changed. The three Final Fight soundtrack packs (SNES, X68000 FM and X68000 MIDI) now start their opening where the arcade's own song starts, in both regions, and leave the phone ring to the arcade game. The three Super Street Fighter II packs (Arrange, Turbo Arrange and X68000 MIDI) now let the QSound logo jingle play from the arcade game. Ten SSF2-family MRAs also changed, carrying each region's factory EEPROM defaults.",
-      "Drop the 1.2 kit over your old one, add the new sources to discs.toml, and run make_packs.py again. Every pack it builds is checked against the published hashes, so the six changed ones come out corrected and the rest come out identical, and out/mister/ picks up the new MRAs. The other 17 packs and the three cores are unchanged, hash for hash."
-     ],
-     "q": "I built the 1.1 packs. Do I need to rebuild them for 1.2?"
+     "q": "I built the 1.8 packs. Do I need my discs again?"
     }
    ],
-   "featured_stats": "38 audio packs · 213 MRAs · 3 cores · every pack built from sources you own",
-   "hardware": "MiSTer FPGA (CPS-1.0, CPS-1.5 and CPS-2 cores)",
+   "featured_stats": "35 soundtracks · 63 MRAs · 3 cores · every soundtrack built from sources you own",
+   "hardware": "MiSTer FPGA (CPS-1.0, CPS-1.5 and CPS-2 cores; MiSTer Main 20261203 or later)",
    "highlights": [
-    "38 audio packs: arranged console scores, SNES, X68000 and MS-DOS music, Double Impact and HD Remix, Strider on PlayStation and PC Engine, Captain Commando on PlayStation, Ultra Street Fighter II Remix and Final Fight EX CPS2 voiced scenes.",
-    "213 ready-to-play MRAs, so you pick the game from the CPS+ folder and the music is just there",
-    "Runs on a stock MiSTer, with no firmware changes and nothing to configure",
-    "Only tools in the download. Packs build from the discs, disks and albums you already own, in one command"
+    "Switch music in the Soundtrack menu without reloading the game",
+    "35 soundtracks for 45 arcade sets, including the new Ultra Street Fighter II recording",
+    "Already built the 1.8 packs? Most 2.0 soundtracks are made from them, no discs needed",
+    "Build soundtracks from discs, disks and albums you own"
    ],
    "how_it_works": [
     "CPS-1 and CPS-2 games post sound commands to their audio hardware, and the CPS+ core watches for them. When one matches the loaded pack, it streams that arranged track and holds the command back from the sound chip. Everything else plays as it always did: hit sounds, voices, the announcer, and the jingles a pack deliberately leaves alone.",
     "The trigger tables were reverse-engineered from Capcom's own console releases and checked against the arcade programs, down to the loop points and fades.",
-    "A pack carries the arranged tracks and the table that says which sound command starts each one. The MRA points at the pack, and MiSTer loads it into memory alongside the ROM. A stock MiSTer runs all of this as it comes.",
-    "A given disc always produces the same pack, and the builder checks yours against a published hash."
+    "A soundtrack file carries the arranged tracks and the table that says which sound command starts each one. Each game's MRA lists the soundtracks that serve it, and MiSTer opens the ones you have built from games/soundtracks. A soundtrack you have not built is simply not offered.",
+    "The builder checks each finished recording against its verified version."
    ],
    "kit": {
-    "label": "CPS+ MiSTer kit: cores, MRAs and the pack builder"
+    "label": "CPS+ 2.0 kit: cores, MRAs and the soundtrack builder"
    },
    "links": [
     {
-     "label": "strygo/jtcores (cpsplus branch)",
+     "label": "CPS+ Audio specification",
+     "note": "the interface for emulator and FPGA core authors",
+     "url": "../cps-plus-audio/"
+    },
+    {
+     "label": "strygo/jtcores (CPS+ 2.0 core source)",
      "note": "the CPS+ core fork: RTL, integration patches, pack format spec, and full GPL-3.0 source for the shipped RBFs",
-     "url": "https://github.com/strygo/jtcores/tree/cpsplus"
+     "url": "https://github.com/strygo/jtcores/tree/42da1f4a03d992aa04be1db4ae55b786546330b7"
     },
     {
      "label": "jotego/jtcores",
      "note": "the upstream CPS core project CPS+ builds on",
      "url": "https://github.com/jotego/jtcores"
-    },
-    {
-     "label": "Arcade Offset",
-     "note": "the MiSTer distribution of the Final Fight 30th Anniversary CPS2 Edition conversion that the 30th Anniversary Arrange MRA pairs with",
-     "url": "https://github.com/Toryalai1/Arcade_Offset"
     },
     {
      "label": "Final Fight: Double Impact remixed soundtrack",
@@ -6541,16 +7349,28 @@
     }
    ],
    "notes": [
-    "Every soundtrack pack is reconstructed from your own discs, disks, albums and ROMs. The Final Fight EX CPS2 English scenes are keyed to their corresponding Japanese disc scenes.",
-    "Sound effects and the announcer play live through the arcade audio path. Final Fight EX also plays its arranged voiced scenes; other cues deliberately retain the arcade music."
+    "Every soundtrack is reconstructed from your own discs, disks and albums, or from the 1.8 packs you built from them.",
+    "Sound effects and the announcer play live through the arcade audio path."
    ],
    "quickstart": [
     "Download and extract the kit, then run python3 apply.py in its folder (Windows: py -3.13 apply.py).",
-    "Choose Build or update and point it at your existing media folders. Select the available packs and regions; your choices are remembered.",
+    "Choose Build or update and point it at your media folders: discs, albums, or the CPS+ 1.8 packs you already built. Select the soundtracks and regions; your choices are remembered.",
     "Required Python packages and verified prebuilt helpers are prepared privately on supported systems. The PlayStation Strider and X68000 FM recording paths still need MAME and your own BIOS files; see the questions below.",
-    "Read INSTALL.txt in the completed output and copy the MiSTer folders to your SD card. Arcade ROMs stay in their normal locations. Run apply.py again to update."
+    "Copy the MiSTer folders from the output to your SD card. Arcade ROMs stay in their normal locations. Run apply.py again to add soundtracks."
    ],
    "release_history": [
+    {
+     "date": "2026-12-20",
+     "items": [
+      "Switch between the soundtracks you built and the original arcade music without reloading. Most games have one MRA. Super Street Fighter II, Turbo and Hyper each have three to fit all twelve soundtracks.",
+      "Convert most 1.8 packs directly from games/CPS+ with python3 apply.py --from-packs. Rebuild the corrected Super Street Fighter II 3DO and FM Towns soundtracks from their discs.",
+      "Soundtracks are leveled to the arcade music's own loudness, and a new Pack Volume setting (75, 100, 125 or 150 percent) adjusts them per game.",
+      "Play Super Street Fighter II, Turbo and Hyper with the new Arrange (Ultra) recording. Build it from the Switch game. The 1.8 USF2 Remix pack cannot supply it.",
+      "The new CPS-1, CPS-1.5 and CPS-2 cores require MiSTer Main 20261203 or later for soundtrack playback. Older versions of Main start the games without the soundtracks.",
+      "Keep the 1.8 MRAs and packs for Alpha/Zero EX, Alpha/Zero 2 EX, Alpha 2 Gold/Dash, Grand Master Challenge, Super Street Fighter II EX and Final Fight EX. They work on the 2.0 cores until those games get their own updated kits."
+     ],
+     "version": "2.0"
+    },
     {
      "date": "2026-11-06",
      "items": [
@@ -6684,9 +7504,9 @@
      "variants": "USA"
     },
     {
-     "disc": "Street Fighter Alpha: Warriors' Dreams / Street Fighter Zero",
+     "disc": "Street Fighter Alpha: Warriors' Dreams",
      "platform": "Saturn",
-     "variants": "SF Alpha (USA) or SF Zero (Japan); the European release is not supported"
+     "variants": "USA or Street Fighter Zero (Japan)"
     },
     {
      "disc": "Street Fighter Zero 2 / Alpha 2",
@@ -6781,9 +7601,9 @@
    ],
    "status": "released",
    "subtitle": "Arranged CD-era soundtracks for CPS-1 & CPS-2 arcade games on MiSTer",
-   "summary": "When Capcom brought its arcade games home on CD, it sent the music back to the studio and re-recorded it. Those versions never made it back to the arcade. CPS+ puts them there. Pick a game on your MiSTer and the arranged soundtrack is just playing, while every punch, voice and jingle still comes from the arcade game itself.",
+   "summary": "Change the music while you play. CPS+ pairs arcade games on MiSTer with scores from the home releases and keeps the original sound effects and voices.",
    "title": "CPS+",
-   "version": "1.8"
+   "version": "2.0"
   },
   {
    "coverage": [

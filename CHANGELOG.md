@@ -2,6 +2,10 @@
 
 User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
+## 2026-12-21
+
+- PlayChoice-10 and Punch-Out!! screenshots are no longer squashed on the newer sources' rows: both monitors show at their real shape whichever source lists the game.
+
 ## 2026-12-20
 
 - The new N-Gage and PC/AT (286) cores are listed with their year, maker and a hardware photo.

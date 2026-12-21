@@ -2526,18 +2526,20 @@ const ASPECT_OVERRIDE = {
   wrestwar: '3 / 4',  // vertical wrestling game; MAD wrongly tags it Horizontal (file MAD PR)
 };
 
-// Cabinets with two horizontal monitors stacked one above the other: MAME
-// captures both screens in one tall image, which is two 4:3 screens = 2:3.
-const STACKED_SCREEN_CORES = new Set([
-  'PlayChoice10',     // game monitor over the menu monitor
-  'TomSVR_megatech',  // Sega Mega-Tech: game monitor over the menu monitor
-  'Punchout_test',    // Punch-Out!! / Super Punch-Out!! (Arm Wrestling is single)
-]);
+// Cabinets with two horizontal monitors stacked one above the other
+// (PlayChoice-10 and Mega-Tech: game monitor over the menu monitor; Punch-Out!!):
+// MAME captures both screens in one tall image, which is two 4:3 screens = 2:3.
+// Told by the capture, not by a list of cores, so every source that ships the
+// game gets it: a horizontal game whose shot is much taller than wide. Single
+// horizontal screens top out near 1.15 (240x256); stacked ones start at 1.4.
+function stackedScreens(d) {
+  return !!d.rot && d.rot.startsWith('Horizontal') && d.img_w > 0 && d.img_h / d.img_w >= 1.3;
+}
 
 function screenshotRatio(d) {
-  // A landscape capture from these cores holds only one monitor (Arm
+  // A landscape capture of such a cabinet holds only one monitor (Arm
   // Wrestling, a PlayChoice boot shot) and keeps the ordinary 4:3 treatment.
-  if (STACKED_SCREEN_CORES.has(d.core) && d.img_h > d.img_w) return '2 / 3';
+  if (!ASPECT_OVERRIDE[d.img] && stackedScreens(d)) return '2 / 3';
   return ASPECT_OVERRIDE[d.img] || (d.scr === 3 ? '12 / 3' : d.scr === 2 ? '8 / 3'
     : (d.img_h && d.img_w / d.img_h >= 2.4) ? '8 / 3'
     : d.rot ? (d.rot.startsWith('Vertical') ? '3 / 4' : '4 / 3')
@@ -6033,7 +6035,7 @@ function detailHTML(d, buildKey) {
     '" target="_blank" rel="noopener"><span class="lbl">Report a problem</span><span class="ext">↗</span></a></p>';
   // multi-monitor cabinets: N screens = N 4:3 CRTs side by side, so dual → 8:3
   // and triple → 12:3, driven by the pipeline's `scr` field (MAME desc + pins).
-  // Stacked-monitor cabinets (STACKED_SCREEN_CORES) show 2:3; otherwise:
+  // Stacked-monitor cabinets (stackedScreens) show 2:3; otherwise:
   // Precedence: (1) ASPECT_OVERRIDE escape hatch; (2) d.scr (dual/triple);
   // (3) the >= 2.4 dimension heuristic, kept as a net for a superwide shot on a
   // row missing `scr` (2.4 sits below the dual-screen cluster at 2.67+ but above

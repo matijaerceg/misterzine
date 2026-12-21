@@ -6,7 +6,34 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Sun, 20 Dec 2026 01:07:10 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:04:37 +0000</lastBuildDate>
+<item>
+<title>[New] MacPPC7300OC (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MacPPC7300OC</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MacPPC7300OC_20261220.rbf:2026-12-21T00:04:37+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 00:04:37 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacPPC7300_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] MacPPC7300 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MacPPC7300</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MacPPC7300_20261220.rbf:2026-12-21T00:04:37+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 00:04:37 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacPPC7300_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Macintosh Quadra 800 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MacQuadra800</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MacQuadra800_20261220.rbf:2026-12-21T00:04:37+00:00</guid>
+<pubDate>Mon, 21 Dec 2026 00:04:37 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1993 / Apple&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-21 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacQuadra800_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] 1942 (Rodimus Cores) (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#1942-rodimus-cores</link>
@@ -879,33 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ddragon.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1987 / Technos Japan (Taito license)&lt;/p&gt;&lt;p&gt;Core: jtdd&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/dd"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Double Dragon II: The Revenge (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ddragon2</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Double Dragon II The Revenge (World).mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ddragon2.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1988 / Technos Japan&lt;/p&gt;&lt;p&gt;Core: jtdd2&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/dd2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Dungeons &amp; Dragons: Shadow over Mystara (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ddsom</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Dungeons &amp; Dragons Shadow over Mystara (Europe 960619).mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ddsom.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1996 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Dungeons &amp; Dragons: Tower of Doom (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ddtod</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Dungeons &amp; Dragons Tower of Doom (Europe 940412).mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ddtod.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1993 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

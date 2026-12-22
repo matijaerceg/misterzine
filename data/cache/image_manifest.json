@@ -24221,10 +24221,10 @@
  },
  {
   "title": "Fire Shark",
-  "setname": "mt_fshrk",
-  "source": "adb",
-  "title_img": "titles/mt_fshrk.png",
-  "snap_img": "ingames/mt_fshrk.png",
+  "setname": "fireshrk",
+  "source": "libretro",
+  "title_img": "Named_Titles/Fire Shark.png",
+  "snap_img": "Named_Snaps/Fire Shark.png",
   "third_img": null,
   "third_pack": null
  },
@@ -35477,5 +35477,185 @@
   "snap_img": "Named_Snaps/Puzzle! Mushihime-Tama (2005_09_09 MASTER VER).png",
   "third_img": null,
   "third_pack": null
+ },
+ {
+  "title": "Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 1)",
+  "setname": "pipibibs",
+  "source": "psnaps",
+  "title_img": "titles/pipibibs.png",
+  "snap_img": "snap/pipibibs.png",
+  "third_img": "gameover/pipibibs.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Hellfire (2P Set)",
+  "setname": "hellfire",
+  "source": "psnaps",
+  "title_img": "titles/hellfire.png",
+  "snap_img": "snap/hellfire.png",
+  "third_img": "gameover/hellfire.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Zero Wing (2P Set)",
+  "setname": "zerowing",
+  "source": "psnaps",
+  "title_img": "titles/zerowing.png",
+  "snap_img": "snap/zerowing.png",
+  "third_img": "gameover/zerowing.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Vimana (Japan)",
+  "setname": "vimanaj",
+  "source": "psnaps",
+  "title_img": "titles/vimanaj.png",
+  "snap_img": "snap/vimanaj.png",
+  "third_img": "gameover/vimanaj.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Demon's World - Horror Story (Set 3)",
+  "setname": "demonwld2",
+  "source": "psnaps",
+  "title_img": "titles/demonwld2.png",
+  "snap_img": "snap/demonwld2.png",
+  "third_img": "gameover/demonwld2.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Snow Bros. 2 - With New Elves - Otenki Paradise (Hanafram)",
+  "setname": "snowbro2",
+  "source": "psnaps",
+  "title_img": "titles/snowbro2.png",
+  "snap_img": "snap/snowbro2.png",
+  "third_img": "gameover/snowbro2.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Fire Shark (Mega-Tech) [TomSVR]",
+  "setname": "mt_fshrk",
+  "source": "adb",
+  "title_img": "titles/mt_fshrk.png",
+  "snap_img": "ingames/mt_fshrk.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Demon's World - Horror Story (Set 1) [MD]",
+  "setname": "demonwld",
+  "source": "adb",
+  "title_img": "titles/demonwld.png",
+  "snap_img": "ingames/demonwld.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Demons & Dragons",
+  "setname": "demndrgn",
+  "source": null,
+  "title_img": null,
+  "snap_img": null,
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Hellfire (2P Set) [MD]",
+  "setname": "hellfire",
+  "source": "psnaps",
+  "title_img": "titles/hellfire.png",
+  "snap_img": "snap/hellfire.png",
+  "third_img": "gameover/hellfire.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Out Zone [MD]",
+  "setname": "outzone",
+  "source": "psnaps",
+  "title_img": "titles/outzone.png",
+  "snap_img": "snap/outzone.png",
+  "third_img": "gameover/outzone.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Pipi & Bibis - Whoopee!! (Z80 sound cpu, set 1) [MD]",
+  "setname": "pipibibs",
+  "source": "psnaps",
+  "title_img": "titles/pipibibs.png",
+  "snap_img": "snap/pipibibs.png",
+  "third_img": "gameover/pipibibs.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Professor Pac-Man",
+  "setname": "profpac",
+  "source": "libretro",
+  "title_img": "Named_Titles/Professor Pac-Man.png",
+  "snap_img": "Named_Snaps/Professor Pac-Man.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Rally Bike - Dash Yarou [MD]",
+  "setname": "rallybik",
+  "source": "psnaps",
+  "title_img": "titles/rallybik.png",
+  "snap_img": "snap/rallybik.png",
+  "third_img": "gameover/rallybik.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Snow Bros. 2 - With New Elves - Otenki Paradise (Hanafram) [MD]",
+  "setname": "snowbro2",
+  "source": "psnaps",
+  "title_img": "titles/snowbro2.png",
+  "snap_img": "snap/snowbro2.png",
+  "third_img": "gameover/snowbro2.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Teki Paki [MD]",
+  "setname": "tekipaki",
+  "source": "psnaps",
+  "title_img": "titles/tekipaki.png",
+  "snap_img": "snap/tekipaki.png",
+  "third_img": "gameover/tekipaki.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Truxton - Tatsujin [MD]",
+  "setname": "truxton",
+  "source": "psnaps",
+  "title_img": "titles/truxton.png",
+  "snap_img": "snap/truxton.png",
+  "third_img": "gameover/truxton.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Truxton II - Tatsujin Oh [MD]",
+  "setname": "truxton2",
+  "source": "psnaps",
+  "title_img": "titles/truxton2.png",
+  "snap_img": "snap/truxton2.png",
+  "third_img": "gameover/truxton2.png",
+  "third_pack": "gameover"
+ },
+ {
+  "title": "Vimana (World, Set 1) [MD]",
+  "setname": "vimana",
+  "source": "adb",
+  "title_img": "titles/vimana.png",
+  "snap_img": "ingames/vimana.png",
+  "third_img": null,
+  "third_pack": null
+ },
+ {
+  "title": "Zero Wing (2P Set) [MD]",
+  "setname": "zerowing",
+  "source": "psnaps",
+  "title_img": "titles/zerowing.png",
+  "snap_img": "snap/zerowing.png",
+  "third_img": "gameover/zerowing.png",
+  "third_pack": "gameover"
  }
 ]

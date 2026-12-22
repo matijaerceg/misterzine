@@ -291,7 +291,7 @@
    "intro": [
     "CPS+ Audio adds a streaming player to CPS-1, CPS-1.5 and CPS-2. The game still decides when a song starts, changes or fades. For each command the host decides whether to play an external recording and whether the native sound CPU should receive the command. The native mixer remains active.",
     "This specification covers the CPS+ 2.0 launcher and recording format. The optional 68000 control port reports version 0x0101. A game can use the host’s soundtrack menu without probing the port or changing its sound driver. CPS-2+ ROM expansion is independent of this interface.",
-    "This is the playback interface for an existing CPS machine. A MiSTer implementation starts with the launcher descriptor. A desktop implementation first derives the equivalent slot list from the recording headers. Both use the same admission checks, command rules and decoder. The conformance tests below use synthetic data and need no game ROMs."
+    "This is the playback interface for an existing CPS machine. A MiSTer implementation starts with the launcher descriptor. A desktop implementation first derives the equivalent slot list from the recording headers. Both use the same admission checks, command rules and decoder. The conformance suite uses synthetic data alone. The separate integration suite runs four arcade games with your own ROMs."
    ],
    "related": [
     {
@@ -366,7 +366,7 @@
        ],
        [
         "0x08",
-        "Six 16-bit recording IDs. Zero marks an empty slot. Nonzero IDs must be unique. The last counted slot must be occupied."
+        "Six 16-bit recording IDs. Zero marks an empty slot. Nonzero IDs must be unique. The last counted slot must be occupied. The recording ID in a 2.0 pack is one byte. IDs above 255 cannot match a pack."
        ],
        [
         "0x14",
@@ -460,7 +460,7 @@
      "after": [
       "Check family, mailbox, recording ID, companion flag, set, profile and slot assignment. Validate the entire raw row table before applying any target rules. Reject the file on any failed check, even for a row the running game never uses.",
       "Use mode 1 only with QSound and mode 2 only with a byte latch. QSound requires zero latch codes. On CPS-1 the native stop must fit in one byte and differ from idle.",
-      "Admit in ascending slot order. The first accepted file supplies the shared command offsets, handshake values, dialect, control boundary, fade law and constants, latch idle and block bytes, presentation length, hold address and suppression policy. Reject later slots whose record layout, handshake values, dialect, idle, hold or suppression policy differ. Keep row actions, control verbs, replay mode and native stop per slot. A failed file never renumbers surviving slots."
+      "Admit in ascending slot order. The first accepted file supplies the shared command offsets, handshake values, dialect, control boundary, fade law and constants, latch idle and block bytes, presentation length, hold address and suppression policy. Compare the mailbox address, all command and argument offsets, the handshake offset and both handshake values, dialect, idle byte, hold offset and suppression owner. Reject a later slot on any difference in that list. Differences in the control boundary, fade parameters, block byte or presentation length alone do not disqualify a slot. Keep row actions, control verbs, replay mode and native stop per slot. A failed file never renumbers surviving slots."
      ],
      "anchor": "directory",
      "heading": "Target directory",
@@ -995,7 +995,7 @@
      "heading": "MiSTer boot and media timing",
      "paragraphs": [
       "After a valid descriptor and image bind, hold game execution until native hardware is ready and slot admission finishes. Allow requested disks to mount. Start admission when all requested slots have appeared or the mount wait expires. Always try the lowest mounted, requested slot still untested. Check its header and index before accepting its actions. Include arrivals while admitting other slots. Close the list when no eligible slot remains. Ignore later mounts until relaunch. Release the game even with no admitted slots.",
-      "Enable interception only after admission. Before the first video tick a normal launcher uses Original. Queue the starting key for that tick. A healthy automatic companion uses key 1 immediately and ignores the saved choice on launch. If it is absent use Original. A first command follows the key effective at its commit, even during a storage delay. Gate on the commit cycle, allow the replacement channel to remain silent during prefill, then start at sample zero. Never stall native audio for prefill.",
+      "Enable interception only after admission. Before the first video tick a normal launcher uses Original. Publish the initial snapshot before queuing a choice. Queue a host request for the first tick only if the starting key differs from the current key. It takes priority over a game SELECT in that interval. With no admitted slots, ACTIVE stays 0, PENDING stays 0xFFFF, STATUS stays 0x0011 and SEQ stays 2 through the first tick. A healthy automatic companion uses key 1 immediately and ignores the saved choice on launch. If it is absent use Original. A first command follows the key effective at its commit, even during a storage delay. Gate on the commit cycle, allow the replacement channel to remain silent during prefill, then start at sample zero. Never stall native audio for prefill.",
       "MiSTer uses the slot numbers in the MRA. For a normal launcher at the first frame, select a saved Original or a saved healthy slot. Otherwise select the lowest healthy slot, falling back to Original. Status bits 73–71 store the key. Bit 74 marks a saved choice, including Original. Accept an earlier nonzero saved key even with bit 74 clear. Only the host menu writes these bits.",
       "The reference MiSTer design allows 192,000,000 clocks for mounts after native readiness and 768,000,000 clocks for an outstanding disk read (2 and 8 seconds at 96 MHz). A delayed reply still belongs to the current request. A timeout on this shared untagged transport invalidates all slots. During boot start with no media. During play fall back to Original and report media loss. Drain any late reply before reusing the channel. Independent transports can isolate a failed slot."
      ],
@@ -1026,8 +1026,11 @@
     },
     {
      "after": [
+      "Desktop launchers are derived in memory. The unique recording IDs and singleton companion required for a binary CPSM descriptor apply only to that descriptor. In both device and catalog-only lists, keep the companion flag per slot. A companion can sit beside a normal recording. Before appending extras, mark the list automatic only if it is nonempty and every position through the highest key is a companion. A hole or a normal recording prevents automatic start. On a device, CAPS bit 3 still reports any healthy companion.",
+      "For example, device keys 1 and 2 with ID 1 give slots [1, 1]. Both appear in AVAILABLE if admitted. If two files claim key 1, discard both. A surviving key 2 with ID 2 and a catalog entry with ID 1 then give [0, 2, 1]. The catalog entry is a host choice only.",
       "An empty directory gives testqa no device. A valid 4096-byte header from qs1.cpk with the rest of the file missing establishes profile 0x5401. Size validation then fails, so the port is present with AVAILABLE = 1 and STATUS = 0x0011.",
-      "Default to Original and persist choices by recording ID. A healthy automatic companion starts at key 1. Key 0 turns it off. For example, with the complete catalog hsf2ex uses profile 0x4801, three device slots and nine host choices. AVAILABLE is 0x000F and Ultra is key 2. For hsf2 the desktop catalog places Ultra at key 3."
+      "Default to Original and persist choices by recording ID. When restoring a preference, scan admitted slots in ascending key order and select the first matching ID. If none matches, use Original. A saved ID alone cannot distinguish two keys with that ID. An automatic launcher ignores the preference and starts key 1 if healthy. Key 0 turns it off.",
+      "With the complete catalog hsf2ex uses profile 0x4801, three device slots and nine host choices. AVAILABLE is 0x000F and Ultra is key 2. For hsf2 the desktop catalog places Ultra at key 3."
      ],
      "anchor": "desktop",
      "heading": "Desktop discovery and admission",
@@ -1047,7 +1050,7 @@
        ],
        [
         "2. Resolve device slots",
-        "If any claim has a nonzero profile, reserve profile-zero claims for step 4. Group device claims by key and discard every claimant to a repeated key. Use the lowest surviving key’s profile and mailbox. Discard conflicts. Keep holes through the highest surviving key. With no survivor, expose no launcher."
+        "If any claim has a nonzero profile, reserve profile-zero claims for step 4. Group device claims by key and discard every claimant to a repeated key. Use the lowest surviving key’s profile and mailbox. Discard conflicts. Keep holes through the highest surviving key. With no survivor, expose no launcher. Distinct surviving keys may share a recording ID. Keep both slots and admit each file separately."
        ],
        [
         "3. Catalog only",
@@ -1055,7 +1058,7 @@
        ],
        [
         "4. Append host choices",
-        "With device claims, sort the remaining profile-zero claims as above. Reject all copies of repeated extra IDs, recordings already claimed by a device slot, mailbox mismatches, companions and any extra beside an automatic launcher. Append after the highest device key through slot 31. Never fill holes. Exclude extras from AVAILABLE and report 0xFFFE for ACTIVE or PENDING when it denotes an extra."
+        "With device claims, sort the profile-zero claims as above. Reject all copies of repeated extra IDs, IDs held by surviving device slots, mailbox mismatches, companions and any extra beside an automatic launcher. Claims discarded in step 2 reserve no ID. A surviving slot reserves its ID even if admission later fails. Append after the highest device key through slot 31. Never fill holes. Exclude extras from AVAILABLE and report 0xFFFE for ACTIVE or PENDING when it denotes an extra."
        ],
        [
         "5. Bind the board",
@@ -1079,16 +1082,34 @@
     {
      "anchor": "conformance",
      "attachment": {
-      "label": "CPS+ Audio 2.0 conformance suite · 19 cases",
-      "sha256": "6f7d76c557a62c0179e77a52393e90df94e86498cf31874e0af932e28bc2960a",
-      "size": 116145,
+      "label": "CPS+ Audio 2.0 conformance suite · 37 cases",
+      "sha256": "d2455612670091c7c683344f068bf5a4a54dd45024e9b274453d62180f993799",
+      "size": 158863,
       "zipname": "cps-plus-audio-2.0-tests.zip"
      },
      "heading": "Conformance tests",
      "paragraphs": [
       "Use the synthetic recordings, launcher bytes and ordered traces to test a new implementation. Start with the two Original-to-pack cases, then try the latch, register, mount and read-failure cases. Compare the complete finite-loop output before rate conversion. The desktop test also checks interpolation and signed volume rounding.",
       "Extract the archive and run python3 check.py to verify its contents. Drive your implementation with tests.json, then run python3 check.py --actual captures to compare your output with the expected traces and signed stereo PCM. README.txt defines the event format and how to run a single case. The comparator uses only the Python standard library.",
-      "The archive has 16 event traces and three audio comparisons. For the first-tick test, mount both files and save slot 1. Before the first tick, issue song 1 and acknowledge it. The game commit reaches the native driver. The first tick then posts the native stop and starts slot 1."
+      "The archive has 32 event traces and five standalone PCM comparisons. The original 19 cases retain their inputs and expected outputs. The added traces check image and descriptor binding, index CRC, raw row validation, target actions, desktop ordering and slot conflicts, replay during a partial game write and SELECT before discovery. The PCM cases cover all four ADX rates.",
+      "The live-mix trace starts playback through a game command. For each mix step, run the active mixer at 48000 Hz for the requested number of stereo pairs with the specified volume step and native left and right samples. Return the final signed samples in the JSON trace. During host pause, pass native audio through unchanged and keep the decoder position. The caps step reads the capability word at port offset 4.",
+      "For the first-tick test, mount both files and save slot 1. Before the first tick, issue song 1 and acknowledge it. The game commit reaches the native driver. The first tick then posts the native stop and starts slot 1.",
+      "In the trace adapter, observe QSound commits even when no file was admitted. For these fixtures read the command from mailbox offsets 1 and 3, high byte first. Log a commit on a game write of zero to offset 31. With no player, report forwarded = 1 and leave the bus untouched. This convention lets no-slot and closed-list check the native path."
+     ]
+    },
+    {
+     "anchor": "integration",
+     "attachment": {
+      "label": "CPS+ Audio 2.0 real-game integration suite · 4 games",
+      "sha256": "bb28ee16d597af95d49fb06d9b061cbb4c9ee4080b00b473df8c24e8a3cb4492",
+      "size": 38076,
+      "zipname": "cps-plus-audio-2.0-games.zip"
+     },
+     "heading": "Real-game integration tests",
+     "paragraphs": [
+      "Boot Final Fight (ffight), Cadillacs and Dinosaurs (dino), Street Fighter Alpha (sfa) and Hyper Street Fighter II (hsf2) with your own ROMs. The archive supplies four synthetic recordings, a Lua bus probe and a Python runner. It includes no ROMs or commercial music.",
+      "Run python3 run.py --binary /path/to/hbmame --rompath /path/to/roms --work results with a CPS+ 2.0 SDL build of HBMAME. Each game runs once on Original and once with the test recording. The probe posts a known command through the running 68000 bus. Compare the Z80 latch or QSound handshake and the audio before and after the post. Street Fighter Alpha also exercises the control port, save and restore, and replay when switching back to Original.",
+      "For a native baseline use stock SDL MAME with --native-only. This checks the ROMs and command path without testing CPS+ playback. To port the tests to another emulator or an FPGA harness, use cases.json and the bus sequences in README.txt."
      ]
     },
     {
@@ -1126,9 +1147,9 @@
     }
    ],
    "slug": "cps-plus-audio",
-   "subtitle": "Soundtrack playback specification for CPS+ 2.0",
+   "subtitle": "Soundtrack playback for CPS+ 2.0",
    "summary": "How an emulator or FPGA core reads a recording, follows the game’s sound commands and switches music while the native sound hardware keeps running.",
-   "title": "CPS+ Audio"
+   "title": "CPS+ Audio specification"
   },
   {
    "intro": [

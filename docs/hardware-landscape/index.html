@@ -63,6 +63,8 @@
   /* ---- shell: interview rail + poster ---- */
   /* rail narrowed 19.5 -> 16.5rem (user: the CTA banner read wider than any
      answer); the poster gets the reclaimed width */
+  .caveat { color: var(--muted); font-size: .8rem; line-height: 1.45; margin: 0 0 .9rem; max-width: 62rem; }
+  .caveat b { color: var(--fg); }
   .shell { display: grid; grid-template-columns: 16.5rem 1fr; gap: 1.4rem; align-items: start; }
 
   #rail { position: sticky; top: .8rem; display: grid; gap: .9rem;
@@ -260,6 +262,7 @@
   /* noob-first narrative blocks: identity, the to-get-playing sentence, the steer */
   #sheet .what { font-size: .95rem; margin: .1rem 0 .5rem; }
   #sheet .play, #sheet .adv { font-size: .86rem; margin: .35rem 0; }
+  #sheet .novouch { font-size: .76rem; color: var(--muted); margin: .6rem 0 0; }
   #sheet .vars { font-size: .8rem; color: var(--muted); margin: .45rem 0 0; }
   #sheet .psub { color: var(--muted); font-size: .8rem; font-weight: 400; }
   #sheet .caps { display: flex; flex-wrap: wrap; gap: .25rem; margin: .6rem 0 .2rem; }
@@ -386,6 +389,10 @@
 
 <div id="chips"></div>
 
+<!-- the stance, stated where a newcomer reads before picking a card. It moves
+     together with the line in every spec sheet (NOVOUCH) and the colophon. -->
+<p class="caveat"><b>A map, not an endorsement.</b> MisterZine does not vouch for any hardware listed here, and owners have reported problems with many of these setups. Treat this page as a starting point and do your own research before you buy.</p>
+
 <div class="shell">
   <aside id="rail">
     <details id="railfold" open>
@@ -409,8 +416,8 @@
 
 <footer class="colophon">
   <p id="stamp"></p>
-  <p>Entries marked "official design" are the Terasic reference board or boards built to the MiSTer project's own published designs - cores are developed and tested against those. Everything else is third-party hardware: widely used and usually fine, but support is the vendor's promise, not the project's, so do your own research before betting a build on it. Core developers build and test on official-design hardware; a bug that only appears on other boards may go unfixed, and some developers decline such bug reports outright.</p>
-  <p>Hand-curated and hand-verified; nothing on this page is scraped or sponsored. Prices are typical street prices, not live quotes, and they assume you already own a USB controller. Availability notes are impressions from the last review, not live facts - check the shop itself before you count on stock. Corrections happen in the open in the <a href="https://github.com/matijaerceg/misterzine" target="_blank" rel="noopener">git history</a>. Also on MisterZine: the <a href="../releases/">release tracker</a>.</p>
+  <p>Entries marked "official design" are the Terasic reference board or boards built to the MiSTer project's own published designs - cores are developed and tested against those. Everything else is third-party hardware: widely used, but support is the vendor's promise, not the project's, so do your own research before betting a build on it. Core developers build and test on official-design hardware; a bug that only appears on other boards may go unfixed, and some developers decline such bug reports outright.</p>
+  <p>Hand-curated: every fact is checked by hand against vendor pages, reviews and owner reports. That is not the same as testing the hardware, and a listing is not an endorsement. Nothing on this page is scraped or sponsored. Prices are typical street prices, not live quotes, and they assume you already own a USB controller. Availability notes are impressions from the last review, not live facts - check the shop itself before you count on stock. Corrections happen in the open in the <a href="https://github.com/matijaerceg/misterzine" target="_blank" rel="noopener">git history</a>. Also on MisterZine: the <a href="../releases/">release tracker</a>.</p>
 </footer>
 
 </div>
@@ -1040,6 +1047,7 @@
             return esc(v.name) + d + (v.note ? ' - ' + esc(v.note) : '');
           }).join(' &middot; ') + '</p>' : '') +
       (chips.length ? '<div class="caps">' + chips.join('') + '</div>' : '') +
+      NOVOUCH +
       '<details class="fine"><summary>Full specs, part paths and sources' +
         (o.sources && o.sources.length ? ' (' + o.sources.length + ')' : '') + '</summary>' +
         (unv.length ? '<h4>Claimed, not verified</h4><ul>' + unv.map(function (t) {
@@ -1060,6 +1068,10 @@
     }
     document.getElementById('sheetx').addEventListener('click', function () { sheet.close(); });
   }
+  /* the stance, repeated at the moment of decision: every sheet, right above the
+     fold that holds the notes. Same message as the .caveat line and the colophon. */
+  var NOVOUCH = '<p class="novouch">Listed, not vouched for. Known owner-reported issues are in the notes below; ' +
+    'look for recent reports before you buy.</p>';
   /* small sheet for a PART (column item): what it is, price, then the receipts */
   function openPartSheet(pid, push) {
     var p = PARTS[pid]; if (!p) return;
@@ -1073,6 +1085,7 @@
         (p.stock && STOCK_LABEL[p.stock] ? ' &middot; ' + esc(STOCK_LABEL[p.stock]) : '') + '</p>' +
       '<p class="price"><b>' + esc(priceText(p.price_usd)) + '</b></p>' +
       (p.what ? '<p class="what">' + esc(p.what) + '</p>' : '') +
+      NOVOUCH +
       '<details class="fine"><summary>Full specs and sources' +
         (p.sources && p.sources.length ? ' (' + p.sources.length + ')' : '') + '</summary>' +
         '<p class="notes">' + esc(p.notes || '') + '</p>' +

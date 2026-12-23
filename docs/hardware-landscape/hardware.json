@@ -953,7 +953,7 @@
           "note": "Ships 2x 128MB SDRAM (futureproofing - current cores run single-module); HDMI or analog rather than both at once."
         }
       ],
-      "tag": "The premium pick: boards, case and support"
+      "tag": "The premium build: boards, case and support"
     },
     {
       "id": "ultimate-mister-pro",
@@ -1009,7 +1009,7 @@
           "note": "Low-latency BlisSTer hub with native gamepad ports; HDMI-only, no VGA (EUR469.90; out of stock Dec 2026)."
         }
       ],
-      "tag": "The long-trusted EU build"
+      "tag": "The long-running EU build"
     },
     {
       "id": "qmtech-assembled",
@@ -1049,7 +1049,7 @@
       "url": "https://www.aliexpress.us/item/3256812275789677.html",
       "what": "A factory-built MiSTer on the QMTech board - currently the lowest-priced ready-made option.",
       "advice": "A popular budget entry. The trade-offs are AliExpress shipping and less hand-holding than the boutique kits; the hardware itself covers the essentials, SNAC and RTC included.",
-      "tag": "The value pick"
+      "tag": "The budget factory build"
     },
     {
       "id": "mister-pi-turbo",
@@ -1088,7 +1088,7 @@
       "url": "https://retroremake.co/products/mister-pi-retro-gaming-fpga-board-preorder",
       "what": "The MiSTer Pi as a complete boxed kit: board, RAM, analog I/O, hub, flashed SD and shell in one order, with light assembly. No relation to the Raspberry Pi - just the name.",
       "advice": "The one-order version of the community's favorite self-build, on preorder again since Oct 2026 at a higher price. The Turbo Pack is the complete package; expect to wait for your place in the queue.",
-      "tag": "The default recommendation, boxed",
+      "tag": "The popular self-build, boxed",
       "variants": [
         {
           "id": "rambundle",
@@ -1436,7 +1436,7 @@
       "url": "https://shop.heber.co.uk/mister-multisystem2-fpga-analogue-console-system-black-enclosure/",
       "what": "A complete console built around its own integrated MiSTer board, assembled in the UK.",
       "advice": "The turnkey option that is actually in stock. RGB from the VGA port is scope-verified excellent; skip the mini-DIN and use an HD15-to-SCART cable for SCART sets. The cheaper HDMI-only Digital version is no longer sold.",
-      "tag": "The dependable UK all-in-one"
+      "tag": "The UK-made all-in-one"
     },
     {
       "id": "ms2-arcade",

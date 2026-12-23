@@ -608,6 +608,10 @@ These are the facts most likely to have changed, in rough order of how wrong the
 - Multisystem2 Handheld, QMTech portable, SuperStation Pocket, Agilex 5: any price, date or preorder.
 - Exchange rates: the EUR and GBP conversions used 1.0699 and 1.2779.
 
+## The page does not vouch (owner, 2026-12-22)
+
+The owner asked for the page to say outright that it vouches for nothing, that owners report problems with many setups, and that the reader must do their own research. The statement lives in three places that move together: the `.caveat` line above the poster ("A map, not an endorsement."), the `NOVOUCH` line in every option and part pop-up right above the notes fold, and the colophon ("checked by hand ... is not the same as testing the hardware, and a listing is not an endorsement"). The old colophon phrase "usually fine" was removed because it vouched. Copy written for this page must not contradict it: describe what a product is and how the community talks about it, never the site's own verdict on its quality. That covers `tag` lines too: five were reworded the same day ("The default recommendation, boxed" became "The popular self-build, boxed"; "pick", "long-trusted" and "dependable" went the same way). Words to avoid in a tag: pick, recommendation, trusted, dependable, best.
+
 ## Editing recipe for future sessions
 
 1. Read this file fully. 2. Edit `hardware.json` only. 3. New capability?

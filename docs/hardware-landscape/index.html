@@ -1233,12 +1233,20 @@
        "updated" is merely the last edit. The stamp must never let a copy edit
        make the data look fresher than it is. */
     var revd = d.meta.reviewed || d.meta.updated;
+    /* self-ageing: once the last full review is three months old the page says
+       so in plain words, so a long gap between sweeps never reads as fresh. */
+    var rt = Date.parse(revd + 'T00:00:00Z');
+    var mo = isNaN(rt) ? 0 : Math.floor((Date.now() - rt) / 2629800000);
+    var aged = mo >= 3;
     document.getElementById('stamp').textContent =
       'Every fact on this page carries its own verification date; prices and stock were last fully reviewed ' +
       revd + (d.meta.updated !== revd ? ' (page last edited ' + d.meta.updated + ')' : '') +
+      (aged ? ', ' + mo + ' months ago, so confirm prices and stock on the vendor\'s page before ordering' : '') +
       '. Vendor claims nobody has torn down are marked "claimed, not verified".';
     var vc = document.getElementById('vchip');
-    vc.textContent = 'facts checked ' + revd + ' - prices and stock drift';
+    vc.textContent = aged
+      ? 'facts checked ' + revd + ', ' + mo + ' months ago - confirm prices with the vendor'
+      : 'facts checked ' + revd + ' - prices and stock drift';
     vc.hidden = false;
     if (location.hash.length > 1) openByHash(location.hash, false);
   }).catch(function (e) {

@@ -565,6 +565,49 @@ A visible Chrome window appears on the user's screen while it runs; tell
 him when doing it. Only login-gated pages would need HIS profile, which
 requires him to relaunch his own Chrome with the flag - coordinate then.
 
+## December 2026 sweep (full review, 2026-12-22)
+
+First full re-verification since 2026-07-17; `meta.reviewed` bumped. Modeling decisions made in it, for the next sweep:
+
+- **Retro Remake ships from China** (shipping policy: DHL or 4PX, no shipping on Chinese holidays; footer names a HK company). `ships_from` on the SuperStation One and both MiSTer Pi entries changed from `us` to `cn`.
+- **MiSTer Pi preorder is modeled as `orderable` + `stock: waves`** (new v1.7 listing, Oct 2026), the same way its batches were modeled before it sold out: `preorder` makes a card a greyed ghost row, which is wrong while the cart is open. If the listing sells out with no next batch announced, go back to `unconfirmed`. The board is no longer sold bare: the diy-lane `mister-pi` entry prices the $150 RAM Bundle and lists `sdram-128` under `includes`. If a bare tier returns, move the RAM back to `to_complete`.
+- **ms2-arcade corrected from the vendor page**: no HDMI port (internal expansion header only), no Ethernet listed, powered from the JAMMA edge, so no PSU in `to_complete`. It was modeled on the console before the Arcade shipped. Now `orderable` + `waves` by the same rule as the MiSTer Pi (Heber still calls the listing a pre-order, but batches have shipped since Aug 2026).
+- **Multisystem2 Digital is discontinued**: its variant was removed; the card is the Analogue version only.
+- **Aluminum Armor bundle is USB-C powered now** and ships no power supply: `psu-usbc` moved to `to_complete`.
+- **RetroCastle's IO board has a 4-port hub built in** (vendor page): `usb-hub` added to `provides`. Price is a range because the acrylic case is about $50 cheaper on every version.
+- **qmtech-cv is `unconfirmed`** with `url: null`: the linked listing is dead and QMTech's own store showed no bare Cyclone V board (viewed from Canada). Re-check next sweep; if it stays gone, consider `discontinued`.
+- **d3fmod Mercury added to the horizon lane as `announced`** although the vendor calls it a pre-order: batch 1 is out of stock and ships Q1 2027, and horizon entries are ghost rows. Promote it to a real entry (io part or kit) once units ship and owners report. It has no photo yet.
+- **Mentioned in notes only, not on the map**: the XTREME MiSTer XM-PRO arcade board (Ultimate MiSTer, out of stock at launch, no owner reports), the QMTech portable and the SuperStation Pocket teasers, the 4K SuperStation prototype (AMD FPGA, not MiSTer).
+- **Link check**: `tools/check_landscape_links.py` expects a CDP Chrome on port 9222, which is the daily Firefox's BiDi port on this machine. This sweep ran the headless half inline and read the AliExpress, RetroCastle and DigiKey pages through the firefox-devtools MCP instead.
+
+### Written to survive months without a sweep (2026-12-22)
+
+The owner expects long gaps between sweeps, so the December copy was made to age honestly. Keep these habits on every edit:
+
+- Date every price and stock statement and write it in the past tense ("sold out at the 2026-12-22 check"), never a bare "now", "currently" or "yet". A dated sentence stays true; an undated one turns into a wrong claim.
+- A sale price is never the card price. Show the range from the sale price to the regular price (Hamgeek is `[249, 299]`).
+- No stock claims in a `tag`. The `stock` label carries availability (the iCode tag lost its "in stock").
+- Anything sold in batches or as an open preorder is `orderable` + `waves`. That label ("tends to sell out between batches") stays true whether the batch is open or closed.
+- A horizon entry with a ship date says what to do after that date (the Mercury notes tell a late reader to check the maker's page).
+- The page ages itself: once `meta.reviewed` is three months old, the subtitle and the footer stamp say how many months ago the review was and tell the reader to confirm with the vendor. It is text only, in the same muted style, because the subtitle's plain look is an owner ruling. Nothing needs editing to keep that honest.
+
+### Watch list: check these first next sweep
+
+These are the facts most likely to have changed, in rough order of how wrong the page would be:
+
+- d3fmod Mercury: Batch 1 was due to ship in Q1 2027. Once buyers have units it leaves the horizon lane and becomes a kit entry or a part, with a photo.
+- Ironclad DX: the final run was due to ship from January 2027. When it is gone, mark it `discontinued`.
+- MiSTer Pi (both entries): whether the v1.7 preorder is still open, the prices ($150 / $225), and whether anyone documented what v1.7 changes.
+- SuperStation One: the next batch and its price; whether the Transparent Collection was a one-off (if so, drop the variant); the 4K prototype.
+- DE10-Nano: whether Terasic is back to normal ordering or DigiKey has run dry (56-week lead time quoted in Dec 2026).
+- Hamgeek: whether $249 is still the going price or the $299 regular price is back.
+- QMTech bare board: whether a listing has returned; if not, consider `discontinued`.
+- Multisystem2 Arcade: whether it has moved from batch pre-orders to stock, and whether the SNAC/expansion port and HDMI header have gained anything real.
+- XTREME XM-PRO: whether it has stock and owner reports, which would earn it its own JAMMA entry.
+- DE25-Nano: whether the Rev C board fixes the clocking flaw, and whether any port has releases.
+- Multisystem2 Handheld, QMTech portable, SuperStation Pocket, Agilex 5: any price, date or preorder.
+- Exchange rates: the EUR and GBP conversions used 1.0699 and 1.2779.
+
 ## Editing recipe for future sessions
 
 1. Read this file fully. 2. Edit `hardware.json` only. 3. New capability?

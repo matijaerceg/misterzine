@@ -4,6 +4,7 @@ User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
 ## 2026-12-22
 
+- Hardware landscape: the "Inside an arcade cabinet" filter now says it means JAMMA, and the cards name the JAMMA connector instead of "Arcade cabinet".
 - Hardware landscape: full review of prices and stock, the first since July. The MiSTer Pi is back as a preorder ($150 with RAM, $225 Turbo Pack); the SuperStation One is $249 and sold out; the DE10-Nano is a preorder at Terasic and about $295 from stock at DigiKey; the Hamgeek, Ultimate MiSTer, iCode and Multisystem2 prices went up. The Multisystem2 Arcade entry is corrected: it has no HDMI port and is powered by the cabinet. The Multisystem2 Digital version, the bare QMTech board and the Ironclad DX (on its final run) are marked as gone or going. d3fmod's Mercury console kit joins the horizon list, the DE25-Nano entry carries the clocking warning, and the USB disc drive entry reflects the firmware's install through Update All. Once a review is three months old, the page now says so and tells you to confirm prices with the vendor.
 - PlayChoice-10 and Punch-Out!! screenshots are no longer squashed on the newer sources' rows: both monitors show at their real shape whichever source lists the game.
 

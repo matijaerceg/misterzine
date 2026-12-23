@@ -1741,13 +1741,13 @@
         },
         {
           "id": "cab",
-          "label": "Inside an arcade cabinet",
+          "label": "Inside an arcade cabinet (JAMMA)",
           "require": [
             [
               "jamma"
             ]
           ],
-          "short": "Arcade cabinet"
+          "short": "JAMMA connector"
         },
         {
           "id": "pocket",

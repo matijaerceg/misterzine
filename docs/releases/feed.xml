@@ -6,7 +6,43 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Wed, 23 Dec 2026 09:24:29 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:33:35 +0000</lastBuildDate>
+<item>
+<title>[Updated] Toki (bazset) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#toki-bazset</link>
+<guid isPermaLink="false">bazset:_Arcade/_BAZSET/Toki (World).mra:2026-12-23T16:33:35+00:00</guid>
+<pubDate>Wed, 23 Dec 2026 16:33:35 +0000</pubDate>
+<category>updated</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/toki.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1989 / TAD Corporation&lt;/p&gt;&lt;p&gt;Core: Arcade-Toki&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-23 (source: bazset).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/bazset/MiSTer_BAZSET/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Macintosh IIci (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MacIIci</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MacIIci_20261223.rbf:2026-12-23T15:04:51+00:00</guid>
+<pubDate>Wed, 23 Dec 2026 15:04:51 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1989 / Apple&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-23 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacSE30_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Macintosh IIcx (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MacIIcx</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MacIIcx_20261223.rbf:2026-12-23T15:04:51+00:00</guid>
+<pubDate>Wed, 23 Dec 2026 15:04:51 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1989 / Apple&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-23 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacSE30_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] Macintosh SE/30 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#MacSE30</link>
+<guid isPermaLink="false">distribution_mister:_Computer/MacSE30_20261223.rbf:2026-12-23T15:04:51+00:00</guid>
+<pubDate>Wed, 23 Dec 2026 15:04:51 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1989 / Apple&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-23 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/MacSE30_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] Boxing Bugs (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#boxingb</link>
@@ -870,42 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_mman3.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1990 / Capcom USA (Nintendo of America license)&lt;/p&gt;&lt;p&gt;Core: NintendoPC_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NintendoPC_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Metroid (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#metroid-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/_PlayChoice-10 Games/Metroid (PlayChoice-10).mra:2026-12-21T02:46:45+00:00</guid>
-<pubDate>Mon, 21 Dec 2026 02:46:45 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_mtoid.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1986 / Nintendo&lt;/p&gt;&lt;p&gt;Core: NintendoPC_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NintendoPC_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Mike Tyson's Punch-Out!! (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#mike-tyson-s-punch-out-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/_PlayChoice-10 Games/Mike Tyson's Punch-Out!! (PlayChoice-10).mra:2026-12-21T02:46:45+00:00</guid>
-<pubDate>Mon, 21 Dec 2026 02:46:45 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_miket.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1987 / Nintendo&lt;/p&gt;&lt;p&gt;Core: NintendoPC_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NintendoPC_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Ninja Gaiden (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ninja-gaiden-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/_PlayChoice-10 Games/Ninja Gaiden (PlayChoice-10).mra:2026-12-21T02:46:45+00:00</guid>
-<pubDate>Mon, 21 Dec 2026 02:46:45 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_ngaid.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1989 / Tecmo (Nintendo of America license)&lt;/p&gt;&lt;p&gt;Core: NintendoPC_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NintendoPC_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Ninja Gaiden Episode II: The Dark Sword of Chaos (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ninja-gaiden-episode-ii-the-dark-sword-of-chaos-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/_PlayChoice-10 Games/Ninja Gaiden Episode II- The Dark Sword Of Chaos (PlayChoice-10).mra:2026-12-21T02:46:45+00:00</guid>
-<pubDate>Mon, 21 Dec 2026 02:46:45 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pc_ngai2.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Platformer / 1990 / Tecmo (Nintendo of America license)&lt;/p&gt;&lt;p&gt;Core: NintendoPC_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NintendoPC_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

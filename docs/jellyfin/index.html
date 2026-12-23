@@ -172,18 +172,18 @@
 <div class="getit">
   <div class="getrow">
     <a class="btn" href="https://github.com/matijaerceg/misterzine-jellyfin" target="_blank" rel="noopener">Get it on GitHub</a>
-    <span class="ver" id="ver"><span id="verlabel">Early access</span>: <b id="vertag">v0.1.0-beta.3</b> <span id="verdate">(2026-10-23)</span>,
-      <a id="vernotes" href="https://github.com/matijaerceg/misterzine-jellyfin/releases/tag/v0.1.0-beta.3" target="_blank" rel="noopener">release notes</a></span>
+    <span class="ver" id="ver"><span id="verlabel">Latest release</span>: <b id="vertag">v1.0.0</b> <span id="verdate">(2026-12-23)</span>,
+      <a id="vernotes" href="https://github.com/matijaerceg/misterzine-jellyfin/releases/tag/v1.0.0" target="_blank" rel="noopener">release notes</a></span>
   </div>
   <div class="lanes">
     <div class="lane">
-      <h3>Early access<span class="tag">now</span></h3>
-      <p>Install it and browse your library for free. Playing video needs the MisterZine supporter code
-         from Patreon, for members. <a href="https://www.patreon.com/MisterZine" target="_blank" rel="noopener" data-goatcounter-click="patreon-jellyfin">Get the code on Patreon</a></p>
+      <h3>Public release<span class="tag" id="pubtag">free</span></h3>
+      <p id="pubtext">Free, with no code: install it, sign in and play. Latest: v1.0.0 (2026-12-23).</p>
     </div>
     <div class="lane">
-      <h3>Public release<span class="tag later" id="pubtag">later</span></h3>
-      <p id="pubtext">Free, with no code. It starts with version 1.0, which is not out yet.</p>
+      <h3>Supporter code<span class="tag">Patreon</span></h3>
+      <p>A MisterZine code from Patreon unlocks the supporter extras, such as the screensavers, the chapter
+         browser and the playback themes, and early-access versions when one is out. <a href="https://www.patreon.com/MisterZine" target="_blank" rel="noopener" data-goatcounter-click="patreon-jellyfin">Get the code on Patreon</a></p>
     </div>
   </div>
 </div>
@@ -244,13 +244,13 @@
 </div>
 
 <h2>Install</h2>
-<p>Put the installer from <a href="https://github.com/matijaerceg/misterzine-jellyfin/releases" target="_blank" rel="noopener">GitHub releases</a>
-   in the SD card's Scripts folder and run it. After that, open it from the main menu, pick
+<p>Put the Public installer, MisterZine-Jellyfin-Install-Public.sh, from <a href="https://github.com/matijaerceg/misterzine-jellyfin/releases" target="_blank" rel="noopener">GitHub releases</a>
+   in the SD card's Scripts folder and run it. After that, open MisterZine Jellyfin from the main menu, pick
    your server and sign in. The <a href="https://github.com/matijaerceg/misterzine-jellyfin#readme" target="_blank" rel="noopener">README on GitHub</a>
    has the steps and a short help page for when something goes wrong.</p>
 <p>You need a networked MiSTer on current MiSTer Linux, about 30 MB free on the SD card, and a Jellyfin
    server you can sign in to, reachable over IPv4, with transcoding allowed for your account.</p>
-<p class="muted">It is beta software and it talks to your real Jellyfin account: playback, watched marks and
+<p class="muted">It talks to your real Jellyfin account: playback, watched marks and
    resume points change your library.</p>
 
 <h2>Bugs and questions</h2>
@@ -276,7 +276,7 @@
   // is only the fallback for when the API call fails (offline, rate-limited).
   // One list call answers both lanes: the newest beta (tags vX.Y.Z-beta.N
   // only, so one-off tester builds never show) and the newest public release.
-  // Once 1.0 is out the public lane shows it with no edit here. Cached for an
+  // The public lane and the line above follow new releases with no edit here. Cached for an
   // hour per browser.
   (function () {
     var KEY = 'mz-jellyfin-release';
@@ -294,7 +294,7 @@
         var tag = document.getElementById('pubtag');
         tag.textContent = 'free'; tag.classList.remove('later');
         document.getElementById('pubtext').textContent =
-          'Free, with no code. Latest: ' + r.pub.tag + (r.pub.date ? ' (' + r.pub.date + ')' : '') + '.';
+          'Free, with no code: install it, sign in and play. Latest: ' + r.pub.tag + (r.pub.date ? ' (' + r.pub.date + ')' : '') + '.';
       }
     }
     try {

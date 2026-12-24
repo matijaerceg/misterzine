@@ -6,7 +6,25 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 02:04:24 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 12:45:16 +0000</lastBuildDate>
+<item>
+<title>[New] New York! New York! (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#nyny</link>
+<guid isPermaLink="false">smojefpga:_Arcade/New York! New York!.mra:2026-12-24T12:45:16+00:00</guid>
+<pubDate>Thu, 24 Dec 2026 12:45:16 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/new-york-new-york.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1980 / Sigma Enterprises Inc.&lt;/p&gt;&lt;p&gt;Core: NYNY&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-24 (source: smojefpga).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/smojeFPGA/Arcade-NYNY_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Waga Seishun no Arcadia (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#warcadia</link>
+<guid isPermaLink="false">smojefpga:_Arcade/Waga Seishun no Arcadia.mra:2026-12-24T12:45:16+00:00</guid>
+<pubDate>Thu, 24 Dec 2026 12:45:16 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/waga-seishun-no-arcadia.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1982 / Sigma Enterprises Inc.&lt;/p&gt;&lt;p&gt;Core: NYNY&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-24 (source: smojefpga).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/smojeFPGA/Arcade-NYNY_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Arcade-Midway-Wolf-Unit (Arcade core, 7 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#mortal-kombat-3-gm0rk</link>
@@ -888,24 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/nvs_platoon.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1987 / Ocean Software Limited&lt;/p&gt;&lt;p&gt;Core: NintendoVS_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NintendoVS_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Vs. Raid on Bungeling Bay (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#vs-raid-on-bungeling-bay-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Vs. Raid On Bungeling Bay.mra:2026-12-21T02:46:45+00:00</guid>
-<pubDate>Mon, 21 Dec 2026 02:46:45 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/bnglngby.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1985 / Nintendo / Broderbund Software Inc.&lt;/p&gt;&lt;p&gt;Core: NintendoVS_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NintendoVS_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Vs. Slalom (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#vs-slalom-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Vs. Slalom.mra:2026-12-21T02:46:45+00:00</guid>
-<pubDate>Mon, 21 Dec 2026 02:46:45 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/vsslalom.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1986 / Rare Coin-It Inc.&lt;/p&gt;&lt;p&gt;Core: NintendoVS_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-21 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-NintendoVS_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

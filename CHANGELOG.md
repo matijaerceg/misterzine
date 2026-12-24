@@ -2,6 +2,10 @@
 
 User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
+## 2026-12-23
+
+- The new COSMAC VIP core is listed with its year, maker, a hardware photo and a note on the ROM files it needs.
+
 ## 2026-12-22
 
 - Hardware landscape: the page now says plainly, at the top and in every pop-up, that a listing is not an endorsement and that you should do your own research before buying. Five taglines that read as the site's own verdict ("the value pick", "the default recommendation") now just describe the product.

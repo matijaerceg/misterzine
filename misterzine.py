@@ -1679,6 +1679,7 @@ CORE_FROZEN_DATES = {
     "EXL100":        "2026-12-03",  # repo carries dev history from 2026-11-18; went public 2026-12-02, in Distribution 2026-12-03
     "PCAT-286":      "2026-12-19",  # repo carries dev history from 2026-09-09; MiSTer-devel repo created 2026-10-18, in Distribution 2026-12-19
     "PCFX":          "2026-12-03",  # repo carries dev history from 2025-11-22; MiSTer-devel repo created 2026-10-18, in Distribution 2026-12-03
+    "COSMAC-VIP":    "2026-12-23",  # repo carries dev history from 2026-11-07; MiSTer-devel repo created 2026-12-23, in Distribution 2026-12-23
     "Laser500":      "2026-11-24",  # new core; repo (created 2026-11-24) carries the MiST core's history from 2022
 }
 
@@ -5222,6 +5223,7 @@ COMPUTER_MANUFACTURER = {
     "Sun-3": "Sun Microsystems",
     "SunSparcStation20": "Sun Microsystems",
     "Cray-XMP": "Cray Research",
+    "COSMAC-VIP": "RCA",
     "3B1": "AT&T",  # UNIX PC (PC 7300 / 3B1); designed and built by Convergent Technologies
     "JR100": "Panasonic",  # sold as the National JR-100 in Japan (Matsushita)
     "BasicMasterJr": "Hitachi",  # also in CONSOLE_MANUFACTURER: Distribution files it under _Console/
@@ -5287,6 +5289,7 @@ CORE_YEAR = {
     "HP9K715": "1994",  # Model 715/64 (PA-7100LC), 1994
     "IBMRS6K7248_90MHz": "1995",  # 43P 7248 announced June 1995
     "Cray-XMP": "1982",
+    "COSMAC-VIP": "1977",
     "3B1": "1985",  # AT&T UNIX PC (PC 7300), 1985; the 3B1 revision followed in 1986
     "JR100": "1981",
     "BasicMasterJr": "1981",  # Hitachi MB-6885
@@ -5400,6 +5403,7 @@ SYSTEM_TITLES = {
     "CoCo2": "Color Computer 2",
     "CoCo3": "Color Computer 3",
     "ColecoAdam": "Coleco Adam",
+    "COSMAC-VIP": "COSMAC VIP",
     "eg2000": "Colour Genie EG2000",
     "Enterprise": "Enterprise 64/128",
     "IQ151": "IQ 151",
@@ -5488,6 +5492,7 @@ CORE_NOTES = {
     "SC3000": "The screen stays blank until you load a cartridge. Press F12, choose Cartridge, and load BASIC or a game. SG-1000 game cartridges also work.",
     "VG5000": "Also sold as the Radiola VG5000 and the Schneider VG5000. Needs the BASIC 1.1 ROM saved as games/VG5000/boot.rom to start; programs load from .k7 or .wav tape files.",
     "Laser500": "Also runs as the Laser 350 and Laser 700. Choose the model under Machine > Model, then Apply and reset. Needs the system ROM saved as games/LASER500/boot.rom to start.",
+    "COSMAC-VIP": "Needs the VIP monitor ROM saved as games/COSMAC-VIP/boot0.rom to start. Also loads CHIP-8, CHIP-8X and SUPER-CHIP programs, each with its own interpreter ROM (boot1.rom to boot3.rom).",
     "Frotz": "A Z-machine interpreter for Infocom's interactive fiction (Zork and the rest). The story files are not included.",
     "Robots": "Kodak's 1988 VCR board game. The game's video file is not included.",
 }

@@ -275,7 +275,7 @@ New arcade titles even get screenshots auto-backfilled from libretro-thumbnails 
 daily run; the higher-quality progettoSNAPS pass is a manual local step (see
 [Images](#the-image-pipeline-tools)).
 
-## The nineteen sources (all public)
+## The twenty-one sources (all public)
 
 What the tracker lists and what takes a source off it is stated on the site's
 [listing policy](https://misterzine.fyi/listing-policy/) page (`docs/listing-policy/`); the
@@ -395,6 +395,7 @@ alongside `DELISTED_SOURCES`.
    2026-09-16 and 2026-09-23 under other core names, which is where their debuts come from;
    the site folds Ongo's copies into these rows.
 20. **Rodimus Cores**: `RodimusFVC/Rodimus_MiSTer_DB` `db` branch (opt-in, section `[RodimusFVC/Rodimus_MiSTer_DB]`), since 2026-11-16. RodimusFVC's own builds, many named `_TestBuild`: whole board families in one core (Galaxian, Space Invaders, Sega VIC Dual, Exidy, Universal, Gottlieb, Williams, Sega G80 and others), plus the Frotz interactive fiction core and Kodak's VCR game Isaac Asimov's Robots, one Other row each (the Infocom story MGLs are not listed). Everything installs under `_RodimusCores/` instead of the SD root: `SOURCE_PATH_MAPS` reads his paths in the usual `_Arcade/` shape and `sd_path` maps them back for the exported `mra` (the launch path). `_artwork` and `Not Working` MRAs are skipped. Every file entry carries its own url into a core repo, so the MRAs are fetched from the db. No tags. He also maintains Distribution cores, so it is in `DISTRIBUTION_TAKES_OVER`: about 290 of his 477 games are listed only under the Distribution, which keeps the earlier of the two debuts.
+21. **smojeFPGA**: `smojeFPGA/MiSTer_smojeFPGA` `db` branch (opt-in, section `[smojeFPGA/MiSTer_smojeFPGA]`), since 2026-12-24. One core, NYNY, for Sigma Enterprises' New York! New York! board (New York! New York!, its Gottlieb set as an alternative, and Waga Seishun no Arcadia), GPL-3.0 source in `smojeFPGA/Arcade-NYNY_MiSTer`. Account, core and db were all created 2026-12-24; the developer asked for the listing through the feedback form that day. MRAs and the rbf committed on `main`, MRAs flat in `_Arcade/` with `_alternatives`, real per-core tags. Debuts frozen to 2026-12-24 (`SMOJEFPGA_FROZEN_DATES`).
 
 Debuts for these seven are frozen per MRA (`*_FROZEN_DATES`): the day the MRA was first
 committed where it is served from, but not before the core's first public build (Gm0rk's
@@ -404,7 +405,7 @@ in `DISTRIBUTION_TAKES_OVER`: that rule hides a row whenever the Distribution sh
 same game, even on another core (the Distribution's own Detana!! Twin Bee would hide
 jlrh's).
 
-All twenty publish the same `{timestamp, files{path:{hash,size}}}` format, so one parser
+All twenty-one publish the same `{timestamp, files{path:{hash,size}}}` format, so one parser
 handles them.
 
 Jotego and Coin-Op also publish Patreon early-access entries in their databases.

@@ -2,6 +2,10 @@
 
 User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
+## 2026-12-24
+
+- Release tracker: now also tracks smojeFPGA's database (opt-in, section [smojeFPGA/MiSTer_smojeFPGA]): a new core for Sigma's New York! New York! board, with New York! New York! and Waga Seishun no Arcadia.
+
 ## 2026-12-23
 
 - The new COSMAC VIP core is listed with its year, maker, a hardware photo and a note on the ROM files it needs.

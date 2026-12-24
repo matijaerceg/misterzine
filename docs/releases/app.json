@@ -60,6 +60,7 @@
   "KonamiGXT1": "Konami GX (Type 1)",
   "KonamiGXT34": "Konami GX (Type 3/4, twin monitor)",
   "Limenko": "Limenko Power System 2",
+  "NYNY": "Sigma (New York! New York! HW)",
   "Namco6809_TestBuild": "Namco 6809 (test build)",
   "Namco_NA1_NA2": "Namco NA-1 / NA-2",
   "Namco_NB1": "Namco NB-1",
@@ -346,6 +347,12 @@
    "in_update_all": false,
    "name": "Slop Cores (TheJesusFish)",
    "section": "TheJesusFish/Slop-Core"
+  },
+  "smojefpga": {
+   "db_url": "https://raw.githubusercontent.com/smojeFPGA/MiSTer_smojeFPGA/db/db.json.zip",
+   "in_update_all": false,
+   "name": "smojeFPGA",
+   "section": "smojeFPGA/MiSTer_smojeFPGA"
   },
   "theypsilon_unofficial_distribution": {
    "db_url": "",

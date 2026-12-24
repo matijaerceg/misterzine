@@ -49,7 +49,7 @@ const SITE_SOURCE_LABELS = { distribution_mister: 'MiSTer-devel',
   blahm1d: 'blahm1d', bazset: 'bazset', rossops: 'rossops', ongo: 'Ongo',
   tomsvr: 'TomSVR', decoryah: 'decoryah', ppriest: 'ppriest', gm0rk: 'Gm0rk',
   jlrh: 'jlrh', shmupfan: 'shmupfan', asturur: 'asturur',
-  rodimus: 'Rodimus Cores' };
+  rodimus: 'Rodimus Cores', smojefpga: 'smojeFPGA' };
 
 function siteSingletonTitles(rows) {
   // Only known source-brand suffixes are disposable. Never strip arbitrary

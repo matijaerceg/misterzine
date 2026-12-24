@@ -293,6 +293,21 @@ SOURCES = [
         "db_url": "https://raw.githubusercontent.com/RodimusFVC/Rodimus_MiSTer_DB/db/db.json.zip",
     },
     {
+        # smojeFPGA's db, public since 2026-12-24 (the developer asked for
+        # the listing through the site's feedback form the same day): one
+        # core, NYNY, for Sigma Enterprises' New York! New York! board
+        # (nyny, the Gottlieb set as an alternative, and Waga Seishun no
+        # Arcadia). GPL-3.0 source in smojeFPGA/Arcade-NYNY_MiSTer; the
+        # README says it was written with AI assistance and tested over
+        # HDMI only. Standard DB-Template db (db.json.zip on `db`), MRAs
+        # and the rbf committed on main, MRAs flat in _Arcade/ with
+        # _alternatives, real per-core tags (arcadenyny). None of its games
+        # is in another db. Opt-in: [smojeFPGA/MiSTer_smojeFPGA].
+        "id": "smojefpga",
+        "name": "smojeFPGA",
+        "db_url": "https://raw.githubusercontent.com/smojeFPGA/MiSTer_smojeFPGA/db/db.json.zip",
+    },
+    {
         # Ongo's community database. It aggregates arcade MRAs and core builds
         # alongside other system databases, ROM payloads, scripts and extras;
         # only arcade MRA files and the shipped _Arcade/cores bitstreams are
@@ -381,6 +396,12 @@ SIBLING_VARIANT_SOURCES = {"blahm1d", "ongo", "tomsvr", "decoryah", "jlrh", "mea
 # most of his db's games already ship there (owner's call 2026-11-16: the
 # Distribution's row wins).
 DISTRIBUTION_TAKES_OVER = {"rossops", "decoryah", "ppriest", "gm0rk", "rodimus"}
+
+# Sources added on the very day their first games came out. A first import
+# is normally a silent seed (old games, no events, so nothing in the feeds);
+# for these the first import IS the release, so it is logged as 'new' like
+# any later addition. Inert once the source has catalog rows.
+DEBUT_SEED_SOURCES = {"smojefpga"}
 
 # Dbs that install outside _Arcade/. RodimusFVC's lives in a top folder of
 # its own: _RodimusCores/_Arcade/ for the MRAs and _RodimusCores/cores/ for
@@ -1109,7 +1130,7 @@ def cmd_snapshot(args):
             # gitignored). Fall back to the committed catalog table so the diff
             # still works; only a genuinely empty catalog is a true first seed.
             old_files = catalog_files(con, source["id"])
-            seed = not old_files
+            seed = not old_files and source["id"] not in DEBUT_SEED_SOURCES
         # An on-disk snapshot predating a SOURCE_SYSTEMS narrowing still lists
         # the untracked paths; drop them so they can't read as 'removed'.
         old_files = tracked_files(source["id"], old_files)
@@ -1878,6 +1899,7 @@ MRA_REPOS = [
     # per-file urls into ~35 core repos' releases/; paths read in the
     # _Arcade/ shape (SOURCE_PATH_MAPS), alternatives included
     ("rodimus", None, None, "_Arcade"),
+    ("smojefpga", "smojeFPGA/MiSTer_smojeFPGA", "main", "_Arcade"),
 ]
 
 
@@ -4199,6 +4221,19 @@ RODIMUS_CORE_REPOS = {
     "robots": "RodimusFVC/VCR_Robots",
 }
 
+SMOJEFPGA_REPO = "smojeFPGA/MiSTer_smojeFPGA"
+SMOJEFPGA_CORE_REPOS = {
+    "nyny": "smojeFPGA/Arcade-NYNY_MiSTer",
+}
+# Debut dates for the smojeFPGA initial import. Account, core repo and db
+# were all created 2026-12-24 UTC (first commit 10:51), and nothing shipped
+# these games on MiSTer before, so the debut is that day whichever day the
+# seed lands on. Post-import titles need no entry.
+SMOJEFPGA_FROZEN_DATES = {
+    "New York! New York!.mra": "2026-12-24",
+    "Waga Seishun no Arcadia.mra": "2026-12-24",
+}
+
 ONGO_CORE_REPOS = {
     "namco_na1_na2": "kyledlester/Namco_NA1_NA2_MiSTer",
     "namco_nb1": "kyledlester/Namco_NB1_MiSTer",
@@ -4241,6 +4276,7 @@ OPTIN_DB_SOURCES = {
     # all four cores ship from the db repo; the source is a jtcores branch
     "asturur": (ASTURUR_REPO, {}, ASTURUR_FROZEN_DATES),
     "rodimus": (RODIMUS_REPO, RODIMUS_CORE_REPOS, RODIMUS_FROZEN_DATES),
+    "smojefpga": (SMOJEFPGA_REPO, SMOJEFPGA_CORE_REPOS, SMOJEFPGA_FROZEN_DATES),
 }
 
 
@@ -5979,6 +6015,8 @@ def _core_label(r, fork_info, repo_maps):
         # NOT "RodimusFVC": MiSTer-devel repos he maintains may label the
         # Distribution's builds by owner, and the two must differ
         return "Rodimus Cores"
+    if r["source_id"] == "smojefpga":
+        return "smojeFPGA"
     repo =(r["repo"] or "").strip()
     if not repo and rbf:
         repo = (repo_maps.get("arcade") or {}).get(rbf.lower(), "")

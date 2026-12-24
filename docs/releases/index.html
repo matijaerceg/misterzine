@@ -1742,7 +1742,7 @@
 </dialog>
 <script src="../lists/lists.js?v=c7502c4e44"></script>
 <script src="custom-lists.js?v=3fc5a24b7b"></script>
-<script src="./source-visibility.js?v=14"></script>
+<script src="./source-visibility.js?v=15"></script>
 <script src="./filter-memory.js?v=1"></script>
 <script src="./view-presets.js?v=3"></script>
 <script src="../mask.js?v=4"></script>
@@ -2307,6 +2307,8 @@ const CORE_NAMES = {
   'SegaSystem1-2_TestBuild': 'Sega System 1 / 2 (test build)', 'SegaG80': 'Sega G80 raster',
   'Konami82': 'Konami (early 80s boards)', 'Pacman': 'Pac-Man HW (Rodimus Cores)',
   'CrazyClimber': 'Crazy Climber HW (Rodimus Cores)',
+  // smojeFPGA's core
+  'NYNY': 'Sigma (New York! New York! HW)',
   // Irem
   'IremM92': 'Irem M92', 'IremM72': 'Irem M72', 'IremM90': 'Irem M90', 'IremM107': 'Irem M107', 'iremm62': 'Irem M62',
   'traverseusa': 'Irem (Traverse USA)',
@@ -2368,6 +2370,7 @@ const SRC_NAMES = {
   shmupfan: 'shmupfan',
   asturur: 'asturur',
   rodimus: 'Rodimus Cores (RodimusFVC)',
+  smojefpga: 'smojeFPGA',
   theypsilon_unofficial_distribution: 'theypsilon Unofficial Distribution',
 };
 const SRC_SEARCH = {
@@ -2390,6 +2393,7 @@ const SRC_SEARCH = {
   shmupfan: 'shmupfan shmup fan',
   asturur: 'asturur andrea mister-cores',
   rodimus: 'rodimus rodimusfvc rodimus cores',
+  smojefpga: 'smojefpga smoje nyny',
   theypsilon_unofficial_distribution: 'theypsilon unofficial nemesis',
 };
 // Databases update_all has no settings toggle for: the visitor must hand-add
@@ -2510,6 +2514,13 @@ const OPTIN_DBS = {
       'fiction core and Kodak\'s VCR game Isaac Asimov\'s Robots, installed to their own _RodimusCores ' +
       'folder. Most of its games also ship in the MiSTer Distribution, some on cores he also maintains ' +
       'there; the website lists those under the Distribution.',
+  },
+  smojefpga: {
+    section: 'smojeFPGA/MiSTer_smojeFPGA',
+    url: 'https://raw.githubusercontent.com/smojeFPGA/MiSTer_smojeFPGA/db/db.json.zip',
+    what: 'smojeFPGA\'s core for the Sigma Enterprises board of New York! New York! and Waga Seishun ' +
+      'no Arcadia. Written with AI assistance and tested over HDMI only so far (the core\'s README ' +
+      'says so).',
   },
 };
 
@@ -5030,6 +5041,7 @@ const FT_SECTIONS = {   // ini section name = each db's db_id
   shmupfan: 'shmupfan',
   asturur: 'asturur/Mister-cores',
   rodimus: 'RodimusFVC/Rodimus_MiSTer_DB',
+  smojefpga: 'smojeFPGA/MiSTer_smojeFPGA',
   theypsilon_unofficial_distribution: 'theypsilon_unofficial_distribution',
 };
 function buildFavExport() {

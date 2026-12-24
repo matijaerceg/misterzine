@@ -7961,7 +7961,16 @@ LIBRETRO_TREE_API = "/repos/libretro-thumbnails/MAME/git/trees/master?recursive=
 # Arcade Database serves per-setname native-res PNGs (the same progettoSNAPS
 # captures our manual local pass extracts from the pack zips), but only to
 # requests that look like a browser: plain curl / default-UA fetches 404.
-ADB_MEDIA = "https://adb.arcadeitalia.net/media/mame.current/{}/{}.png"
+# The address changed about 2026-12-05 (was media/mame.current/<folder>/<set>.png,
+# which now answers 403 for every set). The manifest still records the old
+# "<folder>/<set>.png" form, so ADB_KINDS maps its folder to the new name.
+ADB_MEDIA = "https://adb.arcadeitalia.net/media/mame/machines/{sn}/{kind}"
+ADB_KINDS = {"titles": "title", "ingames": "ingame"}
+# A refused request (403/429) costs three sleeps in http_get. From 2026-12-05
+# to 2026-12-24 ADB refused all of them and every refresh slept ~40 minutes,
+# so after this many refusals with no hit the run stops asking ADB.
+ADB_REFUSAL_LIMIT = 4
+_REFUSALS = {}
 ADB_HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                              "AppleWebKit/537.36 (KHTML, like Gecko) "
                              "Chrome/126.0 Safari/537.36",
@@ -8010,6 +8019,9 @@ def _fetch_png(url, dest, headers=None, label=""):
         body = http_get(url, headers=headers)
     except Exception as e:
         log(f"    {label} miss: {e}")
+        if getattr(e, "code", None) in (403, 429):
+            host = label.split(" ", 1)[0]
+            _REFUSALS[host] = _REFUSALS.get(host, 0) + 1
         return False
     if not body or body[:8] != b"\x89PNG\r\n\x1a\n":
         return False
@@ -8134,6 +8146,7 @@ def _backfill_arcade_images(data):
         return  # steady state: no new titles, no young misses
 
     hits = 0
+    adb_gave_up = False
     leftovers = []  # rows ADB couldn't cover; get the libretro tier
     for r, entry in todo:
         sn = (r.get("sn") or "").lower()
@@ -8144,8 +8157,17 @@ def _backfill_arcade_images(data):
                                   ("ingames", "snap_img", "snap")):
             if not sn:
                 continue
+            if not hits and _REFUSALS.get("adb", 0) >= ADB_REFUSAL_LIMIT:
+                if not adb_gave_up:
+                    adb_gave_up = True
+                    msg = ("Arcade Database refused every screenshot request; "
+                           "skipping it for this run (has its address changed?)")
+                    log("  " + msg)
+                    if os.environ.get("GITHUB_ACTIONS"):
+                        print(f"::warning::{msg}")
+                continue
             dest = DOCSDIR / "images" / slot / (sn + ".png")
-            if _fetch_png(ADB_MEDIA.format(kind, urllib.parse.quote(sn)), dest,
+            if _fetch_png(ADB_MEDIA.format(sn=urllib.parse.quote(sn), kind=ADB_KINDS[kind]), dest,
                           headers=ADB_HEADERS, label=f"adb {kind}/{sn}"):
                 entry[field] = f"{kind}/{sn}.png"
                 entry["source"] = "adb"

@@ -27,7 +27,7 @@
 // Nothing about the requester is stored or logged; only upstream outcomes are.
 
 const SETNAME_RE = /^[a-z0-9_]{1,32}$/;
-const KINDS = { snap: 'ingames', title: 'titles' }; // our kind -> Arcade Database folder
+const KINDS = { snap: 'ingame', title: 'title' }; // our kind -> Arcade Database media name
 const LIBRETRO_FOLDER = { snap: 'Named_Snaps', title: 'Named_Titles' };
 const PNG_MAGIC = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
 const BLANK_CHECK_MAX = 512 * 1024;
@@ -149,7 +149,8 @@ async function onMiss(kind, sn, env) {
 
 async function fetchUpstream(kind, sn, env) {
   const deadline = Date.now() + UPSTREAM_BUDGET_MS;
-  const adb = `https://adb.arcadeitalia.net/media/mame.current/${KINDS[kind]}/${sn}.png`;
+  // media/mame.current/<folder>/<sn>.png answers 403 since about 2026-12-05
+  const adb = `https://adb.arcadeitalia.net/media/mame/machines/${sn}/${KINDS[kind]}`;
   let got = await fetchPNG(adb, ADB_HEADERS, deadline);
   if (got) return { ...got, src: 'adb' };
   const desc = (await descs(env))[sn];

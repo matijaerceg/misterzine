@@ -22,7 +22,7 @@ describe('misses with upstream on', () => {
   });
 
   it('stores an Arcade Database PNG with its dims', async () => {
-    fetchMock.get('https://adb.arcadeitalia.net').intercept({ path: '/media/mame.current/ingames/newgame.png' }).reply(200, Buffer.from(COLOR));
+    fetchMock.get('https://adb.arcadeitalia.net').intercept({ path: '/media/mame/machines/newgame/ingame' }).reply(200, Buffer.from(COLOR));
     const r = await get('/snap/newgame.png');
     expect(r.status).toBe(200);
     expect(r.headers.get('X-Image-Source')).toBe('adb');
@@ -35,14 +35,14 @@ describe('misses with upstream on', () => {
   });
 
   it('falls through HTML, then libretro by description, else remembers the miss', async () => {
-    fetchMock.get('https://adb.arcadeitalia.net').intercept({ path: '/media/mame.current/ingames/twogame.png' }).reply(200, '<html>nope</html>');
+    fetchMock.get('https://adb.arcadeitalia.net').intercept({ path: '/media/mame/machines/twogame/ingame' }).reply(200, '<html>nope</html>');
     fetchMock.get('https://raw.githubusercontent.com').intercept({ path: '/libretro-thumbnails/MAME/master/Named_Snaps/' + encodeURIComponent('Two_ Game _ Co') + '.png' }).reply(200, Buffer.from(COLOR));
     let r = await get('/snap/twogame.png');
     expect(r.status).toBe(200);
     expect(r.headers.get('X-Image-Source')).toBe('libretro');
     await r.arrayBuffer();
 
-    fetchMock.get('https://adb.arcadeitalia.net').intercept({ path: '/media/mame.current/ingames/threegame.png' }).reply(404, '');
+    fetchMock.get('https://adb.arcadeitalia.net').intercept({ path: '/media/mame/machines/threegame/ingame' }).reply(404, '');
     fetchMock.get('https://raw.githubusercontent.com').intercept({ path: '/libretro-thumbnails/MAME/master/Named_Snaps/Three.png' }).reply(404, '');
     r = await get('/snap/threegame.png');
     expect(r.status).toBe(404);
@@ -55,7 +55,7 @@ describe('misses with upstream on', () => {
   });
 
   it('treats an all-black capture as a miss', async () => {
-    fetchMock.get('https://adb.arcadeitalia.net').intercept({ path: '/media/mame.current/ingames/blackgame.png' }).reply(200, Buffer.from(BLACK));
+    fetchMock.get('https://adb.arcadeitalia.net').intercept({ path: '/media/mame/machines/blackgame/ingame' }).reply(200, Buffer.from(BLACK));
     fetchMock.get('https://raw.githubusercontent.com').intercept({ path: '/libretro-thumbnails/MAME/master/Named_Snaps/Black.png' }).reply(404, '');
     expect((await get('/snap/blackgame.png')).status).toBe(404);
     expect(await env.IMAGES.head('snap/blackgame.png')).toBeNull();

@@ -158,7 +158,11 @@ def do_adb(manifest):
             if os.path.exists(out):
                 continue
             os.makedirs(os.path.dirname(out), exist_ok=True)
-            url = "https://adb.arcadeitalia.net/media/mame.current/" + ref
+            # ref is the manifest's "<folder>/<set>.png"; ADB's address has been
+            # media/mame/machines/<set>/<title|ingame> since about 2026-12-05
+            folder, name = ref.split("/", 1)
+            url = ("https://adb.arcadeitalia.net/media/mame/machines/"
+                   + name[:-4] + "/" + {"titles": "title", "ingames": "ingame"}[folder])
             try:
                 data = urllib.request.urlopen(urllib.request.Request(url, headers=headers),
                                               timeout=60, context=SSL_CONTEXT).read()

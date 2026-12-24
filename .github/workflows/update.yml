@@ -20,6 +20,7 @@ concurrency:
 
 permissions:
   contents: write   # needed to push the refreshed data + site back to main
+  actions: write    # lets a run that lost a push race start its own replacement
 
 jobs:
   update:
@@ -131,12 +132,24 @@ jobs:
             # the MAD CSV is the fetch-failure fallback for the arcade metadata.
             git add data/misterzine.sqlite data/cache/image_manifest.json data/cache/ArcadeDatabase.csv data/cache/mame_meta.json.gz data/cache/mame2003_specs.json.gz data/cache/mame_current_specs.json.gz data/cache/mra_specs.json data/cache/arcade_patches.json data/cache/coinop_access.json
             git commit -m "Update: refresh releases ($(date -u +'%Y-%m-%d %H:%M') UTC)"
-            # Retry absorbs a racing push landing on main between our
-            # checkout and push.
+            # A push that lands on main while this job runs (it can take most
+            # of an hour) rejects ours. Replay our commit on top of it and try
+            # again. Files the job changed without committing would stop the
+            # rebase, and the runner is thrown away afterwards, so drop them.
             for i in 1 2 3; do
               if git push; then exit 0; fi
               git fetch origin main
-              git rebase origin/main
+              git reset -q --hard HEAD
+              if ! git rebase origin/main; then
+                # The other push changed the same generated files (a hand-patched
+                # data.json, say). Ours were built from the old tree, so neither
+                # copy is right: publish nothing and start a fresh run on the new
+                # main. It queues behind this one (same concurrency group).
+                git rebase --abort
+                gh workflow run update.yml --ref main
+                echo "::warning::Lost a push race on generated files. Published nothing; a replacement run is queued."
+                exit 0
+              fi
             done
             exit 1
           fi

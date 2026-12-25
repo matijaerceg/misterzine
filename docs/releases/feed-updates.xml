@@ -6,7 +6,25 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Thu, 24 Dec 2026 17:51:45 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 23:08:40 +0000</lastBuildDate>
+<item>
+<title>[Updated] AtomiswaveDV1 (Arcade core, 28 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#anmlbskt</link>
+<guid isPermaLink="false">decoryah:_Arcade/cores/AtomiswaveDV1_20261224.rbf:2026-12-24T23:08:40+00:00</guid>
+<pubDate>Thu, 24 Dec 2026 23:08:40 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Animal Basket, Block Pong-Pong, Demolish Fist, Dirty Pigskin Football, Dolphin Blue, Extreme Hunting, Extreme Hunting 2, Faster Than Speed, Fist Of The North Star, Guilty Gear Isuka, Guilty Gear X ver. 1.5, Knights of Valour - The Seven Spirits, Maximum Speed, Metal Slug 6, NeoGeo Battle Coliseum, Net@Select: Horse Racing - Victory Furlong, Net@Select: Salaryman Kintaro, Ranger Mission, Samurai Spirits Tenkaichi Kenkakuden, Sega Bass Fishing Challenge Version A, Sega Clay Challenge, Sports Shooting USA, Sushi Bar, The King of Fighters Neowave, The King of Fighters XI, The Rumble Fish, The Rumble Fish 2, WaiWai Drive.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-24 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Atomiswave_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] NaomiDV1 (Arcade core, 25 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#cspike</link>
+<guid isPermaLink="false">decoryah:_Arcade/cores/NaomiDV1_20261224.rbf:2026-12-24T23:08:40+00:00</guid>
+<pubDate>Thu, 24 Dec 2026 23:08:40 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Cannon Spike, Capcom Vs. SNK: Millennium Fight 2000, Cosmic Smash, Dead or Alive 2 Millennium, Giant Gram: All Japan Pro Wrestling 2, Giga Wing 2, Guilty Gear X, Heavy Metal: Geomatrix, Kasei Channel Mars TV, Marvel Vs. Capcom 2: New Age of Heroes, Mobile Suit Gundam: Federation Vs. Zeon, Nittere Shiki! Mirai Yosou Studio, Power Stone, Power Stone 2, Project Justice, Puyo Puyo Da!, Shin Nihon Pro Wrestling Toukon Retsuden 4 Arcade Edition, Slashout, Spawn: In the Demon's Hand, Toy Fighter, Virtua NBA, Virtua Striker 2 Ver. 2000, Virtua Tennis, WWF Royal Rumble, Zero Gunner 2.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-24 (source: decoryah).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/decoryah/Arcade-Naomi_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] Acrobatic Dog-Fight (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#dogfgt</link>
@@ -888,24 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/riotcity.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1991 / Sega / Westone&lt;/p&gt;&lt;p&gt;Core: jts16b&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/s16b"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Rompers (Jotego) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#rompers</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Rompers (Japan, new version (Rev B)).mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/rompers.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1989 / Namco&lt;/p&gt;&lt;p&gt;Core: jtshouse&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/shouse"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] SDI - Strategic Defense Initiative (Jotego) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#sdi</link>
-<guid isPermaLink="false">jtbindb:_Arcade/SDI Strategic Defense Initiative (Japan, New Ver., S16A) [FD1089B 317-0027].mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/sdi.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1987 / Sega&lt;/p&gt;&lt;p&gt;Core: jts16&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/s16"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

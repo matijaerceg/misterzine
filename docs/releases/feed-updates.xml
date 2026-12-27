@@ -6,7 +6,25 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 23:45:16 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:24:14 +0000</lastBuildDate>
+<item>
+<title>[Updated] Vastar (Arcade core, 18 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bcruzm12</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/Vastar_20261226.rbf:2026-12-27T09:24:14+00:00</guid>
+<pubDate>Sun, 27 Dec 2026 09:24:14 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Battle Cruiser M-12, Changes, Dog Fight, Espial, Funky Bee, Hoccer, Hopper Robo, Marine Boy, Mogu Chan, Net Wars, Planet Probe, Sky Lancer, Springer, The Bounty, The Percussor, Vastar, Wanted (Sigma), Zodiack.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-27 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Vastar_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] N-Gage (Console core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#NGage</link>
+<guid isPermaLink="false">distribution_mister:_Console/NGage_20261227.rbf:2026-12-27T09:24:14+00:00</guid>
+<pubDate>Sun, 27 Dec 2026 09:24:14 +0000</pubDate>
+<category>updated</category>
+<category>Console core</category>
+<description>&lt;p&gt;2003 / Nokia&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-27 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/NGage_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] LaserdiscGames (Arcade core, 6 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#cliffhgr</link>
@@ -888,24 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/qndream.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1996 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Quiz Tonosama no Yabou 2: Zenkoku-ban (Jotego) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#qtono2j</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Quiz Tonosama no Yabou 2 Zenkoku-ban (Japan 950123).mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/qtono2j.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1995 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps1&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps1"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Ring of Destruction: Slammasters II (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#ringdest</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Ring of Destruction Slammasters II (Europe 940902).mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ringdest.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1994 / Capcom&lt;/p&gt;&lt;p&gt;Core: jtcps2&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/cps2"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

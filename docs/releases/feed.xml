@@ -6,7 +6,25 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Sat, 26 Dec 2026 23:45:16 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 09:24:14 +0000</lastBuildDate>
+<item>
+<title>[Updated] Vastar (Arcade core, 18 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bcruzm12</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/Vastar_20261226.rbf:2026-12-27T09:24:14+00:00</guid>
+<pubDate>Sun, 27 Dec 2026 09:24:14 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Battle Cruiser M-12, Changes, Dog Fight, Espial, Funky Bee, Hoccer, Hopper Robo, Marine Boy, Mogu Chan, Net Wars, Planet Probe, Sky Lancer, Springer, The Bounty, The Percussor, Vastar, Wanted (Sigma), Zodiack.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-27 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Vastar_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] N-Gage (Console core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#NGage</link>
+<guid isPermaLink="false">distribution_mister:_Console/NGage_20261227.rbf:2026-12-27T09:24:14+00:00</guid>
+<pubDate>Sun, 27 Dec 2026 09:24:14 +0000</pubDate>
+<category>updated</category>
+<category>Console core</category>
+<description>&lt;p&gt;2003 / Nokia&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-27 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/NGage_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] LaserdiscGames (Arcade core, 6 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#cliffhgr</link>
@@ -888,24 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/noah-s-ark.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Puzzle / 1983 / Enter-Tech, Ltd.&lt;/p&gt;&lt;p&gt;Core: GamePlan_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-24 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-GamePlan_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Pirate Treasure (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#piratetr</link>
-<guid isPermaLink="false">rodimus:_Arcade/Pirate Treasure.mra:2026-12-24T01:30:58+00:00</guid>
-<pubDate>Thu, 24 Dec 2026 01:30:58 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pirate-treasure.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Maze / 1982 / Pacific Polytechnical Corp. (Tong Electronic license)&lt;/p&gt;&lt;p&gt;Core: GamePlan_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-24 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-GamePlan_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Shadow Force (Rodimus Cores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#shadow-force-rodimus-cores</link>
-<guid isPermaLink="false">rodimus:_Arcade/Shadow Force.mra:2026-12-24T01:30:58+00:00</guid>
-<pubDate>Thu, 24 Dec 2026 01:30:58 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/shadfrce.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1993 / Technos Japan&lt;/p&gt;&lt;p&gt;Core: Technos68K_TestBuild&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-24 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/RodimusFVC/Arcade-Technos68K_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

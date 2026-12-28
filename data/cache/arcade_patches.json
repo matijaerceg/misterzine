@@ -1471,6 +1471,192 @@
    "subtitle": "Hardware interface and ROM profiles",
    "summary": "The Wolf Unit+ specification defines the program ROM and graphics extensions to the Midway Wolf Unit.",
    "title": "Wolf Unit+ specification"
+  },
+  {
+   "intro": [
+    "Arcade Patches downloads are **kits**. A kit has no game in it: it makes the finished game from ROMs and discs you own. Every kit works the same way, so once you have built one, you know them all.",
+    "Want more than one or two games? [ArcadePatches](../arcadepatches/) builds and updates all of them from one menu. It starts the same way as a kit."
+   ],
+   "markup": true,
+   "sections": [
+    {
+     "anchor": "need",
+     "heading": "What you need",
+     "list": [
+      "**The kit**, from the game's page on this site.",
+      "**Your own game files.** The game's page lists them. Arcade ROMs must be MAME ROM sets: the ZIP files MAME uses, such as `vampj.zip`. Leave them zipped. Some games also need a disc.",
+      "**Python 3.12 or newer.** It's a free program that runs the kit."
+     ]
+    },
+    {
+     "anchor": "python",
+     "heading": "1. Install Python",
+     "list": [
+      "**Mac:** install Python before you type `python3` in Terminal. Without it, macOS offers to install its own developer tools, which takes a long time and gives you an older Python.",
+      "**Windows on ARM:** use Python 3.14 or newer.",
+      "**Linux:** your system probably has Python already. On Debian and Ubuntu, also run `sudo apt install python3-venv`."
+     ],
+     "paragraphs": [
+      "Get it from [python.org](https://www.python.org/downloads/) and run the installer with its usual settings. Any version from 3.12 up works with every kit, so if you already have one, skip this step."
+     ]
+    },
+    {
+     "after": [
+      "Keep the two folders apart. The kit only reads your game files; it never changes them."
+     ],
+     "anchor": "files",
+     "heading": "2. Get your files ready",
+     "steps": [
+      "Make a folder for your game files, such as `ROMs`, and put them in it. File names don't matter: the kit recognizes files by what's inside them.",
+      "Extract the kit into its own folder. On Windows, right-click the ZIP and choose **Extract All**, and pick a short folder such as `C:\\Kits`."
+     ]
+    },
+    {
+     "after": [
+      "Then type the command for your system and press Enter:"
+     ],
+     "anchor": "start",
+     "heading": "3. Start the kit",
+     "list": [
+      "**Windows:** open the folder in File Explorer, click the address bar at the top, type `cmd` and press Enter.",
+      "**Mac:** open Terminal (in Applications, Utilities). Type `cd` and a space, drag the folder onto the window and press Enter.",
+      "**Linux:** right-click inside the folder and choose **Open in Terminal**."
+     ],
+     "paragraphs": [
+      "You start a kit from a terminal, a window where you type commands. Open one in the folder you extracted, the one with `apply.py` in it:"
+     ]
+    },
+    {
+     "table": {
+      "columns": [
+       "System",
+       "Command"
+      ],
+      "rows": [
+       [
+        "Windows",
+        "`py apply.py`"
+       ],
+       [
+        "Mac and Linux",
+        "`python3 apply.py`"
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "If a file is missing, the kit names it: add it to your folder and start the kit again. It remembers your answers."
+     ],
+     "anchor": "menu",
+     "heading": "4. Answer the questions",
+     "steps": [
+      {
+       "shot": "menu",
+       "text": "Press Enter to choose **1. Build or update**. Then give it the folder with your game files: type the path, or drag the folder onto the window. The pictures here show Darkstalkers EX."
+      },
+      {
+       "shot": "choices",
+       "text": "Choose what you play on and which version you want. Type a number and press Enter."
+      },
+      {
+       "shot": "done",
+       "text": "Wait for **Done**. The kit checks your files, builds the game and shows where it put it."
+      }
+     ]
+    },
+    {
+     "after": [
+      "Don't unzip the game ZIPs.",
+      "**Soundtracks:** some kits add an arranged soundtrack. It plays on MiSTer, and in HBMAME and FBNeo builds that support CPS+ 2.0. Other builds play the game's own music.",
+      "**Starting the game in MAME:** MAME's own menu won't start a patched game. Open a terminal in your MAME folder and type `mame` and the name of the game's ZIP or folder, such as `mame vampj`. MAME warns about wrong checksums. That's expected, and the game runs normally."
+     ],
+     "anchor": "copy",
+     "heading": "5. Copy the game",
+     "paragraphs": [
+      "Open the output folder the kit showed. It has one folder for each platform you chose, and `INSTALL.txt` with the steps for your build."
+     ],
+     "table": {
+      "columns": [
+       "You play on",
+       "What to copy"
+      ],
+      "rows": [
+       [
+        "MiSTer",
+        "Everything inside the `MiSTer` folder goes to the root of your SD card. Its folders, such as `_Arcade` and `games`, merge with the ones already there. The game appears under Arcade, _Arcade Patches."
+       ],
+       [
+        "HBMAME",
+        "What's inside `HBMAME/roms` goes in your HBMAME `roms` folder. If there's a `soundtracks` folder, copy it into your HBMAME folder, beside `roms`."
+       ],
+       [
+        "FBNeo",
+        "What's inside `FBNeo/roms` goes in your FBNeo `roms` folder. If there's a `soundtracks` folder, its contents go in FBNeo's OST folder."
+       ],
+       [
+        "RetroArch (FBNeo core)",
+        "What's inside `FBNeo/roms` goes in the folder you load FBNeo games from. Soundtracks go in `system/fbneo/ost`."
+       ],
+       [
+        "MAME",
+        "The `MAME-profiles` or `mame` folder has a folder for each version. What's inside its `roms` folder goes in your MAME `roms` folder. It replaces the original game there, so keep a copy of your own ZIP."
+       ],
+       [
+        "Darksoft",
+        "The folders inside `Darksoft/games` go in your card's `games` folder."
+       ]
+      ]
+     }
+    },
+    {
+     "after": [
+      "Still stuck? Ask on the [forum](https://www.arcade-projects.com/forums/strygo-conversions.125/) and include the last lines from the terminal window."
+     ],
+     "anchor": "problems",
+     "heading": "If something goes wrong",
+     "table": {
+      "columns": [
+       "What you see",
+       "What to do"
+      ],
+      "rows": [
+       [
+        "`py` isn't recognized",
+        "Python isn't installed, or the window was open before you installed it. Open a new terminal window and try again. If it still isn't found, try `python apply.py`."
+       ],
+       [
+        "It can't open `apply.py`",
+        "The terminal is in another folder. Open it in the folder that has `apply.py` in it."
+       ],
+       [
+        "A file is missing",
+        "The kit names the file it needs. Check that it's in your folder and that it's the right version of the game. Extract RAR files first; kits can't read them."
+       ],
+       [
+        "A disc isn't recognized",
+        "Check that it's the region the game's page asks for. Keep a CUE sheet and its BIN files together."
+       ],
+       [
+        "This Python is too old",
+        "Install the current one from [python.org](https://www.python.org/downloads/), open a new terminal window and start the kit again."
+       ],
+       [
+        "Windows can't load NumPy",
+        "Usually the folder path is too long. Move the kit to a short folder such as `C:\\Kits`."
+       ],
+       [
+        "Antivirus removes a file",
+        "Extract the kit again from the ZIP you downloaded here, then restore the file from your antivirus history. You don't need to turn your antivirus off."
+       ]
+      ]
+     }
+    }
+   ],
+   "slug": "how-to-build",
+   "subtitle": "From download to playing, one step at a time",
+   "summary": "How to turn an Arcade Patches download into a finished game: installing Python, running the kit and copying the game to your MiSTer, emulator or Darksoft card.",
+   "title": "How to build a kit"
   }
  ],
  "patches": [
@@ -1617,7 +1803,7 @@
     "Read the English restoration’s win quotes, endings, and continue advice in Darkstalkers EX, or play in the original Japanese as Vampire EX."
    ],
    "collection_api": 1,
-   "date": "2026-12-04",
+   "date": "2026-12-27",
    "description": [
     "Darkstalkers EX is the definitive edition of the original arcade game. Its full Console mode puts Arcade, Versus, Training, and Options on the title screen. Set up a match against a friend or the CPU, or practice with a configurable dummy.",
     "Huitzil and Pyron join the full twelve-fighter roster with playable Arcade runs and complete endings scored with their Vampire Hunter themes. An updated attract sequence, restored fighter animations and moves, and Night Warriors colors bring more of the series to the original game.",
@@ -1640,6 +1826,16 @@
    "patch_noun": "edition",
    "release_history": [
     {
+     "date": "2026-12-27",
+     "items": [
+      "TURBO SPEED in Console mode now runs from slowest to fastest. In RC1 the first setting was the fastest. If you saved a speed in RC1, check it in Options.",
+      "Training now refills the entire Special gauge after a super when set to Full.",
+      "Several Night Warriors colors now have matching special effects, including Demitri’s Chaos Flare and Demon Cradle.",
+      "The EX logo now stays on the title screen after you insert a coin in Arcade mode."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-12-04",
      "items": [
       "Added full Console mode with Arcade, Versus, Training, and Options. Versus supports human and CPU opponents, stage selection, handicaps, and match records. Training has a configurable dummy, gauges, and quick restart.",
@@ -1658,7 +1854,7 @@
    "subtitle": "Enhanced version",
    "summary": "The definitive original Darkstalkers, with full Console mode, both bosses playable, restored fighter animations, and the English restoration.",
    "title": "Darkstalkers: The Night Warriors EX",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "changes": [
@@ -1961,7 +2157,7 @@
      "vh2j.04a": "c75s01.p2",
      "vh2j.08": "c75s01.p6"
     },
-    "setname": "vhunt2s01"
+    "setname": "vhunt2te"
    },
    "mra": {
     "category": "Fighting",
@@ -2053,7 +2249,7 @@
      "vs2j.04": "c76s04.p2",
      "vs2j.08": "c76s04.p6"
     },
-    "setname": "vsav2s04"
+    "setname": "vsav2te"
    },
    "mra": {
     "category": "Fighting",
@@ -2150,7 +2346,7 @@
    "builds": [
     {
      "datecode": "060613",
-     "hbmame_set": "sfa2g",
+     "hbmame_set": "sfa2gl",
      "key": "us",
      "mame_set": "sfz2al",
      "region": "USA",
@@ -2159,7 +2355,7 @@
     },
     {
      "datecode": "060707",
-     "hbmame_set": "sfa2d",
+     "hbmame_set": "sfa2ds",
      "key": "eu",
      "mame_set": "sfz2al",
      "region": "Europe",
@@ -2168,7 +2364,7 @@
     },
     {
      "datecode": "060525",
-     "hbmame_set": "sfz2d",
+     "hbmame_set": "sfz2dsj",
      "key": "jp",
      "mame_set": "sfz2alj",
      "region": "Japan",
@@ -2177,7 +2373,7 @@
     },
     {
      "datecode": "060525",
-     "hbmame_set": "sfz2da",
+     "hbmame_set": "sfz2dsa",
      "key": "asia",
      "mame_set": "sfz2al",
      "region": "Asia (English)",
@@ -2378,7 +2574,7 @@
      "szaa.07": "szaa.07",
      "szaa.08": "szaa.08"
     },
-    "setname": "sfz2alr"
+    "setname": "sfz2alre"
    },
    "mra": {
     "category": "Fighting",
@@ -2393,7 +2589,7 @@
     "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
    },
    "notes": [
-    "MAME shows checksum warnings for the eight patched files. That's expected; the game plays normally. HBMAME with the sfz2alr set definition loads it without them.",
+    "MAME shows checksum warnings for the eight patched files. That's expected; the game plays normally. HBMAME with the sfz2alre set definition loads it without them.",
     "Fan work, unaffiliated with Capcom. The patch contains no ROM data; you need your own dump of the Asian set."
    ],
    "patch_intro": "An unofficial fan restoration of Street Fighter Zero 2 Alpha (Asia 960826): the Japanese game's full story, endings and win quotes, in English.",
@@ -2789,7 +2985,7 @@
         "sfxj.08": "sfxj.08",
         "ssf2xj.key": "ssf2xj.key"
        },
-       "setname": "ssf2xuc"
+       "setname": "ssf2xucj"
       },
       "key": "japan",
       "label": "Japan (Japanese)",
@@ -2797,7 +2993,7 @@
        "filename": "Super Street Fighter II EX (Japan).mra",
        "name": "Super Street Fighter II EX (Japan)",
        "region": "Japan",
-       "setname": "ssf2xuc",
+       "setname": "ssf2xucj",
        "subdir": "_Japan"
       }
      }
@@ -2815,17 +3011,18 @@
     "Training with computer actions, guard and Super gauge settings, delayed health recovery, Restart and Change Character",
     "Option Mode for difficulty, time limit on or off, game speed (including NORMAL, slower than Turbo 1), round count and stereo or mono sound; Coin pauses play in Console mode",
     "EX CONFIGURATION in the operator menu: Console or Arcade mode; Japanese or international names; ORIGINAL, 30TH ANNIVERSARY or ULTRA SF2 artwork; BONUS STAGE on or off; SUPER SELECT on or off; and TIME LIMIT on or off. 30TH ANNIVERSARY, the default, uses the 30th Anniversary Collection's Hong Kong flag, Chun-Li's storefront signs and Guile's stage, with the red-winged runway emblem. Settings are saved between sessions. On EXIT, press 1P Start to save and return",
-    "ULTRA SF2 artwork follows Ultra Street Fighter II's stages: its runway emblem and a gold can on Guile's stage, Chun-Li's storefront without its signs, a red sun on E. Honda's bathhouse mural and a plain floor on Zangief's stage, with China's flag and Russia's flag, RUSSIA caption and original-style Russia announcer call for Zangief's country",
+    "ULTRA SF2 artwork follows Ultra Street Fighter II's stages: its runway emblem and a gold can on Guile's stage, Chun-Li's storefront without its signs, a red sun on E. Honda's bathhouse mural and a plain floor on Zangief's stage, with China's flag and Russia's flag, RUSSIA caption and Russia announcer call for Zangief's country",
     "Tournament Battle: with the link adapter, eight players and three matches across linked cabinets, with the Akuma and random-select cells on its select screen; without it, the game plays normally",
     "A new title screen with an EX mark",
     "Two more colors for every fighter: pick with two punches or two kicks, or hold Start as well for the Old version in those colors. The VS screen and the fight portrait show the color you picked",
     "Free Play in the Japanese build too",
     "Modern move names: Cammy's Spiral Arrow, Cannon Spike and Quick Spin Knuckle, and Dee Jay's Air Slasher, with the Japanese voice callouts in the USA build",
     "USA build: all of Grand Master Challenge's English. Japan build: the original Japanese text, with Grand Master Challenge's backdrop fixes",
+    "The stray dot beside Ken at the end of his overhead kick is gone",
     "The existing fighters play exactly as in Japan's Super Turbo"
    ],
    "collection_api": 1,
-   "date": "2026-12-12",
+   "date": "2026-12-27",
    "description": [
     "Super Turbo is the version competitive players swear by, but it left things behind. The bonus stages from Super Street Fighter II were gone. Shin Akuma was a hidden boss you had to earn, and Ten Akuma only turned up years later at home. Tournament Battle, the eight-player linked-cabinet mode, stayed with the earlier Super Street Fighter II.",
     "EX puts it together on the arcade game. Akuma has his own select-screen cell, with Shin and Ten available through codes there; the original Ryu codes still work. A random-select cell sits opposite him. The car, the falling barrels and the oil drums are back between fights. Link cabinets with the adapter and it runs Tournament Battle; without it, it plays as normal. Every fighter gets two more colors, Akuma and Shin Akuma get their colors from Ultra Street Fighter II, the move names are the modern ones, and the title screen carries an EX mark.",
@@ -2847,7 +3044,7 @@
    },
    "notes": [
     "Credits: Akuma's colored select, VS and fight-HUD portraits are Tyrone's art from Super Street Fighter II Turbo: New Legacy; the bonus stages are adapted from Capcom's Super Street Fighter II; the Tournament Battle link code comes from originalgrego's SSF2X Tournament Battle restoration; and Ten Akuma's move timing and finish come from the Dreamcast version.",
-    "MAME reports checksum warnings for the patched files. That's expected; the game plays normally. HBMAME with the ssf2tuc or ssf2xuc set definition loads it without them.",
+    "MAME reports checksum warnings for the patched files. That's expected; the game plays normally. HBMAME with the ssf2tuc or ssf2xucj set definition loads it without them.",
     "Fan work, unaffiliated with Capcom."
    ],
    "patch_intro": "An unofficial fan edition of Super Street Fighter II X: Grand Master Challenge (Japan 940311): Shin and Ten Akuma, the bonus stages, Tournament Battle and more, in a USA build and a Japanese build.",
@@ -2876,6 +3073,20 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Character selection moves on faster in Training and single-player Versus. Hold the button if you need more time to enter a code. Computer opponents skip the Super or Turbo prompt.",
+      "Super fighters now wear the selected costume under either color setting. Quick taps of Start register more reliably.",
+      "Choose the original or arranged soundtrack in Options or the service menu with the optional CPS+ 2.0 recording installed. The arranged character select theme now loops.",
+      "In standard matches, low health speeds up the music only when the opponent is one win from taking the match.",
+      "Fixed incorrect portraits and colors after continuing against Akuma, and a stray cape animation when fighting a computer-controlled Bison.",
+      "Ken no longer shows a stray dot beside him at the end of his overhead kick.",
+      "With ULTRA SF2 artwork, the announcer's \"Russia\" now sounds like his other country calls.",
+      "The Japanese set is now named ssf2xucj in HBMAME and on MiSTer, the same as in FBNeo. It was ssf2xuc. Settings and high scores for that build start fresh."
+     ],
+     "version": "rc17"
+    },
     {
      "date": "2026-12-12",
      "items": [
@@ -3046,7 +3257,7 @@
    "subtitle": "Enhanced version",
    "summary": "Japan's Super Turbo with Shin and Ten Akuma, the bonus stages, Tournament Battle, extra colors, and Console modes for Versus and Training. In English or Japanese.",
    "title": "Super Street Fighter II EX",
-   "version": "rc16"
+   "version": "rc17"
   },
   {
    "artifact": {
@@ -3060,7 +3271,7 @@
         "mvsj.03i": "mvsj.03i",
         "mvsj.04i": "mvsj.04i"
        },
-       "setname": "mshvsfru"
+       "setname": "mshvsfre"
       },
       "key": "usa",
       "label": "USA (English)",
@@ -3080,7 +3291,7 @@
         "mvsj.03i": "mvsj.03i",
         "mvsj.04i": "mvsj.04i"
        },
-       "setname": "mshvsfrj"
+       "setname": "mshvsfrej"
       },
       "key": "japan",
       "label": "Japan (Japanese)",
@@ -3403,7 +3614,7 @@
      "vm3j.07b": "vm3j.07b",
      "vm3j.10b": "vm3j.10b"
     },
-    "setname": "vsavru"
+    "setname": "vsavre"
    },
    "mra": {
     "category": "Fighting",
@@ -3589,7 +3800,7 @@
     "The Night Warriors title, Western character names and the USA operator menu"
    ],
    "collection_api": 1,
-   "date": "2026-12-01",
+   "date": "2026-12-27",
    "description": [
     "Night Warriors left a lot of Vampire Hunter behind. Every export version skips the epilogue that follows each ending. The endings were rewritten, with different page counts on most routes, and each fighter gets a handful of fixed win quotes where the Japanese game picks from a much larger pool.",
     "The English Restoration brings back all 14 epilogues, rebuilds the 112 ending pages with the Japanese scenes and pacing, and restores the full pool of 323 win quotes, all translated from the Japanese.",
@@ -3627,7 +3838,7 @@
      "vphj.09b": "vphj.09b",
      "vphj.10b": "vphj.10b"
     },
-    "setname": "nwarrru"
+    "setname": "nwarrre"
    },
    "mra": {
     "category": "Fighting",
@@ -3641,7 +3852,7 @@
     "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
    },
    "notes": [
-    "MAME shows checksum warnings for the patched files. That’s expected; the game plays normally. HBMAME with the nwarrru set definition loads it without them.",
+    "MAME shows checksum warnings for the patched files. That’s expected; the game plays normally. HBMAME with the nwarrre set definition loads it without them.",
     "Fan work, unaffiliated with Capcom. The patch contains no ROM data; you need your own dump of the Japanese set."
    ],
    "patch_intro": "An unofficial English restoration of Vampire Hunter: Darkstalkers' Revenge (Japan 950316), presented as the USA version of Night Warriors.",
@@ -3665,6 +3876,13 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "The scrolling epilogues now use natural letter spacing, keeping words together through all 14 endings."
+     ],
+     "version": "rc3"
+    },
     {
      "date": "2026-12-01",
      "items": [
@@ -3691,7 +3909,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese Vampire Hunter in English, presented as Night Warriors: the epilogues every export version skipped, the endings as Japan told them, and every fighter’s full pool of win quotes.",
    "title": "Night Warriors: Darkstalkers' Revenge",
-   "version": "rc2"
+   "version": "rc3"
   },
   {
    "builds": [
@@ -3704,7 +3922,7 @@
      "title_screen": "data/screenshots/sfa2-ex/title_us.png"
     },
     {
-     "hbmame_set": "sfz2ex",
+     "hbmame_set": "sfz2exj",
      "key": "jp",
      "mame_set": "sfz2alj",
      "region": "Japan",
@@ -3729,7 +3947,7 @@
     "EX CONFIGURATION offers JAPAN or INTERNATIONAL backgrounds, with JAPAN as the default, and ORIGINAL or 30TH ANNIVERSARY artwork",
     "START on Gen switches between his two starting stances"
    ],
-   "date": "2026-12-11",
+   "date": "2026-12-27",
    "description": [
     "Street Fighter Alpha 2 EX builds on our Street Fighter Alpha 2 Gold backport. Every Gold fighter plays exactly as in Gold. EX adds the menus, modes and forms the arcade game kept behind codes or never had, and every secret starts unlocked.",
     "In CONSOLE game mode the game plays free, and START at the title opens a mode menu: Arcade, Versus, Survival, Dramatic Battle, Akuma, Training and Options. Versus lets each side be Human or Computer, with at least one human, and humans choose their fighters first. Matches go straight back to the select screen, and Coin opens Pause/Back on selection screens and during fights, with a confirmed Quit to the title menu. Training offers recording and replay, computer behavior and guard settings, input history and attack data. Cammy and a Random cell sit on the select screen, Cammy turns up as a CPU opponent in the other fighters' Arcade runs, and alternate forms take a START press or two instead of five.",
@@ -3756,6 +3974,15 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Choose the original arcade music or the Saturn arrangements in Options or the service menu with the optional CPS+ 2.0 recording installed.",
+      "Fixed the 1P and 2P labels turning into strings of numbers when moving the pause cursor in FBNeo.",
+      "Restored the colors of start prompts, opponent markers and ranking portraits."
+     ],
+     "version": "rc7"
+    },
     {
      "date": "2026-12-11",
      "items": [
@@ -3839,19 +4066,19 @@
    "subtitle": "Enhanced version",
    "summary": "Our Alpha 2 Gold backport with a console-style mode menu, Training with recording and replay, Cammy and Random on the select screen, EX Akuma and EX Cammy, and more speed and time settings. In USA and Japan builds.",
    "title": "Street Fighter Alpha 2 EX",
-   "version": "rc6"
+   "version": "rc7"
   },
   {
    "builds": [
     {
-     "hbmame_set": "vsavs01",
+     "hbmame_set": "vsavaru",
      "key": "us",
      "region": "USA",
      "title": "Vampire Savior Arrange",
      "title_screen": "data/screenshots/vsav-arrange/title_us.png"
     },
     {
-     "hbmame_set": "vsavs02",
+     "hbmame_set": "vsavarj",
      "key": "jp",
      "region": "Japan",
      "title": "Vampire Savior Arrange",
@@ -3867,7 +4094,7 @@
     "The Collection’s music for the restored scenes and Dee’s boss fight, on MiSTer",
     "USA (English) and Japan builds"
    ],
-   "date": "2026-12-07",
+   "date": "2026-12-27",
    "description": [
     "Vampire Savior Arrange is one of the arranged editions in Capcom’s 2005 PlayStation 2 Vampire: Darkstalkers Collection, and it never had an arcade release. This backport rebuilds it as a CPS-2 game.",
     "It keeps Vampire Savior’s game system, with recoverable health and Dark Force, and brings back Donovan, Huitzil and Pyron (Donovan, Phobos and Pyron in Japan). Dee, the fighter Capcom made for the Arrange, joins them on his own cell at the bottom of the select screen.",
@@ -3902,6 +4129,13 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Updated the Collection music for CPS+ 2.0, so you can choose it from the core’s Soundtrack page on MiSTer."
+     ],
+     "version": "rc8"
+    },
     {
      "date": "2026-12-07",
      "items": [
@@ -3992,19 +4226,19 @@
    "subtitle": "Arcade backport",
    "summary": "The Arrange edition of Vampire Savior from Capcom’s PlayStation 2 collection, as a CPS-2 game: Donovan, Huitzil and Pyron return, and Dee joins the roster. USA and Japan builds.",
    "title": "Vampire Savior Arrange",
-   "version": "rc7"
+   "version": "rc8"
   },
   {
    "builds": [
     {
-     "hbmame_set": "vsav2s05",
+     "hbmame_set": "vsav2aru",
      "key": "us",
      "region": "USA",
      "title": "Vampire Savior 2 Arrange",
      "title_screen": "data/screenshots/vsav2-arrange/title_us.png"
     },
     {
-     "hbmame_set": "vsav2s06",
+     "hbmame_set": "vsav2arj",
      "key": "jp",
      "region": "Japan",
      "title": "Vampire Savior 2 Arrange",
@@ -4021,7 +4255,7 @@
     "The Collection’s Dee music on MiSTer, with the shared music pack built from your disc",
     "USA (English) and Japan builds"
    ],
-   "date": "2026-12-07",
+   "date": "2026-12-27",
    "description": [
     "Vampire Savior 2 Arrange is one of the arranged editions in Capcom's 2005 PlayStation 2 Vampire: Darkstalkers Collection, and it never had an arcade release. This backport rebuilds it as a CPS-2 game.",
     "It keeps Vampire Savior 2's game system, with Jedah as the final boss, and brings back Jon Talbain, Rikuo and Sasquatch (Gallon, Aulbath and Sasquatch in Japan) with their Vampire Hunter 2 move sets, so every fighter is selectable. Dee, the fighter Capcom made for the Arrange, has his own cell at the bottom of the select screen, and Pyron becomes an ordinary opponent.",
@@ -4055,6 +4289,14 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Fixed the reversed shading on Dark Talbain’s fur when he flashes during a fight.",
+      "Updated the Collection music for CPS+ 2.0, so you can choose it from the core’s Soundtrack page on MiSTer."
+     ],
+     "version": "rc7"
+    },
     {
      "date": "2026-12-07",
      "items": [
@@ -4121,19 +4363,19 @@
    "subtitle": "Arcade backport",
    "summary": "The Arrange edition of Vampire Savior 2 from Capcom's PlayStation 2 collection, as a CPS-2 game: Jon Talbain, Rikuo and Sasquatch return, Dee joins the roster, and NIGHTMARE difficulty hides a fight with him. USA and Japan builds.",
    "title": "Vampire Savior 2 Arrange",
-   "version": "rc6"
+   "version": "rc7"
   },
   {
    "builds": [
     {
-     "hbmame_set": "vhunt2s02",
+     "hbmame_set": "vhunt2aru",
      "key": "us",
      "region": "USA",
      "title": "Night Warriors 2 Arrange",
      "title_screen": "data/screenshots/vhunt2-arrange/title_us.png"
     },
     {
-     "hbmame_set": "vhunt2s03",
+     "hbmame_set": "vhunt2arj",
      "key": "jp",
      "region": "Japan",
      "title": "Vampire Hunter 2 Arrange",
@@ -4151,7 +4393,7 @@
     "The Collection’s Dee music on MiSTer, with the shared music pack built from your disc",
     "USA (Night Warriors 2 Arrange, English) and Japan (Vampire Hunter 2 Arrange) builds"
    ],
-   "date": "2026-12-07",
+   "date": "2026-12-27",
    "description": [
     "Night Warriors 2 Arrange (Vampire Hunter 2 Arrange in Japan) is one of the arranged editions in Capcom's 2005 PlayStation 2 Vampire: Darkstalkers Collection, and it never had an arcade release. This backport rebuilds it as a CPS-2 game.",
     "It keeps Vampire Hunter 2's presentation, with Pyron as the final boss, and adds the four Vampire Savior fighters it lacked: Jedah, Lilith, Q-Bee and B.B. Hood (Bulleta in Japan). Dee, the fighter Capcom made for the Arrange, joins them on his own select cell.",
@@ -4187,6 +4429,16 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Restored the damage of ordinary hits outside Dark Force and the timing of the gray health bar to match the PlayStation 2 game. Health bars now empty from the outside, and the round bonus uses the correct remaining health.",
+      "Fixed the train entrance repeating and leaving the fighters too close together after the first round. Dee’s stage now keeps its colors across rounds.",
+      "Corrected the shading on Dark Talbain’s fur when he flashes during a fight.",
+      "Updated the Collection music for CPS+ 2.0, so you can choose it from the core’s Soundtrack page on MiSTer."
+     ],
+     "version": "rc7"
+    },
     {
      "date": "2026-12-07",
      "items": [
@@ -4256,7 +4508,7 @@
    "subtitle": "Arcade backport",
    "summary": "The Arrange edition of Vampire Hunter 2 from Capcom's PlayStation 2 collection, as a CPS-2 game: Jedah, Lilith, Q-Bee, B.B. Hood and Dee join the roster, with the Arrange's game system and NIGHTMARE difficulty. USA and Japan builds.",
    "title": "Night Warriors 2 Arrange",
-   "version": "rc6"
+   "version": "rc7"
   },
   {
    "builds": [
@@ -4286,9 +4538,10 @@
     "MODERN command inputs with more forgiving motions, or CLASSIC inputs, selected in ULTRA CONFIGURATION",
     "Console mode: coin-free Arcade, Versus with handicap and a results tally, Training and Options, with pause",
     "Configurable game speed, an optional player speed choice and a shared match-length setting for Arcade and Versus",
+    "The stray dot beside Ken at the end of his overhead kick is gone, for Violent Ken too",
     "USA (English) and Japan builds"
    ],
-   "date": "2026-12-12",
+   "date": "2026-12-27",
    "description": [
     "Ultra Street Fighter II: The Final Challengers is the 2017 Nintendo Switch edition of Super Street Fighter II Turbo, and it never had an arcade release. This backport rebuilds it as a CPS-2 game.",
     "Akuma has his own select cell, and Evil Ryu and Violent Ken join the original sixteen fighters with their Ultra moves, colors and endings. Shin Akuma stays hidden, for twenty fighters in all.",
@@ -4302,7 +4555,7 @@
    "hardware": "Capcom CPS-2 with the CPS+ core",
    "notes": [
     "USA and Japan use the same game configuration with selectable ORIGINAL, CLASSIC and MODERN sound. In unmodified MAME they run as hsf2 (USA) and hsf2j (Japan); no custom MAME build is needed. Choose the sound in ULTRA CONFIGURATION. Keep the generated ZIPs separate from original Hyper Street Fighter II ROMs. Checksum warnings are expected. HBMAME needs a build that includes the Ultra Street Fighter II sets.",
-    "Installation: install Python 3.10 or newer, extract the kit and run apply.py with your arcade ROMs, Switch game files and prod.keys. The region follows the game files you supply. Scratch and output folders are selected automatically unless you specify them. The installer checks paths before downloading tools, reports setup errors without a traceback, and groups the finished files and instructions by target. No compiler, Git, CMake, NumPy or separate FFmpeg installation is needed. For offline setup, keep cpsplus-tools-v2-offline.zip zipped and add --tools-bundle cpsplus-tools-v2-offline.zip --offline. Optional 7z inputs still need 7-Zip.",
+    "Installation: install Python 3.12 or newer, extract the kit and run apply.py with your arcade ROMs, Switch game files and prod.keys. It asks where your files are and what you play on, then builds the game. The full Switch game is needed, not just an update. Everything else downloads by itself.",
     "Credits: Akuma's imported artwork is Tyrone's, from Super Street Fighter II Turbo: New Legacy.",
     "Special thanks to Gachichan! for bug reports and improvements to the Evil Ryu and Violent Ken profile pictures.",
     "This is a fan backport, unaffiliated with Capcom. The sets are built from game files you already own; the kit contains patches and tools, plus the CPS+ core and its license information."
@@ -4330,6 +4583,24 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Fixed the crash after Akuma’s and Shin Akuma’s Raging Demon.",
+      "Fixed music slowing down during fights, adjusted subtitle timing and restored Cammy’s Modern super calls.",
+      "Fixed Arcade challenges using Versus rules after a reset during Versus. Console mode also handles credits and continues more reliably.",
+      "Corrected throw breaks and made it clearer when you are picking a computer opponent or setting each player’s handicap.",
+      "The Versus Results screen no longer returns to the title when you press LK or insert a coin; choose QUIT to leave.",
+      "A MUSIC change now takes effect after you quit a paused game or open the service menu from pause.",
+      "With SOUND EFFECTS on ORIGINAL, the announcer now calls Akuma, Shin Akuma, Evil Ryu, Violent Ken and Russia in the same voice as everyone else.",
+      "The announcer’s words no longer click when calling the winner.",
+      "Ken and Violent Ken no longer show a stray dot beside them at the end of the overhead kick.",
+      "Fast music now starts at 30% health when the opponent is one win away from taking the match.",
+      "CPS+ 2.0 follows the Classic or Modern soundtrack you choose in the game.",
+      "The kit accepts any full USA or Japanese copy of the Switch game, as an NSP or XCI file, and tells you what is wrong when it cannot use one."
+     ],
+     "version": "rc10"
+    },
     {
      "date": "2026-12-12",
      "items": [
@@ -4509,7 +4780,7 @@
    "subtitle": "Arcade backport",
    "summary": "Ultra Street Fighter II: The Final Challengers as a CPS-2 game: Akuma gets his own select cell, Evil Ryu and Violent Ken join the roster, and the Switch edition's title, color select and sound come along. USA and Japan builds.",
    "title": "Ultra Street Fighter II",
-   "version": "rc9"
+   "version": "rc10"
   },
   {
    "artifact": {
@@ -4550,7 +4821,7 @@
         "sz3j.03c": "sz3j.03c",
         "sz3j.04c": "sz3j.04c"
        },
-       "setname": "sfa3ru"
+       "setname": "sfa3re"
       },
       "key": "english",
       "label": "English restoration",
@@ -4592,7 +4863,7 @@
         "sz3j.03c": "sz3j.03c",
         "sz3j.04c": "sz3j.04c"
        },
-       "setname": "sfz3rj"
+       "setname": "sfz3rej"
       },
       "key": "japanese",
       "label": "Japanese restoration",
@@ -4622,7 +4893,7 @@
     "An optional Japanese edition with original Japanese text and names, Zero branding and Z-ISM, and the same ending corrections"
    ],
    "collection_api": 1,
-   "date": "2026-12-14",
+   "date": "2026-12-27",
    "description": [
     "Street Fighter Alpha 3's US arcade version cut each character's win quotes down to eight generic lines. The Japanese game also has a quote for each opponent. This restoration brings back all 625 opponent-specific quotes, with all 825 of the Japanese game's win quotes in English.",
     "Detailed stage locations return in English, in the original stage panels. Biographies, rival dialogue and endings follow the Japanese script in natural English that fits each character. Capcom's English stays where it was accurate, and Alpha 3 MAX's official wording is used where it fits.",
@@ -4660,6 +4931,14 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "The English edition now shows the correct place numbers throughout Survival, including 21st, 22nd and 23rd.",
+      "Custom Combo finishes now use the English banner, and Japanese location-test text no longer appears in the English edition."
+     ],
+     "version": "rc9"
+    },
     {
      "date": "2026-12-14",
      "items": [
@@ -4735,7 +5014,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese arcade game in English, with all 625 opponent-specific win quotes restored, detailed stage locations and the original Regulation setting.",
    "title": "Street Fighter Alpha 3",
-   "version": "rc8"
+   "version": "rc9"
   },
   {
    "artifact": {
@@ -4754,7 +5033,7 @@
         "sz2j.04b": "sz2j.04b",
         "sz2j.07b": "sz2j.07b"
        },
-       "setname": "sfa2ru"
+       "setname": "sfa2re"
       },
       "key": "usa",
       "label": "USA (English)",
@@ -4776,7 +5055,7 @@
         "sz2j.04b": "sz2j.04b",
         "sz2j.07b": "sz2j.07b"
        },
-       "setname": "sfz2ra"
+       "setname": "sfz2rea"
       },
       "key": "asia",
       "label": "Asia (English)",
@@ -4799,7 +5078,7 @@
         "sz2j.04b": "sz2j.04b",
         "sz2j.07b": "sz2j.07b"
        },
-       "setname": "sfz2rj"
+       "setname": "sfz2rej"
       },
       "key": "japan",
       "label": "Japan (Japanese)",
@@ -4942,7 +5221,7 @@
         "sfzj.03c": "sfzj.03c",
         "sfzj.key": "sfzj.key"
        },
-       "setname": "sfaexu"
+       "setname": "sfaex"
       },
       "key": "usa",
       "label": "USA (English)",
@@ -4950,7 +5229,7 @@
        "filename": "Street Fighter Alpha EX (USA).mra",
        "name": "Street Fighter Alpha EX (USA)",
        "region": "USA",
-       "setname": "sfaexu"
+       "setname": "sfaex"
       }
      },
      {
@@ -5053,7 +5332,7 @@
    },
    "builds": [
     {
-     "hbmame_set": "sfaexu",
+     "hbmame_set": "sfaex",
      "key": "usa",
      "mame_set": "sfzj",
      "region": "USA",
@@ -5086,7 +5365,7 @@
     "USA, Japan and Asia builds, with the regional restoration underneath"
    ],
    "collection_api": 1,
-   "date": "2026-12-11",
+   "date": "2026-12-27",
    "description": [
     "Street Fighter Alpha EX aims to be the definitive version of the first Alpha, bringing together features from its console releases and the CPS-1 Changer version. It builds on the regional restoration, with Akuma, Dan and M. Bison on the visible select screen and six colors per fighter: the original two plus four from Alpha 2.",
     "CONSOLE mode adds a green title and a cycling mode menu: Arcade, Versus, Training, Dramatic Battle, Survival, Akuma and Options. Versus and Training offer a stage select after fighter selection, and Versus returns to fighter selection after each match. Training has recording and replay, computer behavior, stage and gauge controls, and health that refills after a combo while stopping at 1 HP.",
@@ -5121,6 +5400,13 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "With the optional Saturn soundtrack installed on a CPS+ 2.0 system, you can switch between the original arcade music and the Saturn arrangements in Options or the service menu."
+     ],
+     "version": "rc6"
+    },
     {
      "date": "2026-12-11",
      "items": [
@@ -5177,7 +5463,7 @@
    "subtitle": "Enhanced version",
    "summary": "Alpha with all thirteen fighters on the select screen, six colors each, a console mode menu, Training with recording, Survival and cooperative Dramatic Battle.",
    "title": "Street Fighter Alpha EX",
-   "version": "rc5"
+   "version": "rc6"
   },
   {
    "artifact": {
@@ -5210,7 +5496,7 @@
         "sfzj.03c": "sfzj.03c",
         "sfzj.key": "sfzj.key"
        },
-       "setname": "sfaru"
+       "setname": "sfare"
       },
       "key": "usa",
       "label": "USA (English)",
@@ -5239,7 +5525,7 @@
         "sfzj.03c": "sfzj.03c",
         "sfzj.key": "sfzj.key"
        },
-       "setname": "sfzra"
+       "setname": "sfzrea"
       },
       "key": "asia",
       "label": "Asia (English)",
@@ -5269,7 +5555,7 @@
         "sfzj.03c": "sfzj.03c",
         "sfzj.key": "sfzj.key"
        },
-       "setname": "sfzrj"
+       "setname": "sfzrej"
       },
       "key": "japan",
       "label": "Japan (Japanese)",
@@ -5380,19 +5666,19 @@
     "EX settings in the test menu: BONUS STAGE on or off, CUT SCENES SEGA CD or ARCADE, ARTWORK ORIGINAL or ARCADE STADIUM",
     "REGULATION: Jessica on Haggar's TV in the US disc's red dress or the Japanese disc's lingerie; in the Japan and English restoration builds it also turns blood white",
     "A hidden stage select with an ENDING option: hold attack and jump and press Start on the title screen",
-    "Console mode: a title menu with Arcade, Time Attack and Options (difficulty, lives and extra lives), play without coins, and a pause menu on Coin with Continue and Quit; MiSTer starts in Console mode, and GAME MODE in the test menu's EX page switches it",
+    "Console mode: a title menu with Arcade, Time Attack and Options (difficulty, continues, lives, extra lives and music), play without coins, and a pause menu on Coin with Continue and Quit; MiSTer starts in Console mode, and GAME MODE in the test menu's EX page switches it",
     "Time Attack from the Sega CD: 99 counts in your character's Sega CD arena, with its enemy waves, results screen and record; a second player can join on the select screen",
     "On MiSTer, the Sega CD's Time Attack music, and the pause menu holds the arranged music",
     "A CPS-2 test menu in place of the DIP switches: coins, continues, difficulty, lives and extends",
     "GRENADE spelled right on the HUD, and the USA story's typos fixed",
     "USA (ffex2u), Japan (ffex2j) and English restoration (ffex2r) builds"
    ],
-   "date": "2026-11-14",
+   "date": "2026-12-27",
    "description": [
     "This kit brings Final Fight EX to Capcom's CPS-2 with every enhancement from the CPS-1 version. It includes a restored English version with added scenes, an improved translation and uncensored content. The test menu switches between the arcade and Sega CD cutscenes, and on MiSTer between the arranged and arcade soundtracks.",
     "The 1993 Sega CD port of Final Fight opened with a fully animated cutscene and closed with new ending scenes, over a soundtrack with spoken dialogue. Final Fight EX brings them to the arcade game. On the CPS-2 the arcade's music and sound effects play through QSound.",
     "The opening shows the Metro City map, the Mad Gear line-up, Damnd's sketch and the knife, Haggar's phone call and Cody and Guy. The ending adds Haggar and Jessica's reunion and Cody's farewell, and the builds made from the Japanese disc add Cody and Guy's talk in the mansion hall. CUT SCENES in the test menu switches back to the arcade's own story and ending.",
-    "On MiSTer the Sega CD's arranged soundtrack plays and the cutscenes are voiced: the USA build with the US disc's voices, the Japan build with the Japanese disc's, and the English restoration with a new English voice track. MUSIC switches back to the arcade music. In HBMAME the game plays the arcade music, and the cutscenes keep their captions.",
+    "On MiSTer the Sega CD's arranged soundtrack plays and the cutscenes are voiced: the USA build with the US disc's voices, the Japan build with the Japanese disc's, and the English restoration with a new English voice track. MUSIC switches back to the arcade music. In HBMAME and FBNeo the soundtrack needs a build with CPS+ 2.0; other builds play the arcade music, and the cutscenes keep their captions.",
     "The English restoration is the Japanese version in English: the Japanese disc's cutscenes, translated from the Japanese, with captions that follow the English voices and mouths that move with the lines.",
     "The test menu's EX page can also turn the bonus stages off and switch the artwork to Capcom Arcade Stadium's revised soda can and Uptown sign. REGULATION chooses Jessica's outfit on Haggar's TV in the opening. A hidden stage select on the title screen can jump to any round or straight to the ending.",
     "Console mode adds a title menu with Arcade, Time Attack and Options, play without coins, and a pause menu. Time Attack is the Sega CD's own mode: one fight against the clock in your character's arena from the Sega CD, scoring a point for every enemy defeated. On MiSTer it plays the Sega CD's Time Attack music. MiSTer starts in Console mode; GAME MODE in the test menu's EX page switches between Console and Arcade.",
@@ -5401,7 +5687,7 @@
    "game": "Final Fight (arcade, Capcom CPS-1)",
    "hardware": "Capcom CPS-2",
    "notes": [
-    "The MiSTer builds start with the arranged soundtrack; MUSIC in the test menu's EX page switches to the arcade music. HBMAME plays the arcade music, with the cutscenes captioned.",
+    "The MiSTer builds start with the arranged soundtrack; MUSIC in Console mode's Options or the test menu's EX page switches to the arcade music. Playing it needs MiSTer Main 20261203 or later. HBMAME and FBNeo play it with a build that has CPS+ 2.0; other builds play the arcade music, with the cutscenes captioned.",
     "The cutscene art and audio derive from Capcom's Final Fight CD. This is an unofficial fan project, unaffiliated with Capcom or Sega. The sets are built from discs and romsets you already own; the kit ships only our own code and patches, the English voice track, and the CPS+ core with its source and licenses."
    ],
    "related": [
@@ -5422,6 +5708,19 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Fixed the Subway freezing on MiSTer, with only the timer still moving, when the train arrived while many enemies were on screen.",
+      "Crowded fights keep every object on screen, Uptown's barrel trap runs at full speed, and stages load as quickly as on the original arcade board.",
+      "In Console mode, choose how many continues each player gets, including unlimited continues. Each player has a separate count, shown during the countdown.",
+      "Fixed the short fence changing color over the barrels in the Bay Area on Darksoft hardware, and improved the placement of the lift cables in Uptown.",
+      "The Sega CD soundtrack on MiSTer now uses CPS+ 2.0. With it installed, you can change the music in Console mode's Options, the test menu or the MiSTer core menu, and the song playing switches at once.",
+      "The Industrial Area's fire jets no longer cut off the GO signal and the fighters' sounds, and the Sega CD opening has its knife and breaking glass sounds with the arcade music too.",
+      "Console mode's Options has the same menu sounds as the pause menu."
+     ],
+     "version": "rc5"
+    },
     {
      "date": "2026-11-14",
      "items": [
@@ -5474,7 +5773,7 @@
    "subtitle": "Enhanced version",
    "summary": "Final Fight EX on Capcom's CPS-2, with every enhancement from the CPS-1 version and a restored English version with added scenes, an improved translation and uncensored content. It adds the Sega CD's Time Attack mode and a Console mode with a title menu and pause. The test menu switches between the arcade and Sega CD cutscenes, and on MiSTer between the arranged and arcade soundtracks.",
    "title": "Final Fight EX (CPS-2)",
-   "version": "rc4"
+   "version": "rc5"
   },
   {
    "changes": [
@@ -5535,7 +5834,7 @@
     "Added stages, arcade endings, voices and QSound music",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "description": [
     "Street Fighter Alpha 3 Upper comes to CPS-2 with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma. The boxer, Juli and Juni have their own cells on the select screen.",
     "Guile, Fei Long, Dee Jay and T. Hawk bring their stages, music and arcade endings. The USA build includes the Street Fighter Alpha 3 English restoration; the Japan build keeps Japanese text and names.",
@@ -5570,6 +5869,19 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Fixed endings flashing broken backgrounds or wrong colors between scenes and around the final picture. Vega’s was the most visible.",
+      "In Survival, your next opponent’s life bar now starts full instead of as short as yours.",
+      "With 2 CHUTES MULTI, the NAOMI title screen now shows each player’s own credits and Start prompt, so player 2’s coins no longer seem to do nothing.",
+      "The attract intro now matches the NAOMI version: Fei Long’s kick has its flame, the panels and afterimages have the right colors, fighters and portraits stand in the right places, and the Earth behind SHOW NO MERCY is no longer torn into streaks.",
+      "The ISM labels beside the super meters have the NAOMI version’s dark border and shading, and the plates behind the meter text fade as they do there.",
+      "Scores, win counts and Survival’s stage count use the NAOMI version’s blue lettering and positions. Green text such as SURVIVAL MODE, PRESS START and the win quotes has its brighter green.",
+      "Known limitation: both life bars stay yellow in Dramatic Battle. With three fighters on screen, the arcade hardware has no colors left for them."
+     ],
+     "version": "rc8"
+    },
     {
      "date": "2026-12-20",
      "items": [
@@ -5689,7 +6001,7 @@
     }
    ],
    "requirements": {
-    "text": "Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the USA Alpha Anthology and Japanese Zero Fighter’s Generation PS2 disc images, and the Zero 3 Upper NAOMI GD-ROM and PIC. MiSTer play requires the CPS+ core and 128 MB SDRAM."
+    "text": "Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the Zero 3 Upper NAOMI GD-ROM and PIC, and the PS2 disc image for each version you build: Alpha Anthology (USA) or Zero: Fighter’s Generation (Japan). MiSTer play requires the CPS+ core and 128 MB SDRAM."
    },
    "section": "restorations",
    "set": "sfa3up / sfz3up",
@@ -5699,7 +6011,7 @@
    "subtitle": "Arcade backport",
    "summary": "Upper on CPS-2, with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 Upper (CPS-2)",
-   "version": "rc7"
+   "version": "rc8"
   },
   {
    "artifact": null,
@@ -5709,7 +6021,7 @@
     "Optional Mode Select for Normal, Mazi, Saikyo and Classic",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-12-20",
+   "date": "2026-12-27",
    "description": [
     "Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper’s roster with their own select cells, story scenes, endings and attract appearances.",
     "The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.",
@@ -5739,6 +6051,23 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-27",
+     "items": [
+      "Akuma’s Demon Flip slide shows its hit spark and plays its hit sound again.",
+      "Ingrid has her kick throw again. Her and Yun’s air throws use the kick buttons, as on the PSP.",
+      "Fixed endings flashing broken backgrounds or wrong colors between scenes and around the final picture. Vega’s was the most visible.",
+      "In Survival, your next opponent’s life bar now starts full instead of as short as yours.",
+      "In Dramatic Battle, Ingrid no longer changes her opponent’s colors. Her legs no longer turn yellow in her afterimages.",
+      "With both players on Ingrid at character select, the other fighters’ faces no longer disappear.",
+      "The attract intro now matches the PSP version: every fighter and portrait stands in the right place, Fei Long’s kick has its flame, the panels and afterimages have the right colors, and the Earth behind SHOW NO MERCY is no longer torn into streaks.",
+      "The ISM labels beside the super meters have a dark border and shading, and the plates behind the meter text fade.",
+      "Scores and win counts use the PSP version’s blue lettering. Survival’s SURVIVAL MODE and STAGE text matches the PSP’s.",
+      "The USA version’s ending staff title now reads STREET FIGHTER ALPHA3 MAX STAFF in full.",
+      "Known limitation: both life bars stay yellow in Dramatic Battle. With three fighters on screen, the arcade hardware has no colors left for them."
+     ],
+     "version": "rc5"
+    },
     {
      "date": "2026-12-20",
      "items": [
@@ -5798,7 +6127,7 @@
     }
    ],
    "requirements": {
-    "text": "Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the USA Alpha Anthology and Japanese Zero Fighter’s Generation PS2 disc images, the Zero 3 Upper NAOMI GD-ROM and PIC, and the Alpha 3 MAX (USA) or Zero 3 Double Upper (Japan) PSP disc image for each version you build. MiSTer play requires the CPS+ core and 128 MB SDRAM."
+    "text": "Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the Zero 3 Upper NAOMI GD-ROM and PIC, and two disc images for each version you build: Alpha Anthology (PS2) and Alpha 3 MAX (PSP) for the USA version, or Zero: Fighter’s Generation (PS2) and Zero 3 Double Upper (PSP) for the Japan version. MiSTer play requires the CPS+ core and 128 MB SDRAM."
    },
    "section": "restorations",
    "set": "sfa3max / sfz3dup",
@@ -5808,7 +6137,7 @@
    "subtitle": "Arcade backport",
    "summary": "Alpha 3 MAX on CPS-2: Eagle, Maki, Yun and Ingrid join the Upper roster, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 MAX (CPS-2)",
-   "version": "rc4"
+   "version": "rc5"
   },
   {
    "artifact": {
@@ -6165,7 +6494,7 @@
     "English VA logos and name plates, English service menus and USA attract and copyright screens.",
     "Japanese arcade gameplay, victory voices and stage signs."
    ],
-   "date": "2026-11-23",
+   "date": "2026-12-27",
    "description": [
     "Cyberbots’ English release rewrote much of its story and left parts of it out. This restoration plays the Japanese arcade game in English that follows the Japanese script: every campaign and ending, the chapter titles shown before each stage, and the full set of victory quotes.",
     "Devilotte’s servants keep their Japanese names. Story text is paced and spaced for English, and the VA logos and name plates appear in English. The Japanese release’s gameplay, victory voices and stage signs stay intact.",
@@ -6200,7 +6529,7 @@
      "cybj.04": "cybre.04",
      "cybotsj.key": "cybotsj.key"
     },
-    "setname": "cybotsru"
+    "setname": "cybotsre"
    },
    "mra": {
     "category": "Fighting",
@@ -6220,6 +6549,13 @@
    "patch_noun": "restoration",
    "release_history": [
     {
+     "date": "2026-12-27",
+     "items": [
+      "The service menu’s Memory Check now reports ROM-7 correctly on an intact game."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-11-23",
      "items": [
       "First release candidate: the Japanese arcade game with its complete story, chapter titles and victory quotes in English."
@@ -6234,7 +6570,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese arcade game in English, with its full story, chapter titles and victory quotes.",
    "title": "Cyberbots: Fullmetal Madness",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": {
@@ -6431,13 +6767,14 @@
     "Devilotte, Chiyomaru & Tessan and Shade are playable, each with a full story campaign, endings and win quotes.",
     "Zero Gouki is playable in every mode and appears as a computer opponent, with his PlayStation theme on MiSTer.",
     "Super-8, Gaits, Helion and Warlock sit on their own SPECIAL plate from the start. The original codes still work.",
+    "All 17 machines have four colors. At the final machine selection, Attack 1 keeps your usual color and Attack 2 picks the other side’s color. Boost and Weapon each pick a new color.",
     "Versus against a friend or the computer, with handicap, rounds and stage choice.",
     "Training without a time limit: choose the stage, the dummy’s action and guard, and full or normal gauges.",
     "Options for difficulty, time limit, sound and voices.",
     "Fully voiced on MiSTer: story scenes, endings and win quotes with a full English dub in the USA version and the Saturn’s Japanese voices in the Japan version.",
     "The USA version is built on the Cyberbots English Restoration."
    ],
-   "date": "2026-12-02",
+   "date": "2026-12-27",
    "description": [
     "Cyberbots EX is the definitive version of Cyberbots: Fullmetal Madness. It adds a Console mode with Arcade, Versus, Training and Options to the arcade game, and brings in every pilot and machine from the Saturn and PlayStation versions.",
     "Devilotte, Chiyomaru & Tessan and Shade join the pilot select, each with their own story campaign, endings and win quotes. Zero Gouki (Zero Akuma in the USA version), the home versions’ secret machine, is playable in every mode and can appear as a computer opponent. The arcade game’s hidden machines, Super-8, Gaits, Helion and Warlock, can be chosen from the start on their own SPECIAL plate.",
@@ -6467,6 +6804,15 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-27",
+     "items": [
+      "Choose from four colors for every machine, including 34 new palettes. Your choice carries through fights, story scenes and rematches.",
+      "Zero Akuma, or Zero Gouki in the Japan version, now shows his boost flames and victory jets as he does on Saturn.",
+      "The voices on MiSTer now use CPS+ 2.0. Voice appears in Options only when your version’s voice pack is installed: English for the USA version, Japanese for the Japan version."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-12-02",
      "items": [
       "First release candidate: the definitive Cyberbots, with Console mode, every pilot and machine from the Saturn and PlayStation versions, and fully voiced story scenes on MiSTer, in USA and Japan versions."
@@ -6475,7 +6821,7 @@
     }
    ],
    "requirements": {
-    "text": "Reconstruction requires your own Cyberbots (Japan 950420) arcade ROMs and the Japanese Saturn and PlayStation Cyberbots discs. MiSTer play requires the included CPS+ core and 128 MB SDRAM."
+    "text": "Reconstruction requires your own Cyberbots (Japan 950420) arcade ROMs and the Japanese Saturn and PlayStation Cyberbots discs. MiSTer play requires the included CPS+ core and 128 MB SDRAM. The voices need MiSTer Main 20261203 or later."
    },
    "section": "enhanced",
    "set": "cybotsex / cybotsexj",
@@ -6485,7 +6831,7 @@
    "subtitle": "Enhanced version",
    "summary": "The definitive Cyberbots: Console mode with Versus, Training and Options, every pilot and machine from the Saturn and PlayStation versions, and fully voiced story scenes on MiSTer in English and Japanese.",
    "title": "Cyberbots EX",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": null,
@@ -6501,7 +6847,7 @@
     "USA version in English with our restorations’ win quotes and endings, and one coin per credit; Japan version in Japanese.",
     "On MiSTer, the Arrange editions’ music from the Collection and the Vampire Chronicle opening song, from a music pack built from your discs."
    ],
-   "date": "2026-12-08",
+   "date": "2026-12-27",
    "description": [
     "Darkstalkers Chronicle EX (Vampire Chronicle EX in Japan) is the definitive Darkstalkers game: the whole arcade series in one CPS-2+ game. Choose from five modes of play, one for each arcade game. Each mode follows its own game’s rules and plays its own stages, music, opponents, boss, win quotes and endings. All 19 fighters can be played in every mode, in any of five versions, and every one is picked directly from the select screen, Dee and the Arrange’s hidden fighters included.",
     "Darkstalkers and Night Warriors modes play their full arcade ladders, 11 and 10 fights with Phobos (Huitzil) and Pyron last, on a two-ring route map. Every stage from those two games is back, with its own arcade music, background sounds and breakable scenery. After picking a fighter you choose one of five versions, as in Vampire Chronicle.",
@@ -6550,6 +6896,17 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-27",
+     "items": [
+      "Fixed a crash on Lord Raptor’s stage and a bug that could move a fighter across the screen after a knockout.",
+      "Night Warriors 2 mode now follows the PlayStation 2 game’s damage, health recovery and round bonuses. The train stage no longer repeats its entrance after the first round.",
+      "Restored missing stage entrances and corrected stage animations and colors, including the monkeys on Rikuo’s stage and the portrait on Demitri’s stage.",
+      "Fixed gaps and stray graphics on the ranking screen, incorrect portrait colors and the wrong game name during the USA opening.",
+      "Updated the soundtrack for CPS+ 2.0, so you can choose it from the core’s Soundtrack page on MiSTer."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-12-08",
      "items": [
       "First release candidate: the whole Darkstalkers arcade series in one game, each with its own stages, music and endings, and all 19 fighters from every era playable in every mode, in USA and Japan versions."
@@ -6572,7 +6929,7 @@
    "subtitle": "Enhanced version",
    "summary": "The definitive Darkstalkers game: all five arcade games in one, each played through with its own stages, music and endings, and every fighter from every era playable in any mode. Built on CPS-2+. USA and Japan versions.",
    "title": "Darkstalkers Chronicle EX",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": null,
@@ -6659,7 +7016,7 @@
     "Options for difficulty, time limit (including no limit), turbo speed, rounds, sound, music, scenery and colors.",
     "The USA version is built on the Night Warriors English Restoration; the Japan version keeps the original Japanese text."
    ],
-   "date": "2026-12-11",
+   "date": "2026-12-27",
    "description": [
     "Night Warriors EX adds a Console mode to Night Warriors: Darkstalkers’ Revenge. Arcade, Versus, Training and Options open from the title screen, and every match has a pause menu.",
     "Options bring back the first Darkstalkers: its twelve stage themes, its fighter colors and its stage scenery, each with its own setting. Versus sets a handicap for each side and a stage, against a friend or the computer, and Training has a configurable dummy.",
@@ -6693,6 +7050,13 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-27",
+     "items": [
+      "The scrolling epilogues in the USA version now use natural letter spacing, keeping words together through all 14 endings."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-12-11",
      "items": [
       "First release candidate: Night Warriors with Console mode, Versus, Training and Options, and the first Darkstalkers’ stage music, colors and scenery, in USA and Japan versions."
@@ -6711,7 +7075,7 @@
    "subtitle": "Enhanced version",
    "summary": "Night Warriors with Console mode, Versus, Training and Options, and the first Darkstalkers’ stage music, colors and scenery. USA and Japan versions.",
    "title": "Night Warriors: Darkstalkers' Revenge EX",
-   "version": "rc1"
+   "version": "rc2"
   },
   {
    "artifact": null,
@@ -6720,13 +7084,14 @@
     "Evil Ryu and Violent Ken from Ultra Street Fighter II join the roster with their moves, voices and endings.",
     "The other fighters can also be played as they are in Ultra, and Akuma comes in his Shin and Ten forms.",
     "Every stage, in each game's version, plus the Ultra stages.",
-    "Console mode from the title screen: Arcade, Versus, Training, Gallery and Options, with pause during fights.",
+    "Console mode from the title screen: Arcade, Versus with an optional Handicap, Training, Gallery and Options, with pause during fights.",
     "The Gallery lets you watch every ending again.",
     "Pick any fighter as they were in any game and change their color right on the character grid, then press Start to fight.",
-    "Plays on real CPS-2 boards through Darksoft and in MAME. On CPS-2+ (MiSTer, HBMAME and FBNeo) it adds the complete Ultra endings.",
+    "On CPS-2+, choose between three announcers: the original Street Fighter II voice, Hyper’s or Ultra’s.",
+    "Plays on real CPS-2 boards through Darksoft and in MAME. On CPS-2+ (MiSTer, HBMAME and FBNeo) it adds the complete Ultra endings. There you can also play with CPS+ soundtracks, including the one from Ultra Street Fighter II.",
     "USA (English) and Japan versions. The USA version is built on the Hyper Street Fighter II English Restoration."
    ],
-   "date": "2026-12-12",
+   "date": "2026-12-27",
    "description": [
     "Hyper Street Fighter II EX is the definitive edition of Hyper Street Fighter II. Choose which Street Fighter II to play in Arcade, from The World Warrior to Super Street Fighter II Turbo and Ultra Street Fighter II, and each one comes with its own opponents, stages and endings.",
     "Evil Ryu and Violent Ken from Ultra Street Fighter II join the roster with their moves, voices and endings. The other fighters can also be played as they are in Ultra, and Akuma comes in his Shin and Ten forms. Every stage is there in each game's version, plus the Ultra stages.",
@@ -6767,6 +7132,29 @@
    ],
    "release_history": [
     {
+     "date": "2026-12-27",
+     "items": [
+      "Fixed several crashes that could restart the game: some knockouts by Evil Ryu or Violent Ken, choosing the random stage in Versus, setting the Training opponent’s Action to CPU, a second player joining Arcade, and Boxer, Claw or Dee Jay meeting himself in Ultra Arcade.",
+      "Fights no longer slow down or stutter the way they could in RC1, most noticeably with Super Turbo and Ultra fighters, at higher speeds and on Chun-Li’s stage.",
+      "Evil Ryu and Violent Ken play much closer to Ultra Street Fighter II. Violent Ken has his Inazuma Kick and Evil Ryu his hop kick, their hits land where they should, and Evil Ryu’s Hurricane Kick travels the right distance.",
+      "The Ultra versions of Akuma and Shin Akuma have a Super meter and the Raging Demon.",
+      "Play with CPS+ soundtracks on CPS-2+. Choose the original music or a recording in Options. The kit makes the Ultra Street Fighter II soundtrack from the Switch game you already supply. With the optional PS2 disc, it adds the arranged and CPS-1 soundtracks from Hyper Street Fighter II.",
+      "On CPS-2+, choose the announcer in Options: the original Street Fighter II voice, the Hyper Street Fighter II voice or the Ultra Street Fighter II voice. All three call Akuma, Evil Ryu and Violent Ken by name when they win in Versus.",
+      "Versus has a Handicap step after fighter select, so players of different skill can have an even match.",
+      "The kit accepts any full USA or Japanese copy of Ultra Street Fighter II, as an NSP or XCI file, and tells you what is wrong when it cannot use one.",
+      "Akuma’s fireballs, in all three forms, are blue again instead of black or nearly invisible.",
+      "Violent Ken and Evil Ryu now keep their own portrait and name on the win and Next Fighter screens and in the winner message, and speak their own win quotes. Changing fighters at Continue no longer starts Arcade over from the first opponent.",
+      "The speed choice before an Arcade game is back when Speed Select is on in System Configuration. Game Difficulty and Chute Type can be changed there again.",
+      "You can now train against Akuma, Shin Akuma and Ten Akuma.",
+      "In Ultra Arcade, every fighter now starts on their Ultra version. In a fight, a logo on each side shows which game that fighter comes from.",
+      "Versus Results stays on screen until you choose from its menu. Light Kick no longer sends you back to the title.",
+      "Corrected stage and portrait art: the floor and sky of Cammy’s stage at the start of a round, the palm on Sagat’s, the crowd on Blanka’s in FBNeo, the World Warrior bosses’ portraits, and a stray mark beside Ken near the end of his overhead kick.",
+      "Ultra fighters’ special moves and charge moves have the same input timing at every game speed.",
+      "Evil Ryu’s red fireball hits and knocks down as it does in Ultra, and Violent Ken’s flames are purple."
+     ],
+     "version": "rc2"
+    },
+    {
      "date": "2026-12-12",
      "items": [
       "First release candidate: every Street Fighter II in one, with Evil Ryu and Violent Ken, every stage and a full console mode, in USA and Japan versions."
@@ -6779,7 +7167,7 @@
      "label": "About CPS-2+ hardware",
      "url": "../cps2-plus/"
     },
-    "text": "Reconstruction requires your own Hyper Street Fighter II (Japan 040202) arcade ROMs and your own copy of Ultra Street Fighter II for Switch with its prod.keys. MiSTer play requires the included CPS+ core and 128 MB SDRAM. Real CPS-2 boards and stock MAME show shorter Ultra endings."
+    "text": "Reconstruction requires your own Hyper Street Fighter II (Japan 040202) arcade ROMs and your own copy of Ultra Street Fighter II for Switch with its prod.keys. MiSTer play requires the included CPS+ core and 128 MB SDRAM, and soundtracks need MiSTer Main 20261203 or later. Real CPS-2 boards and stock MAME show shorter Ultra endings."
    },
    "section": "enhanced",
    "set": "hsf2ex / hsf2exj",
@@ -6789,7 +7177,7 @@
    "subtitle": "Enhanced version",
    "summary": "Every Street Fighter II in one: play the arcade mode of each game from The World Warrior to Ultra, with Evil Ryu and Violent Ken, every stage and a full console mode. USA and Japan versions.",
    "title": "Hyper Street Fighter II EX",
-   "version": "rc1"
+   "version": "rc2"
   }
  ],
  "projects": [
@@ -7200,7 +7588,7 @@
    "faq": [
     {
      "a": [
-      "For guided builds, use Python 3.12 on an Apple Silicon Mac or x64 Python 3.13 on Windows. Run apply.py; the numerical packages, FFmpeg and supported prebuilt helpers are prepared privately, and those helper paths need no compiler. Elsewhere, Python 3.11 or newer with numpy (and SciPy for Strider PC Engine and Super Street Fighter II MS-DOS FM) works from the command line. Some recording paths still need MAME and your own BIOS files, as described below.",
+      "Python 3.12 or newer. Run apply.py; it prepares NumPy, FFmpeg and the other tools it needs by itself. Some recording paths still need MAME and your own BIOS files, as described below.",
       "Nothing is installed on the MiSTer itself. The kit is plain files copied to the SD card, and a stock MiSTer runs them as-is."
      ],
      "q": "What do I need installed to build the soundtracks?"
@@ -7374,7 +7762,7 @@
     "Sound effects and the announcer play live through the arcade audio path."
    ],
    "quickstart": [
-    "Download and extract the kit, then run python3 apply.py in its folder (Windows: py -3.13 apply.py).",
+    "Download and extract the kit, then run python3 apply.py in its folder (Windows: py apply.py).",
     "Choose Build or update and point it at your media folders: discs, albums, or the CPS+ 1.8 packs you already built. Select the soundtracks and regions; your choices are remembered.",
     "Required Python packages and verified prebuilt helpers are prepared privately on supported systems. The PlayStation Strider and X68000 FM recording paths still need MAME and your own BIOS files; see the questions below.",
     "Copy the MiSTer folders from the output to your SD card. Arcade ROMs stay in their normal locations. Run apply.py again to add soundtracks."
@@ -7892,7 +8280,7 @@
    "faq": [
     {
      "a": [
-      "Python 3.11 or newer and ffmpeg on your PATH. A .chd disc also needs chdman, which comes with MAME. On Windows, python.org's installer and a release ffmpeg build work; run py builder\\make_ngplus.py.",
+      "Python 3.12 or newer. Run apply.py; it prepares NumPy, FFmpeg and the other tools it needs by itself.",
       "Nothing is installed on the MiSTer itself. The kit is plain files copied to the SD card."
      ],
      "q": "What do I need installed to build the images?"
@@ -7966,7 +8354,7 @@
     "Sound effects and voices always play live through the game's own sound hardware; the images replace the music only."
    ],
    "quickstart": [
-    "Download and extract the kit, then run python3 apply.py in its folder (Windows: py -3.13 apply.py).",
+    "Download and extract the kit, then run python3 apply.py in its folder (Windows: py apply.py).",
     "Choose Build or update and point it at your existing arcade ROM, Neo Geo CD and BIOS folders. Choose the available games; your folders and selections are remembered.",
     "Required supported helpers are prepared privately. The readme retains advanced TOML and command-line workflows for scripts and manual setup.",
     "Read INSTALL.txt in the completed output and copy its MiSTer folders to your SD card. Run apply.py again to update."

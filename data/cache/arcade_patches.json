@@ -296,7 +296,7 @@
    "related": [
     {
      "label": "CPS+ 2.0 kit",
-     "note": "the recording builder, MiSTer cores and launchers",
+     "note": "the soundtrack builder, MiSTer cores and launchers",
      "url": "../cps-plus/"
     },
     {
@@ -405,7 +405,7 @@
      "anchor": "file",
      "heading": "Recording file",
      "paragraphs": [
-      "A .cpk file starts with a 4 KiB CP2A header. Use the compact index for playback. The builder also writes trigger and track tables for authoring. A player can skip those tables and read only the header, index and requested audio pages."
+      "A .cpk file starts with a 4 KiB CP2A header. Use the compact index for playback. The soundtrack builder also writes trigger and track tables for authoring. A player can skip those tables and read only the header, index and requested audio pages."
      ],
      "table": {
       "columns": [
@@ -1475,7 +1475,7 @@
   {
    "intro": [
     "Arcade Patches downloads are **kits**. A kit has no game in it: it makes the finished game from ROMs and discs you own. Every kit works the same way, so once you have built one, you know them all.",
-    "Want more than one or two games? [ArcadePatches](../arcadepatches/) builds and updates all of them from one menu. It starts the same way as a kit."
+    "Want more than one or two games? The [ArcadePatches Builder](../arcadepatches/) makes and updates them all from one menu. It starts the same way as a kit."
    ],
    "markup": true,
    "sections": [
@@ -6845,14 +6845,14 @@
     "Each mode’s own win quotes, winner portraits, life-bar colors and select-screen colors.",
     "A new opening from all five arcade intros, and the Chronicle EX title.",
     "USA version in English with our restorations’ win quotes and endings, and one coin per credit; Japan version in Japanese.",
-    "On MiSTer and in HBMAME with CPS+ 2.0, the Arrange editions’ music from the Collection and the Vampire Chronicle opening song, from a music pack built from your discs."
+    "On MiSTer, and in HBMAME and FBNeo with CPS+ 2.0, the Arrange editions’ music from the Collection and the Vampire Chronicle opening song, from a music pack built from your discs."
    ],
    "date": "2026-12-27",
    "description": [
     "Darkstalkers Chronicle EX (Vampire Chronicle EX in Japan) is the definitive Darkstalkers game: the whole arcade series in one CPS-2+ game. Choose from five modes of play, one for each arcade game. Each mode follows its own game’s rules and plays its own stages, music, opponents, boss, win quotes and endings. All 19 fighters can be played in every mode, in any of five versions, and every one is picked directly from the select screen, Dee and the Arrange’s hidden fighters included.",
     "Darkstalkers and Night Warriors modes play their full arcade ladders, 11 and 10 fights with Phobos (Huitzil) and Pyron last, on a two-ring route map. Every stage from those two games is back, with its own arcade music, background sounds and breakable scenery. After picking a fighter you choose one of five versions, as in Vampire Chronicle.",
     "A new opening plays scenes from all five arcade intros before the Chronicle EX title. The USA version is in English, with the win quotes and endings of our English restorations, and one coin buys one credit. The Japan version keeps the Japanese text.",
-    "On MiSTer it requires the included CPS+ core and 128 MB SDRAM. On MiSTer and in HBMAME with CPS+ 2.0, a music pack built from your discs adds the Arrange editions’ music from the Collection and the Vampire Chronicle opening song. On a computer it requires an HBMAME or FBNeo build that includes the Darkstalkers Chronicle EX sets. This is a release candidate."
+    "On MiSTer it requires the included CPS+ core and 128 MB SDRAM. On MiSTer, and in HBMAME and FBNeo with CPS+ 2.0, a music pack built from your discs adds the Arrange editions’ music from the Collection and the Vampire Chronicle opening song. On a computer it requires an HBMAME or FBNeo build that includes the Darkstalkers Chronicle EX sets. This is a release candidate."
    ],
    "game": "Darkstalkers Chronicle EX",
    "hardware": "Capcom CPS-2 with the CPS+ core",
@@ -7667,14 +7667,14 @@
     {
      "a": [
       "A .cue sheet with its .bin files beside it, a .mds/.mdf pair, or a .zip/.7z archive containing exactly one cue sheet. For the PlayStation 2 sources, point it at the .iso, a zip containing it, or a .chd. The two CD-audio sources (the Final Fight OST and the Area 88 soundtrack) are folders of .flac or .wav files instead of a disc image. The X68000 games are a zip of their .dim or .xdf floppy images. The two album sources are the downloads themselves: Capcom's Double Impact zip, as downloaded or unpacked, and the OC ReMix folder holding the FLACs. The MS-DOS game is its installed folder, or a .zip/.7z of it; the disc image alone (.cue or .chd) builds the CD soundtrack, but the FM, Sound Canvas and MT-32 packs need the installed game. The USF2 Remix pack reads a supported USA base-game NSP or XCI; the required Program content is verified independently of its outer container.",
-      "Most CD sources also take a .chd, which the builder turns back into a cue sheet and image with MAME's chdman. The PlayStation 2 discs are read from their DVD .chd the same way. Strider PC Engine accepts the matching Japanese disc as a CUE/BIN rip or repacked archive, including renamed tracks and equivalent split or merged images. The required track contents are verified."
+      "Most CD sources also take a .chd, which the soundtrack builder turns back into a cue sheet and image with MAME's chdman. The PlayStation 2 discs are read from their DVD .chd the same way. Strider PC Engine accepts the matching Japanese disc as a CUE/BIN rip or repacked archive, including renamed tracks and equivalent split or merged images. The required track contents are verified."
      ],
-     "q": "What disc rip formats does the builder accept?"
+     "q": "What disc rip formats does the soundtrack builder accept?"
     },
     {
      "a": [
-      "It almost always means the disc isn't one of the supported releases listed above, or the rip is damaged. Check which release you have, re-rip if in doubt, and run the builder again; --check-inputs shows which tracks of an album or CD rip differ. A nonstandard ffmpeg build can also encode slightly differently; the stock Homebrew or distro ffmpeg matches.",
-      "The builder installs only a soundtrack that matches the accepted one, so a bad rip can't reach your SD card."
+      "It almost always means the disc isn't one of the supported releases listed above, or the rip is damaged. Check which release you have, re-rip if in doubt, and run the soundtrack builder again; --check-inputs shows which tracks of an album or CD rip differ. A nonstandard ffmpeg build can also encode slightly differently; the stock Homebrew or distro ffmpeg matches.",
+      "The soundtrack builder installs only a soundtrack that matches the accepted one, so a bad rip can't reach your SD card."
      ],
      "q": "A soundtrack failed verification. What now?"
     },
@@ -7682,16 +7682,16 @@
      "a": [
       "The X68000 ports of Ghouls'n Ghosts, Street Fighter II' Champion Edition and Super Street Fighter II shipped their music as MIDI, meant for a Roland SC-55 on the desk next to the computer. There is no recording to copy, so the kit renders one on your machine, the same way the published packs were made: your disk images, your SC-55 ROM set, and a cycle-accurate SC-55 emulator built from source at a pinned revision.",
       "The supported prebuilt renderers are downloaded and verified privately, so no compiler is needed for those paths. Rendering can take ten minutes to an hour per game. The finished soundtrack is checked against the accepted one. The kit's X68000.md covers the required disk images, instrument firmware and advanced source-build options.",
-      "If a renderer produces different audio, the builder stops at that check rather than installing it.",
+      "If a renderer produces different audio, the soundtrack builder stops at that check rather than installing it.",
       "The Super Street Fighter II FM soundtrack is the other half of that port's music: what the X68000's own FM chip played. The kit records it by booting your disk images in MAME, opening the game's music test and playing each of its songs. It needs the same disk images, MAME, and MAME's x68000 BIOS set (x68000.zip), but no SC-55 ROMs. Allow several GB of free space. Recording time depends on your computer. The kit's X68000.md has the details."
      ],
      "q": "What do the X68000 soundtracks need, and why are they different?"
     },
     {
      "a": [
-      "The PlayStation port's Sound Remix music is sequenced and played by the game's own sound driver through the console's sound chip, so there is no recording on the disc to copy. The kit makes one: MAME boots your disc, walks into the game's sound test, plays the ten performances and records the console's output. The builder then cuts the reviewed performances from that recording and checks each one.",
+      "The PlayStation port's Sound Remix music is sequenced and played by the game's own sound driver through the console's sound chip, so there is no recording on the disc to copy. The kit makes one: MAME boots your disc, walks into the game's sound test, plays the ten performances and records the console's output. The soundtrack builder then cuts the reviewed performances from that recording and checks each one.",
       "That means MAME installed (brew install mame on a Mac, your package manager on Linux, the official build on Windows), your Strider (USA) disc as .chd or .cue, and MAME's PlayStation ROM sets, psu.zip and psx_cd.zip, in a folder you point discs.toml at. The recording takes about five minutes. The kit's PSX.md walks through it.",
-      "Use MAME 0.288 from Homebrew on Apple Silicon or the official x64 Windows release. They record slightly different samples. The builder checks your recording against the verified versions before installing it."
+      "Use MAME 0.288 from Homebrew on Apple Silicon or the official x64 Windows release. They record slightly different samples. The soundtrack builder checks your recording against the verified versions before installing it."
      ],
      "q": "What does the Strider PlayStation soundtrack need, and why is it different?"
     },
@@ -7741,7 +7741,7 @@
     "CPS-1 and CPS-2 games post sound commands to their audio hardware, and the CPS+ core watches for them. When one matches the loaded pack, it streams that arranged track and holds the command back from the sound chip. Everything else plays as it always did: hit sounds, voices, the announcer, and the jingles a pack deliberately leaves alone.",
     "The trigger tables were reverse-engineered from Capcom's own console releases and checked against the arcade programs, down to the loop points and fades.",
     "A soundtrack file carries the arranged tracks and the table that says which sound command starts each one. Each game's MRA lists the soundtracks that serve it, and MiSTer opens the ones you have built from games/soundtracks. A soundtrack you have not built is simply not offered.",
-    "The builder checks each finished recording against its verified version."
+    "The soundtrack builder checks each finished recording against its verified version."
    ],
    "kit": {
     "label": "CPS+ 2.0 kit: cores, MRAs and the soundtrack builder"
@@ -8360,7 +8360,7 @@
      "a": [
       "For the cartridge: a MAME-named zip, a Darksoft folder or zip, or a .neo file. For the disc: its .cue sheet with the images beside it, a .zip holding them, or a .chd. The BIOS is neogeo.zip, or a folder with its files."
      ],
-     "q": "What ROM and disc formats does the builder accept?"
+     "q": "What ROM and disc formats does the image builder accept?"
     },
     {
      "a": [
@@ -8376,7 +8376,7 @@
     },
     {
      "a": [
-      "No. The kit holds tools, checksums and the core. The builder reads the music from your own disc."
+      "No. The kit holds tools, checksums and the core. The image builder reads the music from your own disc."
      ],
      "q": "Is any of the music in the download?"
     },

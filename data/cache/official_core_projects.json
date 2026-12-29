@@ -1,5 +1,5 @@
 {
-  "signature": "0ba36fcacdaabe4d9ed507ae59e8d4c594b47d8199c79a2385b5fc4ca4bcbbaf",
+  "signature": "56270fc9eb1bee4f8343c6c33afe9cce5c0b7719659e347a20bffcbba3d6e8b1",
   "files": {
     "_Arcade/cores/10YardFight_20261026.rbf": [
       "bf3246352dee36c530be067fb7cbb2b3",
@@ -1669,8 +1669,8 @@
         "MiSTer-devel/Lynx48_MiSTer"
       ]
     ],
-    "_Computer/MSX_20261212.rbf": [
-      "19f1212843c80358d06d92cdf378bf9d",
+    "_Computer/MSX_20261228.rbf": [
+      "c8f88504084240b22bce264e7ded5eb7",
       [
         "MiSTer-devel/MSX_MiSTer"
       ]
@@ -1689,6 +1689,12 @@
     ],
     "_Computer/MacIIcx_20261223.rbf": [
       "4605def5520d5dad85afa2756e02e6ec",
+      [
+        "MiSTer-devel/MacSE30_MiSTer"
+      ]
+    ],
+    "_Computer/MacIIsi_20261228.rbf": [
+      "a578b35701c68945b9db970fbdad483d",
       [
         "MiSTer-devel/MacSE30_MiSTer"
       ]
@@ -2505,7 +2511,8 @@
     "65d38399fa449c732b0150626f1b8b49bbe1a14c": "R_kgDOIiLORw",
     "3cd1b03cf98f39247ca0ac4a0d726e47d1c62eaa": "R_kgDOIiLORw",
     "597b2cd41edb25fc997459f06ee9a17dd959f1c1": "R_kgDOIiLORw",
-    "c6edd43f9ef4f1dde375315c7c8e544f532a19d7": "R_kgDOIiLORw"
+    "c6edd43f9ef4f1dde375315c7c8e544f532a19d7": "R_kgDOIiLORw",
+    "d58b35717690b95850df814e8ae1939006ef661f": "R_kgDOIiLORw"
   },
   "msx_projects": {
     "R_kgDOIiLORw": "MiSTer-devel/MSX_MiSTer",

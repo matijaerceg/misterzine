@@ -1029,7 +1029,8 @@
       "Desktop launchers are derived in memory. The unique recording IDs and singleton companion required for a binary CPSM descriptor apply only to that descriptor. In both device and catalog-only lists, keep the companion flag per slot. A companion can sit beside a normal recording. Before appending extras, mark the list automatic only if it is nonempty and every position through the highest key is a companion. A hole or a normal recording prevents automatic start. On a device, CAPS bit 3 still reports any healthy companion.",
       "For example, device keys 1 and 2 with ID 1 give slots [1, 1]. Both appear in AVAILABLE if admitted. If two files claim key 1, discard both. A surviving key 2 with ID 2 and a catalog entry with ID 1 then give [0, 2, 1]. The catalog entry is a host choice only.",
       "An empty directory gives testqa no device. A valid 4096-byte header from qs1.cpk with the rest of the file missing establishes profile 0x5401. Size validation then fails, so the port is present with AVAILABLE = 1 and STATUS = 0x0011.",
-      "Default to Original and persist choices by recording ID. When restoring a preference, scan admitted slots in ascending key order and select the first matching ID. If none matches, use Original. A saved ID alone cannot distinguish two keys with that ID. An automatic launcher ignores the preference and starts key 1 if healthy. Key 0 turns it off.",
+      "Save the player’s choice by recording ID, including a choice of Original. A saved choice always wins at the start of a game. To restore it, scan admitted slots in ascending key order and select the first matching ID. A saved ID alone cannot distinguish two keys with that ID. If its recording is not admitted, start as if nothing were saved but keep the ID, so the choice returns with the recording.",
+      "With nothing saved, start on the first admitted recording in menu order, or on Original if none is admitted. A game with its own music menu stays in charge: start with what that menu shows, which is Original until the game selects, and follow the game’s later selections. Save only choices made in the host’s menu. A host that also plays its own kind of soundtrack pack can start on an installed one instead. An automatic launcher ignores the saved choice and starts key 1 if healthy. Key 0 turns it off.",
       "With the complete catalog hsf2ex uses profile 0x4801, three device slots and nine host choices. AVAILABLE is 0x000F and Ultra is key 2. For hsf2 the desktop catalog places Ultra at key 3."
      ],
      "anchor": "desktop",
@@ -7907,10 +7908,17 @@
     },
     {
      "a": [
-      "In some emulators, yes. CPS2Recomp plays them from version 2.8.0: put the .cpk files in the soundtracks folder beside its settings.ini and choose one under CPS+ soundtrack on the Sound page. HBMAME plays them in builds made from its source since December 22, 2026: put the files in its soundtracks folder, press Tab and choose Soundtrack. FBNeo support is on the way.",
+      "In some emulators, yes. CPS2Recomp plays them from version 2.8.0; the next answer says where to put the files. HBMAME plays them in builds made from its source since December 22, 2026: put the files in its soundtracks folder, press Tab and choose Soundtrack. FBNeo support is on the way.",
       "The kit writes the files for you in out/recomp and out/hbmame. They are the same files MiSTer uses. An emulator offers only the soundtracks for a game it runs. Stock MAME and original arcade boards play the games' own music."
      ],
      "q": "Do the soundtracks work in emulators or on original arcade hardware?"
+    },
+    {
+     "a": [
+      "In versions after 2.8.0, put all your .cpk files in one soundtracks folder, and each game finds its own. On a Mac it is ~/Library/Application Support/CPS-2 Recomp/soundtracks. On Linux and Steam Deck it is ~/.local/share/CPS-2 Recomp/soundtracks. On Windows it is %APPDATA%\\CPS-2 Recomp\\soundtracks. A game makes the folder when it starts. On Android, use Add music on the game's page.",
+      "Version 2.8.0 doesn't have the shared folder. Put each game's files in the soundtracks folder beside that game's settings.ini. Newer versions still read those folders. Choose the soundtrack on the Sound page of the game's own menu."
+     ],
+     "q": "Where do the soundtracks go for CPS2Recomp?"
     },
     {
      "a": [

@@ -1475,7 +1475,7 @@
   {
    "intro": [
     "Arcade Patches downloads are **kits**. A kit has no game in it: it makes the finished game from ROMs and discs you own. Every kit works the same way, so once you have built one, you know them all.",
-    "Want more than one or two games? The [ArcadePatches Builder](../arcadepatches/) makes and updates them all from one menu. It starts the same way as a kit."
+    "**The easiest way is the [ArcadePatches Builder](../arcadepatches/), even for one game.** It downloads what it needs, keeps itself up to date and makes every game from one menu. To use a single game's kit instead, follow the steps below."
    ],
    "markup": true,
    "sections": [
@@ -1648,6 +1648,10 @@
        [
         "Antivirus removes a file",
         "Extract the kit again from the ZIP you downloaded here, then restore the file from your antivirus history. You don't need to turn your antivirus off."
+       ],
+       [
+        "The kit stops with another error",
+        "Download the kit again from the game's page, in case yours is an older copy. If it still stops, try the [builder](../arcadepatches/) with the same game files. Some players who had trouble with a kit had none with the builder."
        ]
       ]
      }
@@ -6760,6 +6764,88 @@
    "version": "rc2"
   },
   {
+   "artifact": {
+    "parents": [
+     "mvsc"
+    ]
+   },
+   "changes": [
+    "Sixteen English win quotes for every fighter, including lines that name the partner beside them.",
+    "Onslaught's dialogue, every ending and all seventeen Continue tips in English.",
+    "English fighter names, menus and announcer, with the Japanese game's fighting rules and difficulty."
+   ],
+   "date": "2026-12-28",
+   "description": [
+    "Marvel vs. Capcom: Clash of Super Heroes was written in Japanese first. This restoration puts the full Japanese script into English: every win quote, Onslaught's words before the final battle, each ending and the Continue tips.",
+    "Fighters use their English names, so Rockman is Mega Man on screen and in the announcer's calls. The fighting itself is the Japanese arcade game.",
+    "It runs on Darksoft CPS-2 hardware, on MiSTer, and in MAME. HBMAME and FBNeo outputs use the same game data.",
+    "This is a release candidate."
+   ],
+   "feedback": true,
+   "game": "Marvel vs. Capcom: Clash of Super Heroes (Japan 980123)",
+   "hardware": "Capcom CPS-2",
+   "hbmame": {
+    "complete": true,
+    "renames": {
+     "mvc.01": "mvc.01",
+     "mvc.02": "mvc.02",
+     "mvc.05a": "mvc.05a",
+     "mvc.06a": "mvc.06a",
+     "mvc.07": "mvc.07",
+     "mvc.08": "mvc.08",
+     "mvc.09": "mvc.09",
+     "mvc.10": "mvcre.10",
+     "mvc.11m": "mvc.11m",
+     "mvc.12m": "mvc.12m",
+     "mvc.13m": "mvcre.13m",
+     "mvc.14m": "mvc.14m",
+     "mvc.15m": "mvcre.15m",
+     "mvc.16m": "mvc.16m",
+     "mvc.17m": "mvcre.17m",
+     "mvc.18m": "mvc.18m",
+     "mvc.19m": "mvcre.19m",
+     "mvc.20m": "mvc.20m",
+     "mvcj.03a": "mvcre.03a",
+     "mvcj.04a": "mvcre.04a",
+     "mvscj.key": "mvscj.key"
+    },
+    "setname": "mvscre"
+   },
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Marvel vs. Capcom - Clash of Super Heroes (USA) [Restoration].mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Marvel vs. Capcom - Clash of Super Heroes (USA) [Restoration]",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "mvscre",
+    "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+   },
+   "notes": [
+    "Supply your own canonical Japan 980123 arcade ROMs (mvscj and its mvsc parent) and QSound firmware. No console disc is needed."
+   ],
+   "patch_kind": "English restoration patch",
+   "patch_noun": "restoration",
+   "release_history": [
+    {
+     "date": "2026-12-28",
+     "items": [
+      "First release candidate: the Japanese arcade game with its win quotes, dialogue, endings and tips in English."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "section": "restorations",
+   "set": "mvscj",
+   "slug": "mvsc-restoration",
+   "status": "release-candidate",
+   "subtitle": "English restoration",
+   "summary": "The Japanese arcade game in English, with every win quote, ending and line of dialogue.",
+   "title": "Marvel vs. Capcom",
+   "version": "rc1"
+  },
+  {
    "artifact": null,
    "changes": [
     "The definitive Cyberbots: the arcade game with everything the Saturn and PlayStation versions added, in USA (English) and Japan versions.",
@@ -6934,18 +7020,104 @@
   {
    "artifact": null,
    "changes": [
-    "Every fighter from the PlayStation game, with their moves, finishing moves and endings: Ultimate Mortal Kombat 3's cast plus Rayden, Baraka, Johnny Cage, Rain, Noob Saibot, Chameleon, and the classic Kano, Rayden, Jax and Kung Lao.",
-    "Goro, Kintaro, Motaro and Shao Kahn are playable.",
-    "Khameleon and Ninja Sub-Zero from the Nintendo 64 version, with its added finishing moves. Khameleon appears the way Chameleon does, from Kitana, Jade or Mileena, and both are drawn see-through.",
-    "Brutalities, the PlayStation game's finishing combos.",
-    "The PlayStation game's selection screen, its stages and its Aggressor meter.",
-    "Arcade art wherever the fighter or stage exists in an arcade Mortal Kombat; the arcade games' sound effects, voices and music.",
-    "The arcade game's coinage, attract mode, operator settings, two-on-two and eight-player tournament."
+    "Fully voiced win quotes and ending sequences, featuring characters from the X-Men animated series. Both versions have the English voices, on MiSTer and in emulators with CPS+ 2.0.",
+    "Console mode from the title screen, with Versus, Training, Group Battle and Survival, a pause menu and no coins.",
+    "The full roster on the select screen: Magneto, Juggernaut and Akuma are there from the start, in every mode.",
+    "Full endings for every fighter, including new ones for Magneto, Juggernaut and Akuma.",
+    "Colossus can accept Magneto’s offer and see a different ending.",
+    "Gallery: watch any fighter’s ending whenever you like.",
+    "Versus against a friend or the computer, with handicap, stage select, results by fighter and quick rematches.",
+    "Group Battle: teams of up to five, where the winner stays in.",
+    "Survival: ten opponents on one life bar.",
+    "Training without a time limit: set the opponent’s action, guard and both X-Power gauges.",
+    "Two color sets for every fighter in Console mode: pick with a punch for the normal colors or a kick for the alternate ones.",
+    "Options for difficulty, time limit, turbo speed, damage, rounds and voices.",
+    "A defeated Akuma player can rejoin without the arcade game skipping Magneto."
    ],
-   "date": "2026-12-20",
+   "date": "2026-12-28",
    "description": [
-    "Mortal Kombat Trilogy brings the PlayStation game's roster and content to the arcade. It runs on Ultimate Mortal Kombat 3's arcade engine, at the arcade game's speed and timing, as a new game for the Midway Wolf Unit.",
-    "Every PlayStation fighter is here with their moves, finishing moves, Brutalities and endings, along with the PlayStation game's selection screen, stages and Aggressor meter. Goro, Kintaro, Motaro and Shao Kahn are playable, and Khameleon and Ninja Sub-Zero from the Nintendo 64 version join the roster. Fighters and stages that first appeared in an arcade Mortal Kombat use their arcade art and sound.",
+    "X-Men: Children of the Atom EX is the definitive version of Capcom’s first X-Men fighting game. Every win quote and ending sequence is fully voiced in English, featuring characters from the X-Men animated series.",
+    "Console mode adds Versus, Training, Group Battle and Survival, with no coins needed. All 13 fighters are on the select screen from the start, and each has a full ending, with new ones for Magneto, Juggernaut and Akuma.",
+    "The USA version has the full English script from our restoration. The Japan version keeps the Japanese text, with the same English voices. Both play by the Japanese arcade game’s rules.",
+    "This is a release candidate."
+   ],
+   "game": "X-Men: Children of the Atom (Japan 950105)",
+   "hardware": "Capcom CPS-2",
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "X-Men Children of the Atom EX (USA).mra",
+    "mraauthor": "jotego,strygo",
+    "name": "X-Men Children of the Atom EX (USA)",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "xmcotaex",
+    "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+   },
+   "notes": [
+    "The voices were generated for this edition. They are not recordings by the animated series’ cast.",
+    "Unofficial fan work, unaffiliated with Capcom or Marvel. The kit builds the game from the arcade ROMs you already own."
+   ],
+   "related": [
+    {
+     "label": "X-Men: Children of the Atom (English restoration)",
+     "note": "The English version this edition builds on",
+     "url": "../xmcota-restoration/"
+    },
+    {
+     "label": "Marvel Super Heroes EX",
+     "note": "The next Marvel game’s EX edition",
+     "url": "../msh-ex/"
+    },
+    {
+     "label": "X-Men vs. Street Fighter EX",
+     "note": "The tag-team game’s EX edition",
+     "url": "../xmvsf-ex/"
+    }
+   ],
+   "release_history": [
+    {
+     "date": "2026-12-28",
+     "items": [
+      "First release candidate: the definitive X-Men: Children of the Atom, with fully voiced win quotes and endings, Console mode with Versus, Training, Group Battle and Survival, and all 13 fighters playable from the start with full endings, in USA and Japan versions."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "requirements": {
+    "link": {
+     "label": "About CPS-2+ hardware",
+     "url": "../cps2-plus/"
+    },
+    "text": "Reconstruction requires your own X-Men: Children of the Atom (Japan 950105) arcade ROMs. The voices play on MiSTer with the included CPS+ core and MiSTer Main 20261203 or later, and in HBMAME and FBNeo versions that have CPS+ 2.0 and list this game. MAME and Darksoft CPS-2 play the whole game with the win quotes and endings as text."
+   },
+   "section": "enhanced",
+   "set": "xmcotaex / xmcotaexj",
+   "slug": "xmcota-ex",
+   "sort_title": "X-Men Children of the Atom EX",
+   "status": "release-candidate",
+   "subtitle": "Enhanced version",
+   "summary": "The definitive X-Men: Children of the Atom, with fully voiced win quotes and endings, a Console mode with Versus, Training, Group Battle and Survival, and every fighter playable with a full ending. USA and Japan versions.",
+   "title": "X-Men: Children of the Atom EX",
+   "version": "rc1"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "Three versions of Trilogy in one game: Hybrid combines the PlayStation and Nintendo 64 games, and the PlayStation and Nintendo 64 settings follow each game's own roster, moves and secrets. Choose with TRILOGY VERSION in the test menu's GAME ADJUSTMENTS.",
+    "Every fighter from the PlayStation game, with their moves, finishing moves and endings: Ultimate Mortal Kombat 3's cast plus Raiden, Baraka, Johnny Cage, Rain, Noob Saibot, Chameleon, and the classic Kano, Raiden, Jax and Kung Lao.",
+    "Goro, Kintaro, Motaro and Shao Kahn are playable.",
+    "Khameleon and Ninja Sub-Zero from the Nintendo 64 version, with its added finishing moves.",
+    "Brutalities, the PlayStation game's finishing combos.",
+    "One-on-one, two-on-two, the Nintendo 64's three-on-three and the eight-player tournament.",
+    "The PlayStation game's selection screen, its stages and its Aggressor meter, and both games' Lost Treasures.",
+    "Arcade art wherever the fighter or stage exists in an arcade Mortal Kombat; the arcade games' sound effects, voices and music.",
+    "The arcade game's coinage, attract mode and operator settings."
+   ],
+   "date": "2026-12-28",
+   "description": [
+    "Mortal Kombat Trilogy brings the home game's roster and content to the arcade. It runs on Ultimate Mortal Kombat 3's arcade engine, at the arcade game's speed and timing, as a new game for the Midway Wolf Unit.",
+    "Every PlayStation fighter is here with their moves, finishing moves, Brutalities and endings, along with the PlayStation game's selection screen, stages and Aggressor meter. Goro, Kintaro, Motaro and Shao Kahn are playable, and Khameleon and Ninja Sub-Zero from the Nintendo 64 version join the roster. One setting switches between this combined game, the PlayStation version and the Nintendo 64 version. Fighters and stages that first appeared in an arcade Mortal Kombat use their arcade art and sound.",
     "The arcade game's coinage, attract mode, operator settings, two-on-two and eight-player tournament are kept. The game runs on MiSTer with the included Wolf Unit+ core, and in HBMAME and FBNeo builds that include the mk3trlgy set. This is a release candidate."
    ],
    "game": "Mortal Kombat Trilogy",
@@ -6964,6 +7136,25 @@
    },
    "related": [],
    "release_history": [
+    {
+     "date": "2026-12-28",
+     "items": [
+      "Choose your Trilogy. The new TRILOGY VERSION setting, in the test menu's GAME ADJUSTMENTS, plays as Hybrid (the default, with both home games combined), PlayStation or Nintendo 64. Each changes the roster, moves, finishing moves, stages and secrets; the tables on this page compare them.",
+      "Restarts and freezes fixed: Ninja Sub-Zero's Ice Clone followed by his Ice Shower; Reptile's force ball against the computer; and losing to the computer's MK1 Raiden, MK1 Kano, MK2 Kung Lao or MK2 Jax. Baraka's blade spin in the corner and Shao Kahn's uppercut no longer leave a fighter stuck.",
+      "Three-on-three from the Nintendo 64 version, on a new four-box mode screen.",
+      "Two more stages, The Hidden Portal and The Star Bridge, with the Nintendo 64's secret fight against Khameleon.",
+      "The Lost Treasures grow from 12 to 32 in Hybrid, including Pong, the space shooter and the Nintendo 64's battles and demonstrations.",
+      "Rain and Noob Saibot's combos connect as they should, and Rain's orb no longer leaves an opponent hanging in the air. His roundhouse wraps around the screen and his lightning strikes the ground.",
+      "Baraka: blocked blade attacks in the corner push him back, so they no longer trap the opponent for good. His blade spark makes the opponent stumble in Hybrid and Nintendo 64, his blades have their missing sounds, and he falls in his own poses. Kung Lao's teleport combos connect on him.",
+      "Low punches push back against a crouching block. In Hybrid, the close knees of MK1 Kano, MK1 Raiden and MK2 Jax hit crouching opponents, and MK1 Kano's and Raiden's punch chains no longer cut a punch short.",
+      "Finishing moves: Stryker's Friendship has all three versions' scenes, Noob Saibot has his stage Fatality (Down, Forward, Block) and Babality (Forward three times, Low Punch), MK1 Kano has his stage Fatality (Back, Forward, Forward, Block), and a loser can turn back from a Babality. Brutality blood, Kabal's swollen heads, ice-spike victims and Human Smoke's stretched victims are drawn correctly.",
+      "Shang Tsung can morph into Kintaro, MK1 Kano's knife spin speeds up as you tap, MK2 Kung Lao can throw in the corner, the Raidens' teleport has its sound, Motaro bleeds green, and fighters lie properly on the ground after a losing sweep.",
+      "Stages and screens: the Pit Bottom's scenery sits at the right height, several stages no longer show a strip of blue at the edge, Ermac's skin matches the other ninjas', Khameleon's biography shows and names her, and about 100 spelling and punctuation slips in the original games' text are corrected.",
+      "The first start after updating resets the operator settings and audits once. High scores are kept.",
+      "Thanks to UMKShock, Shad, Richter, VitaoMK, raulstevers, calil_bfr and KombatNetwork, whose reports and suggestions shaped this release."
+     ],
+     "version": "rc3"
+    },
     {
      "date": "2026-12-20",
      "items": [
@@ -7003,7 +7194,7 @@
    "subtitle": "Arcade backport",
    "summary": "The PlayStation Mortal Kombat Trilogy as an arcade game: every fighter, finishing move, Brutality and stage on Ultimate Mortal Kombat 3's arcade engine, for MiSTer, HBMAME and FBNeo.",
    "title": "Mortal Kombat Trilogy",
-   "version": "rc2"
+   "version": "rc3"
   },
   {
    "artifact": null,

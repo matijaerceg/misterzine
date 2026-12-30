@@ -4898,7 +4898,7 @@
     "An optional Japanese edition with original Japanese text and names, Zero branding and Z-ISM, and the same ending corrections"
    ],
    "collection_api": 1,
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "description": [
     "Street Fighter Alpha 3's US arcade version cut each character's win quotes down to eight generic lines. The Japanese game also has a quote for each opponent. This restoration brings back all 625 opponent-specific quotes, with all 825 of the Japanese game's win quotes in English.",
     "Detailed stage locations return in English, in the original stage panels. Biographies, rival dialogue and endings follow the Japanese script in natural English that fits each character. Capcom's English stays where it was accurate, and Alpha 3 MAX's official wording is used where it fits.",
@@ -4936,6 +4936,14 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-29",
+     "items": [
+      "In Survival, your next opponent’s life bar now starts full instead of as short as yours.",
+      "Survival’s stage count now uses matching lettering for the number and its ending, as in 2nd and 3rd, lined up with the score."
+     ],
+     "version": "rc10"
+    },
     {
      "date": "2026-12-27",
      "items": [
@@ -5019,7 +5027,7 @@
    "subtitle": "English restoration",
    "summary": "The Japanese arcade game in English, with all 625 opponent-specific win quotes restored, detailed stage locations and the original Regulation setting.",
    "title": "Street Fighter Alpha 3",
-   "version": "rc9"
+   "version": "rc10"
   },
   {
    "artifact": {
@@ -5839,7 +5847,7 @@
     "Added stages, arcade endings, voices and QSound music",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "description": [
     "Street Fighter Alpha 3 Upper comes to CPS-2 with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma. The boxer, Juli and Juni have their own cells on the select screen.",
     "Guile, Fei Long, Dee Jay and T. Hawk bring their stages, music and arcade endings. The USA build includes the Street Fighter Alpha 3 English restoration; the Japan build keeps Japanese text and names.",
@@ -5874,6 +5882,14 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-29",
+     "items": [
+      "The X, A and V in the boxes beside the super meters are complete and easy to read again, in the NAOMI version’s letter shapes. Parts of the letters had faded into the box, and the V was too dark.",
+      "The plate behind A-ISM (Z-ISM in the Japan version) no longer flashes orange beside the super meter."
+     ],
+     "version": "rc9"
+    },
     {
      "date": "2026-12-27",
      "items": [
@@ -6016,7 +6032,71 @@
    "subtitle": "Arcade backport",
    "summary": "Upper on CPS-2, with Guile, Fei Long, Dee Jay, T. Hawk, Evil Ryu and Shin Akuma, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 Upper (CPS-2)",
-   "version": "rc8"
+   "version": "rc9"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "Console mode from the title screen: Arcade, Versus, Survival, Dramatic Battle, Final Battle, Training and Options, with no coins and nothing to unlock.",
+    "Versus against a friend or the computer, with a choice of starting life, speed and stage. It keeps each side’s record, shows a page of results and goes straight back to player select for a rematch.",
+    "Training without a time limit: set the opponent’s action, guard and gauges, and see attack and combo data as you fight.",
+    "Pause during player select and fights, with Continue and Quit.",
+    "Options for difficulty, time limit, turbo speed, damage and sound, saved for next time.",
+    "M. Bison’s far standing Hard Kick hits every standing fighter. In the arcade game it passes over about half of them.",
+    "Includes everything in Street Fighter Alpha 3 MAX (CPS-2), with Eagle, Maki, Yun and Ingrid.",
+    "An ARCADE setting in the service menu brings back coins and the arcade game’s own menus.",
+    "USA (English) and Japan versions."
+   ],
+   "date": "2026-12-29",
+   "description": [
+    "Street Fighter Alpha 3 EX brings the features of the home versions to the arcade game. It adds a Console mode with Arcade, Versus, Survival, Dramatic Battle, Final Battle, Training and Options to Street Fighter Alpha 3 MAX (CPS-2).",
+    "Every mode is on the title screen from the start. Fight a friend or the computer in Versus, practice in Training, or go straight to your fighter’s last battle in Final Battle.",
+    "On MiSTer the game starts in Console. In an emulator, open the service menu, then EX, and set GAME MODE to CONSOLE.",
+    "The USA version is in English. The Japan version, Street Fighter Zero 3 EX, keeps the Japanese text and names. World Tour is not included.",
+    "On MiSTer, it requires the included CPS+ core and 128 MB SDRAM. Computer play requires an HBMAME or FBNeo build that includes the Alpha 3 EX sets. This is a release candidate."
+   ],
+   "game": "Street Fighter Alpha 3",
+   "hardware": "Capcom CPS-2 with the CPS+ core",
+   "mister_hbmame": true,
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Street Fighter Alpha 3 EX (USA).mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Street Fighter Alpha 3 EX (USA)",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "sfa3ex",
+    "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+   },
+   "related": [
+    {
+     "label": "Street Fighter Alpha 3 MAX (CPS-2)",
+     "note": "The game this edition builds on",
+     "url": "../sfa3-double-upper-cps2/"
+    }
+   ],
+   "release_history": [
+    {
+     "date": "2026-12-29",
+     "items": [
+      "First release candidate: Street Fighter Alpha 3 MAX with Console mode, Versus, Survival, Dramatic Battle, Final Battle, Training and Options, in USA and Japan versions."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "requirements": {
+    "text": "Reconstruction requires your own Alpha 3 / Zero 3 arcade ROMs, the Zero 3 Upper NAOMI GD-ROM and PIC, and two disc images for each version you build: Alpha Anthology (PS2) and Alpha 3 MAX (PSP) for the USA version, or Zero: Fighter’s Generation (PS2) and Zero 3 Double Upper (PSP) for the Japan version. MiSTer play requires the CPS+ core and 128 MB SDRAM."
+   },
+   "section": "enhanced",
+   "set": "sfa3ex / sfz3exj",
+   "slug": "sfa3-ex",
+   "sort_title": "Street Fighter Alpha 3 EX",
+   "status": "release-candidate",
+   "subtitle": "Enhanced version",
+   "summary": "Street Fighter Alpha 3 MAX with Console mode: Versus, Survival, Dramatic Battle, Final Battle, Training and Options from the title screen. USA and Japan versions.",
+   "title": "Street Fighter Alpha 3 EX",
+   "version": "rc1"
   },
   {
    "artifact": null,
@@ -6026,7 +6106,7 @@
     "Optional Mode Select for Normal, Mazi, Saikyo and Classic",
     "USA (English) and Japan versions"
    ],
-   "date": "2026-12-27",
+   "date": "2026-12-29",
    "description": [
     "Street Fighter Alpha 3 MAX comes to CPS-2 as an arcade game, built on Street Fighter Alpha 3 Upper (CPS-2). Eagle, Maki, Yun and Ingrid join Upper’s roster with their own select cells, story scenes, endings and attract appearances.",
     "The USA build is Street Fighter Alpha 3 MAX in English. The Japan build is Street Fighter Zero 3 Double Upper and keeps Japanese text and names.",
@@ -6056,6 +6136,16 @@
     }
    ],
    "release_history": [
+    {
+     "date": "2026-12-29",
+     "items": [
+      "Eagle’s Canterbury Blue (quarter circle forward + Punch) keeps going while you hold the button, as on the PSP. Reported by fatman13.",
+      "With Mode Select on, the box around your chosen fighter no longer flickers while you pick a mode. Reported by Jojo_KS.",
+      "The X, A and V in the boxes beside the super meters are complete and easy to read again, in the PSP version’s letter shapes. Parts of the letters had faded into the box, and the V was too dark.",
+      "The plate behind A-ISM (Z-ISM in the Japan version) no longer flashes orange beside the super meter."
+     ],
+     "version": "rc6"
+    },
     {
      "date": "2026-12-27",
      "items": [
@@ -6142,7 +6232,7 @@
    "subtitle": "Arcade backport",
    "summary": "Alpha 3 MAX on CPS-2: Eagle, Maki, Yun and Ingrid join the Upper roster, in USA (English) and Japan builds.",
    "title": "Street Fighter Alpha 3 MAX (CPS-2)",
-   "version": "rc5"
+   "version": "rc6"
   },
   {
    "artifact": {
@@ -6847,6 +6937,90 @@
    "version": "rc1"
   },
   {
+   "artifact": {
+    "parents": [
+     "sgemf"
+    ]
+   },
+   "changes": [
+    "All 144 rival win quotes in English: every fighter has a line for each of the twelve opponents. The USA version never showed them.",
+    "The story, the general win quotes and the Continue tips follow the Japanese script. Lines Capcom's English already got right are kept.",
+    "Dialogue in natural letter spacing, with lines that break at sensible places.",
+    "The Japanese game's difficulty, timer and one-coin credits, with the USA names, title, voices and menus.",
+    "The Japanese version's hidden credits song: hold Special as the credits start.",
+    "Five on-screen messages about joining a game, which existed only in Japanese."
+   ],
+   "date": "2026-12-29",
+   "description": [
+    "In Japan, Pocket Fighter gives every fighter a win quote for each opponent. The USA version, Super Gem Fighter Mini Mix, dropped all 144 of them and strayed from the Japanese story along the way.",
+    "This restoration puts the quotes into English and brings the whole script closer to the Japanese. Hsien-Ko asks Chun-Li if the police ever hire part-timers, and Eliza mistakes \"misunderstanding\" for another woman's name.",
+    "Names, title art, voices and menus are the USA version's, so Lei-Lei, Tabasa and Gouki are Hsien-Ko, Tessa and Akuma. The fighting, difficulty and coin settings are the Japanese arcade game's.",
+    "It runs on Darksoft CPS-2 hardware, on MiSTer, and in MAME. HBMAME and FBNeo outputs use the same game data.",
+    "This is a release candidate."
+   ],
+   "feedback": true,
+   "game": "Pocket Fighter (Japan 970904)",
+   "hardware": "Capcom CPS-2",
+   "hbmame": {
+    "complete": true,
+    "renames": {
+     "pcf.01": "pcf.01",
+     "pcf.02": "pcf.02",
+     "pcf.04": "pcfre.04",
+     "pcf.05": "pcf.05",
+     "pcf.06": "pcf.06",
+     "pcf.07": "pcfre.07",
+     "pcf.11m": "pcf.11m",
+     "pcf.12m": "pcf.12m",
+     "pcf.13m": "pcfre.13m",
+     "pcf.14m": "pcf.14m",
+     "pcf.15m": "pcfre.15m",
+     "pcf.16m": "pcf.16m",
+     "pcf.17m": "pcfre.17m",
+     "pcf.18m": "pcf.18m",
+     "pcf.19m": "pcfre.19m",
+     "pcf.20m": "pcf.20m",
+     "pcfj.03": "pcfre.03",
+     "pfghtj.key": "pfghtj.key"
+    },
+    "setname": "sgemfre"
+   },
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Super Gem Fighter Mini Mix (USA) [Restoration].mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Super Gem Fighter Mini Mix (USA) [Restoration]",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "sgemfre",
+    "zip_dir": "_Arcade/_Arcade Patches/_Restorations"
+   },
+   "notes": [
+    "Supply your own canonical Pocket Fighter Japan 970904 arcade ROMs (pfghtj and its sgemf parent) and QSound firmware. No console disc is needed.",
+    "The versus ranking still shortens Hsien-Ko and Tessa to LEI and TBS, as every arcade version does."
+   ],
+   "patch_kind": "English restoration patch",
+   "patch_noun": "restoration",
+   "release_history": [
+    {
+     "date": "2026-12-29",
+     "items": [
+      "First release candidate: the Japanese arcade game in English, with its rival win quotes, story and tips."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "section": "restorations",
+   "set": "pfghtj",
+   "slug": "sgemf-restoration",
+   "status": "release-candidate",
+   "subtitle": "English restoration",
+   "summary": "The Japanese arcade game in English, with all 144 rival win quotes and a story that follows the Japanese script.",
+   "title": "Super Gem Fighter Mini Mix",
+   "version": "rc1"
+  },
+  {
    "artifact": null,
    "changes": [
     "The definitive Cyberbots: the arcade game with everything the Saturn and PlayStation versions added, in USA (English) and Japan versions.",
@@ -7017,6 +7191,92 @@
    "summary": "The definitive Darkstalkers game: all five arcade games in one, each played through with its own stages, music and endings, and every fighter from every era playable in any mode. Built on CPS-2+. USA and Japan versions.",
    "title": "Darkstalkers Chronicle EX",
    "version": "rc2"
+  },
+  {
+   "artifact": null,
+   "changes": [
+    "The definitive Vampire Savior, with every fighter. Built on Vampire Savior Arrange, with Donovan, Huitzil, Pyron and Dee, plus Marionette, who copies each opponent she meets. Shadow and Marionette have their own places on the select screen.",
+    "Console mode from the title screen: Arcade, Versus, Training and Options, with a pause menu and no coins.",
+    "Versus against a friend or the computer, with handicap, the Saturn’s stage select, win totals, a page of results by fighter and quick rematches.",
+    "Training without a time limit: set the opponent’s action, guard and gauges, show damage and inputs, and see the moment for a Guard Cancel, an Advancing Guard or a chain.",
+    "Soundtracks from the earlier games: choose Vampire Savior, Night Warriors, Darkstalkers or random in Options. Fighters from those games bring their own fight and victory themes.",
+    "Your choice of title screen, in the service menu: Vampire Savior EX, Darkstalkers 3, Jedah’s Damnation or the Japanese PlayStation version’s EX Edition.",
+    "New endings for Shadow, Marionette and Jon Talbain’s dark form, who had none of their own.",
+    "NIGHTMARE, a ninth difficulty. Beat the secret Oboro Bishamon fight on it and Dee is waiting, with his entrance and music.",
+    "Dee’s stage, Revenger’s Roost, in Versus and Training with its own music, and a second set of colors for every stage.",
+    "On MiSTer and in emulators with CPS+ 2.0, the PlayStation 2 Collection’s music plays in the scenes and fights that were new to its Arrange."
+   ],
+   "date": "2026-12-29",
+   "description": [
+    "Vampire Savior EX is the definitive version of Vampire Savior. It starts from Vampire Savior Arrange, our arcade version of the edition in Capcom’s 2005 PlayStation 2 collection, and adds the fighters and features that were spread across the other versions.",
+    "Every fighter is on the select screen from the start: the 15 from the arcade game, Donovan, Huitzil, Pyron, Dee and Shadow, and now Marionette from Vampire Savior 2. Hold Start for Oboro Bishamon or Jon Talbain’s dark form.",
+    "Console mode turns the arcade game into a home version. Pick Arcade, Versus, Training or Options from the title screen, with no coins to insert and a pause menu in every fight. Prefer the cabinet? Arcade mode is still there.",
+    "Make it yours: fight to the music of Vampire Savior, Night Warriors or Darkstalkers, and choose the logo on the title screen.",
+    "The USA version is in English. The Japan version keeps the Japanese text. This is a release candidate."
+   ],
+   "game": "Vampire Savior: The Lord of Vampire",
+   "hardware": "Capcom CPS-2 with the CPS+ core",
+   "mister_hbmame": true,
+   "mra": {
+    "category": "Fighting",
+    "catver": "Fighter / Versus",
+    "filename": "Vampire Savior EX (USA).mra",
+    "mraauthor": "jotego,strygo",
+    "name": "Vampire Savior EX (USA)",
+    "platform": "CPS-2",
+    "region": "USA",
+    "setname": "vsavex",
+    "zip_dir": "_Arcade/_Arcade Patches/_Enhanced Versions"
+   },
+   "notes": [
+    "Shadow and Marionette portraits by Molly.",
+    "Fan work, unaffiliated with Capcom. The kit builds the game and its music from the arcade ROMs and disc you already own."
+   ],
+   "related": [
+    {
+     "label": "Vampire Savior Arrange",
+     "note": "The Arrange edition this game builds on",
+     "url": "../vsav-arrange/"
+    },
+    {
+     "label": "Darkstalkers Chronicle EX",
+     "note": "The whole arcade series in one game",
+     "url": "../darkstalkers-chronicle-ex/"
+    },
+    {
+     "label": "Secret Character VS Portraits (Vampire Savior)",
+     "note": "Molly’s Shadow and Marionette portraits",
+     "url": "https://www.spriters-resource.com/custom_edited/darkstalkerscustoms/asset/241624/"
+    }
+   ],
+   "release_history": [
+    {
+     "date": "2026-12-29",
+     "items": [
+      "First release candidate of the definitive Vampire Savior: every fighter, built on Vampire Savior Arrange, in USA and Japan versions.",
+      "Console mode with Versus, Training and Options.",
+      "Fight music from Night Warriors and Darkstalkers, and four title screens to choose from.",
+      "New endings for Shadow, Marionette and Jon Talbain’s dark form, and a last fight with Dee on NIGHTMARE."
+     ],
+     "version": "rc1"
+    }
+   ],
+   "requirements": {
+    "link": {
+     "label": "About CPS-2+ hardware",
+     "url": "../cps2-plus/"
+    },
+    "text": "Reconstruction requires your own vsavj, vsav2 and vhunt2 arcade ROMs and the PlayStation 2 Vampire: Darkstalkers Collection (Japan) disc. MiSTer play requires the included CPS+ core and 128 MB SDRAM. The added music plays on MiSTer with MiSTer Main 20261203 or later, and in HBMAME and FBNeo versions that have CPS+ 2.0 and list this game."
+   },
+   "section": "enhanced",
+   "set": "vsavex / vsavexj",
+   "slug": "vsav-ex",
+   "sort_title": "Vampire Savior EX",
+   "status": "release-candidate",
+   "subtitle": "Enhanced version",
+   "summary": "The definitive Vampire Savior: every fighter, on top of our arcade version of the PlayStation 2 Arrange. Adds a Console mode with Versus, Training and Options, the soundtracks of the earlier games, and a choice of four title screens. USA and Japan versions.",
+   "title": "Vampire Savior EX",
+   "version": "rc1"
   },
   {
    "artifact": null,

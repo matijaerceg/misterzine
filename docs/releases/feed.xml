@@ -6,7 +6,16 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 01:09:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 12:15:54 +0000</lastBuildDate>
+<item>
+<title>[New] IBMRS6K7248 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#IBMRS6K7248</link>
+<guid isPermaLink="false">distribution_mister:_Computer/IBMRS6K7248_20261109.rbf:2026-12-31T12:15:54+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 12:15:54 +0000</pubDate>
+<category>new</category>
+<category>Computer core</category>
+<description>&lt;p&gt;New in the public MiSTer databases on 2026-12-31 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/IBMRS6K7248_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] Animal Basket (Arcade)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#anmlbskt</link>
@@ -897,15 +906,6 @@
 <category>new</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/dino.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1993 / Capcom&lt;/p&gt;&lt;p&gt;Core: rmCPS1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-26 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Captain Commando (rmCores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#captain-commando-rmcores</link>
-<guid isPermaLink="false">rmcores:_Arcade/_rmCores/rm Captain Commando (World 911202).mra:2026-12-26T23:11:14+00:00</guid>
-<pubDate>Sat, 26 Dec 2026 23:11:14 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/captcomm.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Beat 'em up / 1991 / Capcom&lt;/p&gt;&lt;p&gt;Core: rmCPS1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-26 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

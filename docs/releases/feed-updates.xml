@@ -6,7 +6,16 @@
 <description>Shipped updates to existing cores and arcade games in the public MiSTer databases. See feed.xml for new releases too.</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
-<lastBuildDate>Wed, 30 Dec 2026 23:04:19 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:36:41 +0000</lastBuildDate>
+<item>
+<title>[Updated] ITech32 (Arcade core, 18 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bloodstm</link>
+<guid isPermaLink="false">slopcore:_Arcade/cores/ITech32_20261229.rbf:2026-12-31T00:36:41+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 00:36:41 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Blood Storm, Golden Tee '97, Golden Tee '98, Golden Tee '99, Golden Tee 2K, Golden Tee 3D Golf, Golden Tee Classic, Hard Yardage, Hot Memory, Must Shoot TV, Pairs, Pairs Redemption, Power Up Baseball, Shuffleshot, Street Fighter: The Movie, Time Killers, World Class Bowling, World Class Bowling Deluxe.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-31 (source: slopcore).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/TheJesusFish/Arcade-ITech32_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[Updated] ST-V (Arcade core, 43 games)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#astrass</link>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mjleague.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Sports / 1985 / Sega&lt;/p&gt;&lt;p&gt;Core: jts16&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/s16"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Marchen Maze (Jotego) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#mmaze</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Marchen Maze (Japan).mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/mmaze.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Arena shooter / 1988 / Namco&lt;/p&gt;&lt;p&gt;Core: jtshouse&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/shouse"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

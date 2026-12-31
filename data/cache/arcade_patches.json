@@ -5804,15 +5804,15 @@
    "description": [
     "Strider EX brings the PC Engine CD version’s opening, mission briefings, boss dialogue and extended ending to the arcade game, alongside its additional desert stage. Cutscenes and boss portraits retain their original pixel width.",
     "USA and Japanese builds include a hidden stage select, revised stage transitions and corrections to desert ledges, poles and camera movement. The USA build includes English boss voices through the original arcade sound hardware, with a new native FM score during the cinematics.",
-    "On MiSTer, the CPS+ Arrange launchers add the PC Engine soundtrack and voiced cinematics, with English and Japanese voice options and new full-quality English boss recordings. The required Strider EX CPS+ core is included.",
-    "Supply your own arcade ROMs, PC Engine CD and X68000 System disk. It runs in HBMAME and on MiSTer. This is a release candidate."
+    "On MiSTer, the CPS+ Arrange launchers add the PC Engine soundtrack and voiced cinematics, with English and Japanese voice options and new full-quality English boss recordings. The required CPS+ core is included.",
+    "Supply your own arcade ROMs, PC Engine CD and X68000 System disk. It runs in HBMAME and FBNeo and on MiSTer. This is a release candidate."
    ],
    "game": "Strider (arcade, Capcom CPS-1)",
    "hardware": "Capcom CPS-1",
    "hidden": false,
    "notes": [
-    "All MiSTer launchers require the included Strider EX CPS+ core for the expanded graphics mapper. Its separate filename preserves an installed generic CPS+ core.",
-    "HBMAME uses native audio. Stock MAME does not run the enhanced arcade sets.",
+    "All MiSTer launchers need the included CPS+ core for CPS-1, jtcps1-cpsplus. Our other CPS-1 games use the same core.",
+    "HBMAME and FBNeo play the arcade audio. The PC Engine soundtrack and voices are for MiSTer. Stock MAME does not run the enhanced arcade sets.",
     "This is an unofficial fan project, unaffiliated with Capcom or NEC. Original game media is not included."
    ],
    "related": [

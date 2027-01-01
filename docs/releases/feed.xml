@@ -6,7 +6,61 @@
 <description>New cores/games and shipped updates in the public MiSTer databases, from the daily tracker crawl. Filtered variants: feed-new.xml (new only), feed-updates.xml (updates only).</description>
 <language>en</language>
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed.xml"/>
-<lastBuildDate>Thu, 31 Dec 2026 12:15:54 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 00:04:26 +0000</lastBuildDate>
+<item>
+<title>[Updated] BlackWidow (Arcade core, 2 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#bwidow</link>
+<guid isPermaLink="false">distribution_mister:_Arcade/cores/BlackWidow_20261231.rbf:2027-01-01T00:04:26+00:00</guid>
+<pubDate>Fri, 01 Jan 2027 00:04:26 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: Black Widow, Gravitar.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2027-01-01 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-BlackWidow_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] VideoBrain (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#VideoBrain</link>
+<guid isPermaLink="false">distribution_mister:_Computer/VideoBrain_20261206.rbf:2027-01-01T00:04:26+00:00</guid>
+<pubDate>Fri, 01 Jan 2027 00:04:26 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1978 / Umtech&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2027-01-01 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/VideoBrain_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Forgotten Worlds (rmCores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#forgotten-worlds-rmcores</link>
+<guid isPermaLink="false">rmcores:_Arcade/_rmCores/rm Forgotten Worlds (World, newer).mra:2026-12-31T18:46:26+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 18:46:26 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/forgottn.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1988 / Capcom&lt;/p&gt;&lt;p&gt;Core: rmCPS1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-31 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Ganbare! Marine Kun (rmCores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#ganbare</link>
+<guid isPermaLink="false">rmcores:_Arcade/_rmCores/rm Ganbare! Marine Kun (Japan 2K0411).mra:2026-12-31T18:46:26+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 18:46:26 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/ganbare.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 2000 / Capcom&lt;/p&gt;&lt;p&gt;Core: rmCPS1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-31 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[New] Pang! 3 (rmCores) (Arcade)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#pang-3-rmcores</link>
+<guid isPermaLink="false">rmcores:_Arcade/_rmCores/rm Pang! 3 (Europe 950601).mra:2026-12-31T18:46:26+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 18:46:26 +0000</pubDate>
+<category>new</category>
+<category>Arcade</category>
+<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/pang3.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Fixed shooter / 1995 / Mitchell&lt;/p&gt;&lt;p&gt;Core: rmCPS1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-31 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] rmCPS1 (Arcade core, 36 games)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#1941-counter-attack-rmcores</link>
+<guid isPermaLink="false">rmcores:_Arcade/cores/rmCPS1_20261231.rbf:2026-12-31T18:46:26+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 18:46:26 +0000</pubDate>
+<category>updated</category>
+<category>Arcade core</category>
+<description>&lt;p&gt;Serves: 1941: Counter Attack (rmCores), Adventure Quiz Capcom World 2 (rmCores), Cadillacs and Dinosaurs (rmCores), Captain Commando (rmCores), Carrier Air Wing (rmCores), Dynasty Wars (rmCores), Final Fight (rmCores), Forgotten Worlds (rmCores), Ganbare! Marine Kun (rmCores), Ghouls'n Ghosts (rmCores), Gulun.Pa! (rmCores), Knights of the Round (rmCores), Magic Sword: Heroic Fantasy (rmCores), Magical Pumpkin: Puroland de Daibouken (rmCores), Mega Man: The Power Battle (rmCores), Mega Twins (rmCores), Mercs (rmCores), Muscle Bomber Duo: Ultimate Team Battle (rmCores), Nemo (rmCores), Pang! 3 (rmCores), Pnickies (rmCores), Pokonyan! Balloon (rmCores), Quiz &amp;amp; Dragons: Capcom Quiz Game (rmCores), Quiz Tonosama no Yabou 2: Zenkoku-ban (rmCores), Saturday Night Slam Masters (rmCores), Street Fighter II': Champion Edition (rmCores), Street Fighter II': Hyper Fighting (rmCores), Street Fighter II: The World Warrior (rmCores), Strider (rmCores), The King of Dragons (rmCores), The Punisher (rmCores), Three Wonders (rmCores), U.N. Squadron (rmCores), Varth: Operation Thunderstorm (rmCores), Warriors of Fate (rmCores), Willow (rmCores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-31 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
 <item>
 <title>[New] IBMRS6K7248 (Computer core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#IBMRS6K7248</link>
@@ -852,60 +906,6 @@
 <category>updated</category>
 <category>Arcade core</category>
 <description>&lt;p&gt;Serves: Cliff Hanger, Dragon's Lair, Dragon's Lair 2: Time Warp, Space Ace, Super Don Quix-ote, Thayer's Quest.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-27 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-LaserdiscGames_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Vastar (Arcade core, 18 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#bcruzm12</link>
-<guid isPermaLink="false">rodimus:_Arcade/cores/Vastar_20261226.rbf:2026-12-27T15:54:23+00:00</guid>
-<pubDate>Sun, 27 Dec 2026 15:54:23 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Battle Cruiser M-12, Changes, Dog Fight, Espial, Funky Bee, Hoccer, Hopper Robo, Marine Boy, Mogu Chan, Net Wars, Planet Probe, Sky Lancer, Springer, The Bounty, The Percussor, Vastar, Wanted (Sigma), Zodiack.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-27 (source: rodimus).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Vastar_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Vastar (Arcade core, 18 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#bcruzm12</link>
-<guid isPermaLink="false">distribution_mister:_Arcade/cores/Vastar_20261226.rbf:2026-12-27T09:24:14+00:00</guid>
-<pubDate>Sun, 27 Dec 2026 09:24:14 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Battle Cruiser M-12, Changes, Dog Fight, Espial, Funky Bee, Hoccer, Hopper Robo, Marine Boy, Mogu Chan, Net Wars, Planet Probe, Sky Lancer, Springer, The Bounty, The Percussor, Vastar, Wanted (Sigma), Zodiack.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-27 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-Vastar_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] N-Gage (Console core)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#NGage</link>
-<guid isPermaLink="false">distribution_mister:_Console/NGage_20261227.rbf:2026-12-27T09:24:14+00:00</guid>
-<pubDate>Sun, 27 Dec 2026 09:24:14 +0000</pubDate>
-<category>updated</category>
-<category>Console core</category>
-<description>&lt;p&gt;2003 / Nokia&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-27 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/NGage_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] LaserdiscGames (Arcade core, 6 games)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#cliffhgr</link>
-<guid isPermaLink="false">distribution_mister:_Arcade/cores/LaserdiscGames_20261226.rbf:2026-12-26T23:45:16+00:00</guid>
-<pubDate>Sat, 26 Dec 2026 23:45:16 +0000</pubDate>
-<category>updated</category>
-<category>Arcade core</category>
-<description>&lt;p&gt;Serves: Cliff Hanger, Dragon's Lair, Dragon's Lair 2: Time Warp, Space Ace, Super Don Quix-ote, Thayer's Quest.&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-26 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/Arcade-LaserdiscGames_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] 1941: Counter Attack (rmCores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#1941-counter-attack-rmcores</link>
-<guid isPermaLink="false">rmcores:_Arcade/_rmCores/rm 1941 - Counter Attack (World 900227).mra:2026-12-26T23:11:14+00:00</guid>
-<pubDate>Sat, 26 Dec 2026 23:11:14 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/1941.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1990 / Capcom&lt;/p&gt;&lt;p&gt;Core: rmCPS1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-26 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[New] Adventure Quiz Capcom World 2 (rmCores) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#adventure-quiz-capcom-world-2-rmcores</link>
-<guid isPermaLink="false">rmcores:_Arcade/_rmCores/rm Adventure Quiz Capcom World 2 (Japan 920611).mra:2026-12-26T23:11:14+00:00</guid>
-<pubDate>Sat, 26 Dec 2026 23:11:14 +0000</pubDate>
-<category>new</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/cworld2j.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Tabletop &amp;amp; quiz / 1992 / Capcom&lt;/p&gt;&lt;p&gt;Core: rmCPS1&lt;/p&gt;&lt;p&gt;New in the public MiSTer databases on 2026-12-26 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>

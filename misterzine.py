@@ -1650,7 +1650,6 @@ CORE_REPO_OVERRIDES = {
     "Studio-II": "StudioII",  # rbf is Studio-II, repo is StudioII_MiSTer
     "MacIIcx": "MacSE30",      # IIcx and SE/30 cores build from one source tree
     "XL1200": "Symbolics-XL1200",  # rbf is XL1200, repo is Symbolics-XL1200_MiSTer
-    "IBMRS6K7248_90MHz": "IBMRS6K7248",  # Distribution ships only the 90 MHz build; repo public since 2026-11-02
 }
 
 # Hand-verified MiSTer debut dates for cores the repo crawl can't reach via the
@@ -1714,6 +1713,8 @@ SPARCSTATION = "SunSparcStation20"
 SPARC_BUILD = re.compile(r"SunSparcStation20(?:_(\d+)mhz)?", re.I)
 MACPPC7300 = "MacPPC7300"
 MACPPC7300_BUILD = re.compile(r"MacPPC7300(_?OC)?", re.I)  # the 100 MHz file was _OC until 2026-12-20, then OC
+IBMRS6K7248 = "IBMRS6K7248"
+IBMRS6K7248_BUILD = re.compile(r"IBMRS6K7248(_90MHz)?", re.I)  # only the 90 MHz file shipped until 2026-12-31
 
 # One machine shipped as several rbf builds: the site and RSS show it once,
 # with a build picker. machine -> (rbf pattern, repo, build label, the core
@@ -1723,6 +1724,8 @@ BUILD_FAMILIES = {
                    lambda m: f"{m[1]} MHz" if m[1] else "Standard", SPARCSTATION),
     MACPPC7300: (MACPPC7300_BUILD, "MiSTer-devel/MacPPC7300_MiSTer",
                  lambda m: "100 MHz" if m[1] else "70 MHz", "MacPPC7300_OC"),
+    IBMRS6K7248: (IBMRS6K7248_BUILD, "MiSTer-devel/IBMRS6K7248_MiSTer",
+                  lambda m: "90 MHz" if m[1] else "70 MHz", "IBMRS6K7248_90MHz"),
 }
 
 
@@ -5198,6 +5201,7 @@ CONSOLE_MANUFACTURER = {
     "TurboGrafx16": "NEC",
     "PCFX": "NEC",
     "NGage": "Nokia",
+    "NDS": "Nintendo",
     "Studio-II": "RCA",
     "PSX": "Sony",
     "3DO": "Panasonic",  # licensed standard (The 3DO Company); reference unit = Panasonic REAL FZ-1
@@ -5243,7 +5247,7 @@ COMPUTER_MANUFACTURER = {
     "Atari800": "Atari", "AtariST": "Atari",
     "CoCo2": "Tandy", "CoCo3": "Tandy", "TRS-80": "Tandy", "Tandy1000": "Tandy",
     "AliceMC10": "Tandy / Matra",
-    "PCXT": "IBM", "PCXT-EGA": "IBM", "PCAT-286": "IBM", "PCjr": "IBM", "IBMRS6K7248_90MHz": "IBM",
+    "PCXT": "IBM", "PCXT-EGA": "IBM", "PCAT-286": "IBM", "PCjr": "IBM", "IBMRS6K7248": "IBM",
     "PDP1": "DEC", "VT52": "DEC", "DECAlphaStation200": "DEC",
     "HP9K385": "Hewlett-Packard", "HP9K715": "Hewlett-Packard",
     "SharpMZ": "Sharp", "SharpMZ2500": "Sharp", "SharpX1": "Sharp", "X68000": "Sharp",
@@ -5296,7 +5300,7 @@ CORE_YEAR = {
     "S32X": "1994", "Saturn": "1994",
     "Atari5200": "1982", "Atari7800": "1986", "AtariLynx": "1989", "Jaguar": "1993",
     "NeoGeo": "1990", "NeoGeoPocket": "1998", "NeoGeoPocket-Color": "1999", "NGPC": "1999",
-    "TurboGrafx16": "1987", "PCFX": "1994", "NGage": "2003", "PSX": "1994", "Studio-II": "1977",
+    "TurboGrafx16": "1987", "PCFX": "1994", "NGage": "2003", "NDS": "2004", "PSX": "1994", "Studio-II": "1977",
     "3DO": "1993",  # Panasonic REAL FZ-1, Oct 1993
     "CDi": "1991", "Intellivision": "1979", "ColecoVision": "1982", "Odyssey2": "1978",
     "ChannelF": "1976", "Astrocade": "1978", "Arcadia": "1982", "Vectrex": "1982",
@@ -5323,7 +5327,7 @@ CORE_YEAR = {
     "DECAlphaStation200": "1995",  # AlphaStation 200 4/100 ("Avanti"), 1995
     "HP9K385": "1991",  # Series 300 Model 38x (68040) line, 1991
     "HP9K715": "1994",  # Model 715/64 (PA-7100LC), 1994
-    "IBMRS6K7248_90MHz": "1995",  # 43P 7248 announced June 1995
+    "IBMRS6K7248": "1995",  # 43P 7248 announced June 1995
     "Cray-XMP": "1982",
     "COSMAC-VIP": "1977",
     "3B1": "1985",  # AT&T UNIX PC (PC 7300), 1985; the 3B1 revision followed in 1986
@@ -5410,6 +5414,7 @@ SYSTEM_TITLES = {
     "TurboGrafx16": "TurboGrafx-16",
     "PCFX": "PC-FX",
     "NGage": "N-Gage",
+    "NDS": "Nintendo DS",
     "VC4000": "VC 4000",
     "VirtualBoy": "Virtual Boy",
     # computers
@@ -5487,7 +5492,7 @@ SYSTEM_TITLES = {
     "DECAlphaStation200": "AlphaStation 200",
     "HP9K385": "HP 9000/385",
     "HP9K715": "HP 9000/715",
-    "IBMRS6K7248_90MHz": "RS/6000 43P 7248 (90 MHz)",
+    "IBMRS6K7248": "RS/6000 43P 7248",
     "SharpMZ": "Sharp MZ",
     "SharpMZ2500": "Sharp MZ-2500",
     "SharpX1": "Sharp X1",
@@ -5529,6 +5534,8 @@ CORE_NOTES = {
     "VG5000": "Also sold as the Radiola VG5000 and the Schneider VG5000. Needs the BASIC 1.1 ROM saved as games/VG5000/boot.rom to start; programs load from .k7 or .wav tape files.",
     "Laser500": "Also runs as the Laser 350 and Laser 700. Choose the model under Machine > Model, then Apply and reset. Needs the system ROM saved as games/LASER500/boot.rom to start.",
     "COSMAC-VIP": "Needs the VIP monitor ROM saved as games/COSMAC-VIP/boot0.rom to start. Also loads CHIP-8, CHIP-8X and SUPER-CHIP programs, each with its own interpreter ROM (boot1.rom to boot3.rom).",
+    "NDS": "Needs a 32 MB SDRAM module or larger; DSi download games (DSiWare) need 64 MB or more. No BIOS files are required: an open source BIOS is built in.",
+    "IBMRS6K7248": "The 70 MHz build runs on any MiSTer. The 90 MHz build is faster but beyond the FPGA's rated timing: it was tested on the SuperStation and may not boot on other hardware. Needs the 7248 firmware saved as games/IBMRS6K7248/boot.rom to start. Also runs as its sibling, the IBM Power Series 850.",
     "Frotz": "A Z-machine interpreter for Infocom's interactive fiction (Zork and the rest). The story files are not included.",
     "Robots": "Kodak's 1988 VCR board game. The game's video file is not included.",
 }
@@ -6676,8 +6683,10 @@ def _web_row(r, arcade_titles=None, arcade_meta=None, arcade_cats=None, arcade_s
     # system rows only: arcade rows share rbfs with these (System E games run on
     # the SMS core), and a console-flavoured note is wrong on a game row. If a
     # per-arcade-core note ever lands (e.g. jts18 CRT sync), give it its own dict.
-    if system != "arcade" and core in CORE_NOTES:
-        row["note"] = CORE_NOTES[core]
+    # a multi-build machine (BUILD_FAMILIES) carries one note under its machine name
+    note_core = row["sys"] if row.get("build_label") else core
+    if system != "arcade" and note_core in CORE_NOTES:
+        row["note"] = CORE_NOTES[note_core]
     if system != "arcade" and core in DEPRECATED_CORES:
         row["deprecated"] = True
         row["note"] = DEPRECATED_CORES[core]

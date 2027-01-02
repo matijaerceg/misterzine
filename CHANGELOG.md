@@ -2,6 +2,12 @@
 
 User-visible changes to the [MisterZine site](https://misterzine.fyi/releases/).
 
+## 2027-01-01
+
+- The new Nintendo DS core is listed with its year, maker, a hardware photo and a note on the memory it needs.
+- The RS/6000 43P 7248 is one listing again now that it ships as two files: pick the 70 MHz or 90 MHz build in its panel, which also says which one to choose.
+- The Macintosh SE/30 has a new photo.
+
 ## 2026-12-24
 
 - Release tracker: now also tracks smojeFPGA's database (opt-in, section [smojeFPGA/MiSTer_smojeFPGA]): a new core for Sigma's New York! New York! board, with New York! New York! and Waga Seishun no Arcadia.

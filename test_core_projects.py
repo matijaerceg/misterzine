@@ -185,6 +185,45 @@ class CatalogueProjectTests(unittest.TestCase):
             for item in new + updates:
                 self.assertTrue(item.findtext("link").endswith("#" + core))
 
+    def test_rs6000_speed_builds_are_one_listing_and_the_second_file_is_an_update(self):
+        sid, core = "distribution_mister", mz.IBMRS6K7248
+        repo = "MiSTer-devel/IBMRS6K7248_MiSTer"
+        with patch.object(mz, "DATA", self.cache), patch.object(mz, "DBPATH", self.cache / "test.sqlite"):
+            con = mz.connect()
+            con.execute("INSERT INTO core_repos(repo,core,first_commit) VALUES(?,?,?)",
+                        (repo, core, "2026-11-03"))
+            first = "IBMRS6K7248_90MHz_20261109"
+            second = "IBMRS6K7248_20261109"
+            for title, day in ((first, "2026-12-09"), (second, "2026-12-31")):
+                path = f"_Computer/{title}.rbf"
+                mz.upsert_catalog(con, sid, {path: {"hash": title}}, day, False)
+                con.execute("INSERT INTO events(ts,source_id,path,title,system,event_type) VALUES(?,?,?,?,?,?)",
+                            (f"{day}T12:00:00+00:00", sid, path, title, "computer", "new"))
+            mz.join_core_repos_to_catalog(con)
+            rows = [mz._web_row(r) for r in con.execute("SELECT * FROM catalog")]
+            con.commit()
+            con.close()
+            for r in rows:
+                r["k"] = r["core"]
+            mz.attach_family_builds(rows, core, [r["k"] for r in rows])
+            lead = next(r for r in rows if "builds" in r)
+            self.assertEqual((lead["build_title"], lead["date"], lead["year"], lead["manufacturer"]),
+                             ("RS/6000 43P 7248", "2026-11-03", "1995", "IBM"))
+            self.assertEqual(sorted(r["title"] for r in rows),
+                             ["RS/6000 43P 7248 (70 MHz)", "RS/6000 43P 7248 (90 MHz)"])
+            self.assertEqual(sorted(b["build_label"] for b in lead["builds"]), ["70 MHz", "90 MHz"])
+            self.assertEqual(lead["build_aliases"], ["IBMRS6K7248_90MHz"])
+            self.assertEqual([r.get("build_parent") for r in rows if r is not lead], [core])
+            self.assertTrue(all(r["note"] == mz.CORE_NOTES[core] for r in rows))
+            (self.cache / "data.json").write_text(json.dumps(rows))
+            mz._write_feeds(self.cache)
+            new = ET.parse(self.cache / "feed-new.xml").findall(".//item")
+            updates = ET.parse(self.cache / "feed-updates.xml").findall(".//item")
+            self.assertEqual([i.findtext("guid").split(":")[1] for i in new], [f"_Computer/{first}.rbf"])
+            self.assertEqual([i.findtext("guid").split(":")[1] for i in updates], [f"_Computer/{second}.rbf"])
+            for item in new + updates:
+                self.assertTrue(item.findtext("link").endswith("#" + core))
+
     def test_shared_msx_filename_preserves_both_projects_across_refreshes(self):
         sid = "distribution_mister"
         june = "_Computer/MSX_20260603.rbf"

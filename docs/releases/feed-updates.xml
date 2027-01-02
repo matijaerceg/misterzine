@@ -8,13 +8,13 @@
 <atom:link rel="self" type="application/rss+xml" href="https://misterzine.fyi/releases/feed-updates.xml"/>
 <lastBuildDate>Fri, 01 Jan 2027 17:39:17 +0000</lastBuildDate>
 <item>
-<title>[Updated] NDS (Console core)</title>
+<title>[Updated] Nintendo DS (Console core)</title>
 <link>https://misterzine.fyi/releases/?ref=rss#NDS</link>
 <guid isPermaLink="false">distribution_mister:_Console/NDS_20270101.rbf:2027-01-01T17:39:17+00:00</guid>
 <pubDate>Fri, 01 Jan 2027 17:39:17 +0000</pubDate>
 <category>updated</category>
 <category>Console core</category>
-<description>&lt;p&gt;Updated in the public MiSTer databases on 2027-01-01 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/NDS_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+<description>&lt;p&gt;2004 / Nintendo&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2027-01-01 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/NDS_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Updated] TaitoZ (Arcade core, 5 games)</title>
@@ -51,6 +51,15 @@
 <category>updated</category>
 <category>Arcade core</category>
 <description>&lt;p&gt;Serves: 1941: Counter Attack (rmCores), Adventure Quiz Capcom World 2 (rmCores), Cadillacs and Dinosaurs (rmCores), Captain Commando (rmCores), Carrier Air Wing (rmCores), Dynasty Wars (rmCores), Final Fight (rmCores), Forgotten Worlds (rmCores), Ganbare! Marine Kun (rmCores), Ghouls'n Ghosts (rmCores), Gulun.Pa! (rmCores), Knights of the Round (rmCores), Magic Sword: Heroic Fantasy (rmCores), Magical Pumpkin: Puroland de Daibouken (rmCores), Mega Man: The Power Battle (rmCores), Mega Twins (rmCores), Mercs (rmCores), Muscle Bomber Duo: Ultimate Team Battle (rmCores), Nemo (rmCores), Pang! 3 (rmCores), Pnickies (rmCores), Pokonyan! Balloon (rmCores), Quiz &amp;amp; Dragons: Capcom Quiz Game (rmCores), Quiz Tonosama no Yabou 2: Zenkoku-ban (rmCores), Saturday Night Slam Masters (rmCores), Street Fighter II': Champion Edition (rmCores), Street Fighter II': Hyper Fighting (rmCores), Street Fighter II: The World Warrior (rmCores), Strider (rmCores), The King of Dragons (rmCores), The Punisher (rmCores), Three Wonders (rmCores), U.N. Squadron (rmCores), Varth: Operation Thunderstorm (rmCores), Warriors of Fate (rmCores), Willow (rmCores).&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-31 (source: rmcores).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/rmonic79/rmcores/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
+</item>
+<item>
+<title>[Updated] RS/6000 43P 7248 (Computer core)</title>
+<link>https://misterzine.fyi/releases/?ref=rss#IBMRS6K7248</link>
+<guid isPermaLink="false">distribution_mister:_Computer/IBMRS6K7248_20261109.rbf:2026-12-31T12:15:54+00:00</guid>
+<pubDate>Thu, 31 Dec 2026 12:15:54 +0000</pubDate>
+<category>updated</category>
+<category>Computer core</category>
+<description>&lt;p&gt;1995 / IBM&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-31 (source: distribution_mister).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/MiSTer-devel/IBMRS6K7248_MiSTer/commits"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 <item>
 <title>[Updated] ITech32 (Arcade core, 18 games)</title>
@@ -897,15 +906,6 @@
 <category>updated</category>
 <category>Arcade</category>
 <description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/hamaway.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Shoot 'em up / 1991 / Sega / Santos&lt;/p&gt;&lt;p&gt;Core: jts18&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/s18"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
-</item>
-<item>
-<title>[Updated] Heavy Barrel (Jotego) (Arcade)</title>
-<link>https://misterzine.fyi/releases/?ref=rss#hbarrel</link>
-<guid isPermaLink="false">jtbindb:_Arcade/Heavy Barrel (World).mra:2026-12-18T18:16:27+00:00</guid>
-<pubDate>Fri, 18 Dec 2026 18:16:27 +0000</pubDate>
-<category>updated</category>
-<category>Arcade</category>
-<description>&lt;p&gt;&lt;img src="https://misterzine.fyi/images/title/hbarrel.png" alt=""/&gt;&lt;/p&gt;&lt;p&gt;Run 'n gun / 1987 / Data East Corporation&lt;/p&gt;&lt;p&gt;Core: jtninja&lt;/p&gt;&lt;p&gt;Updated in the public MiSTer databases on 2026-12-18 (source: jtbindb).&lt;/p&gt;&lt;p&gt;&lt;a href="https://github.com/jotego/jtcores/commits/master/cores/ninja"&gt;Commit history&lt;/a&gt;&lt;/p&gt;</description>
 </item>
 </channel>
 </rss>
